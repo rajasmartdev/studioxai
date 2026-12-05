@@ -3,15 +3,199 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>The Valley Homes Group – Header & Footer</title>
+  <title>The Valley Homes Group – Home Sections</title>
 
-  <!-- Bootstrap 5 + Bootstrap Icons -->
   <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
-  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
-  <!-- Fonts -->
-  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
 
   <link rel="stylesheet" href="assets/styles.css">
+  <style>
+    :root {
+      --navy: #0b1a33;
+      --gold: #b8925a;
+      --cream: #f4f1ec;
+      --text: #2b3550;
+      --line: #e4e1db;
+    }
+    body { font-family: 'Inter', system-ui, sans-serif; color: var(--text); margin: 0; }
+    h1, h2, h3, h4, .btn, .eyebrow { font-family: 'Plus Jakarta Sans', 'Inter', sans-serif; }
+    h1, h2, h3, h4 { color: var(--navy); letter-spacing: -.03em; }
+
+    /* IMAGE SLOTS: put your files in /images – a neutral colour shows until they load */
+    .img { background-color: #cfc9be; background-size: cover; background-position: center; width: 100%; }
+
+    .eyebrow {
+      color: var(--gold); font-weight: 600; font-size: .85rem;
+      letter-spacing: .25em; text-transform: uppercase; margin-bottom: .6rem;
+    }
+    .section-title { font-weight: 800; font-size: clamp(2rem, 4.2vw, 3.1rem); line-height: 1.1; }
+
+    /* Buttons */
+    .btn-gold {
+      background: var(--gold); color: #fff; border: 0; border-radius: 3px;
+      font-weight: 500; padding: 1rem 2rem; font-size: 1rem;
+    }
+    .btn-gold:hover { background: #a67f49; color: #fff; }
+    .btn-white {
+      background: #fff; color: var(--navy); border: 0; border-radius: 3px;
+      font-weight: 600; padding: 1rem 2rem; font-size: 1rem;
+    }
+    .btn-white:hover { background: #f0ede7; color: var(--navy); }
+    .btn-outline-navy {
+      background: transparent; color: var(--navy); border: 1px solid var(--navy); border-radius: 3px;
+      font-weight: 600; padding: .95rem 1.9rem; font-size: 1rem;
+    }
+    .btn-outline-navy:hover { background: var(--navy); color: #fff; }
+    .btn i, .link-u i { margin-left: .55rem; font-size: .9em; }
+
+    .link-u {
+      color: var(--navy); font-weight: 600; text-decoration: none;
+      border-bottom: 2px solid var(--navy); padding-bottom: 2px; display: inline-block;
+    }
+    .link-u:hover { color: var(--gold); border-color: var(--gold); }
+
+    /* ---------- HERO ---------- */
+    .hero {
+      position: relative; min-height: 680px; display: flex; align-items: center;
+      background: #12203d url('images/hero-house.jpg') center right / cover no-repeat;
+      color: #fff;
+    }
+    .hero::before {
+      content: ""; position: absolute; inset: 0;
+      background: linear-gradient(90deg, rgba(11,26,51,.92) 0%, rgba(11,26,51,.7) 35%, rgba(11,26,51,0) 65%);
+    }
+    .hero .container-xxl { position: relative; z-index: 1; }
+    .hero .eyebrow { font-size: .95rem; letter-spacing: .22em; margin-bottom: 1.6rem; }
+    .hero h1 { color: #fff; font-weight: 800; font-size: clamp(2.4rem, 5vw, 4rem); line-height: 1.08; margin-bottom: 1.6rem; }
+    .hero h1 span { color: var(--gold); display: block; }
+    .hero p.lead { font-size: 1.3rem; font-weight: 400; max-width: 34rem; line-height: 1.45; margin-bottom: 2rem; }
+    @media (max-width: 767.98px) {
+      .hero { min-height: 560px; }
+      .hero::before { background: linear-gradient(180deg, rgba(11,26,51,.88), rgba(11,26,51,.65)); }
+      .hero p.lead { font-size: 1.1rem; }
+    }
+
+    /* Trust bar */
+    .trust { background: var(--navy); color: #fff; padding: 2rem 0; }
+    .trust-item { display: flex; align-items: center; justify-content: center; gap: 1.1rem; padding: .6rem 1rem; font-size: .95rem; }
+    .trust-item i { color: var(--gold); font-size: 2.2rem; }
+    @media (min-width: 992px) {
+      .trust-item + .trust-item { border-left: 1px solid var(--gold); }
+    }
+
+    /* ---------- JOURNEY ---------- */
+    .journey { padding: 3rem 0 4rem; background: #fff; }
+    .journey .section-title { font-size: clamp(1.9rem, 4vw, 2.9rem); margin-bottom: 1.5rem; }
+    .j-card .img { aspect-ratio: 4 / 2.7; margin-bottom: 1.2rem; }
+    .j-card h3 { font-weight: 700; font-size: 1.5rem; margin-bottom: .4rem; }
+    .j-card p { color: #5b6479; font-size: 1.05rem; line-height: 1.5; min-height: 3.2rem; margin-bottom: 1rem; }
+
+    /* ---------- PROMISE ---------- */
+    .promise { background: var(--cream); padding: 6rem 0; }
+    .promise .section-title { font-size: clamp(2rem, 4vw, 3.1rem); margin-bottom: .8rem; }
+    .promise .sub { color: var(--navy); font-size: 1.2rem; margin-bottom: 2rem; }
+    .checks { list-style: none; padding: 0; margin: 0 0 2.5rem; display: grid; grid-template-columns: 1fr 1fr; gap: 1.1rem 1.5rem; }
+    .checks li { display: flex; gap: 1rem; align-items: flex-start; font-size: 1.02rem; color: #4a5368; }
+    .checks i { color: var(--gold); margin-top: .25rem; }
+    .promise-imgs { display: grid; grid-template-columns: 1fr 1fr; gap: 1.1rem; }
+    .promise-imgs .img { aspect-ratio: 3 / 4.0; }
+    @media (max-width: 575.98px) { .checks { grid-template-columns: 1fr; } .promise { padding: 4rem 0; } }
+
+    /* ---------- POPULAR DESIGNS ---------- */
+    .designs { background: #fff; padding: 5rem 0; }
+    .design-card { border: 1px solid var(--line); background: #fff; height: 100%; }
+    .design-card .img { aspect-ratio: 4 / 2.6; }
+    .design-body { padding: 1.5rem 1.4rem 1.4rem; }
+    .design-body h3 { font-weight: 700; font-size: 1.55rem; margin-bottom: .6rem; }
+    .specs { display: flex; flex-wrap: wrap; align-items: center; color: #4a5368; font-size: 1rem; margin-bottom: 1.2rem; }
+    .specs span { display: inline-flex; align-items: center; gap: .5rem; padding: 0 .8rem; border-left: 1px solid #cfd2d9; }
+    .specs span:first-child { border-left: 0; padding-left: 0; }
+    .specs i { color: var(--gold); }
+    .price-row { display: flex; justify-content: space-between; align-items: center; gap: 1rem; }
+    .price { color: var(--gold); font-family: 'Plus Jakarta Sans', sans-serif; font-weight: 700; font-size: 1.6rem; letter-spacing: -.02em; }
+
+    /* ---------- TOUR ---------- */
+    .tour { background: #fff; padding: 2rem 0 4rem; }
+    .tour-main { position: relative; aspect-ratio: 16 / 9; }
+    .tour-main .img { height: 100%; position: absolute; inset: 0; }
+    .play {
+      position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: .9rem;
+      color: #fff; text-decoration: none; letter-spacing: .3em; font-size: .9rem; font-weight: 600;
+    }
+    .play .btn-play { width: 88px; height: 72px; background: var(--gold); display: flex; align-items: center; justify-content: center; font-size: 1.8rem; }
+    .thumbs { display: grid; grid-template-columns: repeat(3, 1fr); gap: 4px; margin-top: 4px; }
+    .thumbs .img { aspect-ratio: 3 / 2; }
+    .tour h2 { font-weight: 800; font-size: clamp(2rem, 3.6vw, 3rem); line-height: 1.08; margin-bottom: 1.2rem; }
+    .tour .desc { font-size: 1.25rem; line-height: 1.5; color: var(--navy); margin-bottom: 1.2rem; }
+    .tour .loc { display: flex; align-items: center; gap: .8rem; color: var(--navy); margin-bottom: 2rem; }
+    .tour .loc i { color: var(--gold); font-size: 1.4rem; }
+    .tour .btn { display: block; width: 100%; text-align: center; }
+
+    /* ---------- BUILT FOR THE WEST ---------- */
+    .west { background: var(--cream); padding: 6rem 0; }
+    .west h2 { font-weight: 800; font-size: clamp(2rem, 3.8vw, 3rem); line-height: 1.12; margin-bottom: 1.4rem; }
+    .west .desc { font-size: 1.25rem; line-height: 1.5; color: var(--navy); margin-bottom: 2rem; max-width: 26rem; }
+    .pills { display: flex; flex-wrap: wrap; gap: 1rem; }
+    .pill {
+      border: 1px solid var(--navy); border-radius: 3px; padding: .8rem 0; min-width: 9.2rem; text-align: center;
+      color: var(--navy); font-weight: 600; font-family: 'Plus Jakarta Sans', sans-serif; background: transparent;
+    }
+    .west .img { aspect-ratio: 1 / 1; }
+    @media (max-width: 991.98px) { .west, .promise { padding: 4rem 0; } }
+
+    
+    .btn-gold { background: var(--gold); color: #fff; border: 0; border-radius: 3px; font-weight: 500; padding: 1rem 2rem; font-size: 1rem; }
+    .btn-gold:hover { background: #a67f49; color: #fff; }
+    .btn-white { background: #fff; color: var(--navy); border: 0; border-radius: 3px; font-weight: 600; padding: 1rem 2rem; font-size: 1rem; }
+    .btn-white:hover { background: #f0ede7; color: var(--navy); }
+    .btn i, .link-u i { margin-left: .55rem; font-size: .9em; }
+    .link-u { color: var(--navy); font-weight: 600; text-decoration: none; border-bottom: 2px solid var(--navy); padding-bottom: 2px; display: inline-block; }
+    .link-u:hover { color: var(--gold); border-color: var(--gold); }
+
+    /* ---------- PROCESS ---------- */
+    .process { background: #fff; padding: 3.5rem 0 4.5rem; }
+    .process .section-title { margin-bottom: 2.6rem; }
+    .steps { position: relative; }
+    @media (min-width: 992px) {
+      .steps::before {
+        content: ""; position: absolute; top: 58px; left: 8.33%; right: 8.33%;
+        border-top: 1.5px solid var(--gold);
+      }
+    }
+    .step { text-align: center; position: relative; padding: 0 .5rem; }
+    .step .circle {
+      width: 116px; height: 116px; margin: 0 auto 1rem; border: 1.5px solid var(--gold); border-radius: 50%;
+      background: #fff; display: flex; align-items: center; justify-content: center;
+      color: var(--gold); font-size: 2.6rem; position: relative;
+    }
+    .step .circle svg { width: 2.8rem; height: 2.8rem; }
+    .step .num { color: var(--gold); font-family: 'Plus Jakarta Sans', sans-serif; font-weight: 700; font-size: 1.9rem; line-height: 1.2; }
+    .step h3 { font-weight: 700; font-size: 1.4rem; margin: .1rem 0 .35rem; }
+    .step p { color: #5b6479; font-size: 1.05rem; line-height: 1.45; margin: 0 auto; max-width: 11rem; }
+    .process .more { text-align: center; margin-top: 3rem; }
+    .process .more .link-u { font-size: 1.1rem; padding-bottom: 4px; }
+
+    /* ---------- VISIT ---------- */
+    .visit { background: var(--navy); padding: 5.5rem 0; color: #fff; }
+    .visit .img { aspect-ratio: 16 / 11.8; }
+    .visit h2 { color: #fff; font-weight: 800; font-size: clamp(2rem, 3.8vw, 3.1rem); line-height: 1.08; margin-bottom: 1rem; }
+    .visit .desc { font-size: 1.3rem; line-height: 1.5; margin-bottom: 1.4rem; }
+    .visit .info { display: flex; align-items: center; gap: 1rem; margin-bottom: 1rem; font-size: 1.02rem; }
+    .visit .info i { color: var(--gold); font-size: 1.4rem; width: 1.5rem; text-align: center; }
+    .visit .btn { display: block; width: 100%; text-align: center; }
+    .visit .btn-wrap { margin-top: 1.8rem; display: grid; gap: .9rem; }
+    @media (max-width: 991.98px) { .visit { padding: 3.5rem 0; } }
+
+    /* ---------- CTA ---------- */
+    .cta { background: var(--cream); padding: 6.5rem 0; text-align: center; }
+    .cta h2 { font-weight: 800; font-size: clamp(2.2rem, 5vw, 4rem); letter-spacing: -.035em; margin-bottom: 1.1rem; }
+    .cta p { color: var(--navy); font-size: 1.3rem; margin-bottom: 2.2rem; }
+    .cta .actions { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 2.2rem; }
+    .cta .phone { color: var(--navy); font-weight: 600; font-size: 1.3rem; text-decoration: none; border-bottom: 1.5px solid var(--navy); padding-bottom: 4px; }
+    .cta .phone i { color: var(--gold); margin-right: .6rem; }
+    @media (max-width: 767.98px) { .cta { padding: 4rem 0; } .cta p { font-size: 1.1rem; } }
+  </style>
 </head>
 <body>
 
@@ -35,8 +219,8 @@
 
   <!-- Main navigation -->
   <nav class="navbar navbar-expand-xl main-nav">
-    <div class="container-xxl">
-      <a class="navbar-brand me-xl-5" href="#" aria-label="The Valley Homes Group">
+    <div class="container-fluid">
+      <a class="navbar-brand" href="#" aria-label="The Valley Homes Group">
         <span class="tvh-logo">
           <span class="dot-tr"></span><span class="dot-bl"></span>
           <span class="frame">
@@ -69,8 +253,313 @@
   </nav>
 </header>
 
-<!-- ================= PAGE CONTENT PLACEHOLDER ================= -->
-<main style="min-height: 30vh;"></main>
+<!-- ============ HERO ============ -->
+<section class="hero">
+  <div class="container-xxl">
+    <div class="row">
+      <div class="col-lg-7 col-xl-6">
+        <div class="eyebrow">We don’t think about houses. We think about homes.</div>
+        <h1>Premium homes for Melbourne’s west.<span>More included as standard.</span></h1>
+        <p class="lead">Custom single and double storey homes, house and land, and knockdown rebuilds, with every standard inclusion listed before you sign.</p>
+        <div class="d-flex flex-wrap gap-3">
+          <a href="#" class="btn btn-gold">Book a Design Consultation <i class="fa-solid fa-arrow-right"></i></a>
+          <a href="#" class="btn btn-white">Explore Designs</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ TRUST BAR ============ -->
+<section class="trust">
+  <div class="container-xxl">
+    <div class="row g-2">
+      <div class="col-6 col-lg-3"><div class="trust-item"><i class="fa-solid fa-helmet-safety"></i><span>Registered Builder – Victoria</span></div></div>
+      <div class="col-6 col-lg-3"><div class="trust-item"><i class="fa-regular fa-user"></i><span>HIA Member</span></div></div>
+      <div class="col-6 col-lg-3"><div class="trust-item"><i class="fa-regular fa-building"></i><span>Master Builders Victoria Member</span></div></div>
+      <div class="col-6 col-lg-3"><div class="trust-item"><i class="fa-solid fa-location-dot"></i><span>Based in Truganina</span></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ BUILDING JOURNEY ============ -->
+<section class="journey">
+  <div class="container-xxl">
+    <div class="eyebrow">Start here</div>
+    <h2 class="section-title">Where are you in your building journey?</h2>
+    <div class="row g-4">
+      <div class="col-12 col-sm-6 col-lg-3 j-card">
+        <div class="img" style="background-image:url('images/journey-own-land.jpg')"></div>
+        <h3>I own land</h3>
+        <p>Find designs that fit your frontage.</p>
+        <a href="#" class="link-u">Explore designs <i class="fa-solid fa-arrow-right"></i></a>
+      </div>
+      <div class="col-12 col-sm-6 col-lg-3 j-card">
+        <div class="img" style="background-image:url('images/journey-need-land.jpg')"></div>
+        <h3>I need land</h3>
+        <p>House and land packages across the west.</p>
+        <a href="#" class="link-u">View packages <i class="fa-solid fa-arrow-right"></i></a>
+      </div>
+      <div class="col-12 col-sm-6 col-lg-3 j-card">
+        <div class="img" style="background-image:url('images/journey-custom.jpg')"></div>
+        <h3>I want a custom home</h3>
+        <p>Designed around your block, budget and family.</p>
+        <a href="#" class="link-u">Custom homes <i class="fa-solid fa-arrow-right"></i></a>
+      </div>
+      <div class="col-12 col-sm-6 col-lg-3 j-card">
+        <div class="img" style="background-image:url('images/journey-knockdown.jpg')"></div>
+        <h3>I want to knock down and rebuild</h3>
+        <p>Stay in the street you love.</p>
+        <a href="#" class="link-u">Knockdown rebuild <i class="fa-solid fa-arrow-right"></i></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ OUR PROMISE ============ -->
+<section class="promise">
+  <div class="container-xxl">
+    <div class="row align-items-center g-5">
+      <div class="col-lg-5">
+        <div class="eyebrow">Our promise</div>
+        <h2 class="section-title">More included as standard.</h2>
+        <p class="sub">Standard in every Valley Homes build, not an upgrade.</p>
+        <ul class="checks">
+          <li><i class="fa-solid fa-check"></i>Stone benchtops</li>
+          <li><i class="fa-solid fa-check"></i>Driveway and paths</li>
+          <li><i class="fa-solid fa-check"></i>900mm stainless steel appliances</li>
+          <li><i class="fa-solid fa-check"></i>Landscaping allowance</li>
+          <li><i class="fa-solid fa-check"></i>Site-specific engineering</li>
+          <li><i class="fa-solid fa-check"></i>Fencing allowance</li>
+          <li><i class="fa-solid fa-check"></i>Downlights throughout</li>
+          <li><i class="fa-solid fa-check"></i>Builder’s warranty</li>
+        </ul>
+        <a href="#" class="btn btn-outline-navy">See the full inclusions list <i class="fa-solid fa-arrow-right"></i></a>
+      </div>
+      <div class="col-lg-7">
+        <div class="promise-imgs">
+          <div class="img" style="background-image:url('images/kitchen.jpg')"></div>
+          <div class="img" style="background-image:url('images/bathroom.jpg')"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ POPULAR DESIGNS ============ -->
+<section class="designs">
+  <div class="container-xxl">
+    <div class="d-flex flex-wrap justify-content-between align-items-end gap-3 mb-4">
+      <div>
+        <div class="eyebrow">Home designs</div>
+        <h2 class="section-title mb-0">Popular designs</h2>
+      </div>
+      <a href="#" class="btn btn-outline-navy">View all designs <i class="fa-solid fa-arrow-right"></i></a>
+    </div>
+
+    <div class="row g-4">
+      <div class="col-12 col-md-6 col-lg-4">
+        <div class="design-card">
+          <div class="img" style="background-image:url('images/design-hampton.jpg')"></div>
+          <div class="design-body">
+            <h3>The Hampton</h3>
+            <div class="specs">
+              <span><i class="fa-solid fa-bed"></i>4 bed</span>
+              <span><i class="fa-solid fa-bath"></i>2 bath</span>
+              <span><i class="fa-solid fa-car-side"></i>2 car</span>
+              <span><i class="fa-solid fa-ruler-combined"></i>32 sq</span>
+            </div>
+            <div class="price-row">
+              <div class="price">From $485,000</div>
+              <a href="#" class="link-u">View design <i class="fa-solid fa-arrow-right"></i></a>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="col-12 col-md-6 col-lg-4">
+        <div class="design-card">
+          <div class="img" style="background-image:url('images/design-meridian.jpg')"></div>
+          <div class="design-body">
+            <h3>The Meridian</h3>
+            <div class="specs">
+              <span><i class="fa-solid fa-bed"></i>5 bed</span>
+              <span><i class="fa-solid fa-bath"></i>3 bath</span>
+              <span><i class="fa-solid fa-car-side"></i>2 car</span>
+              <span><i class="fa-solid fa-ruler-combined"></i>38 sq</span>
+            </div>
+            <div class="price-row">
+              <div class="price">From $625,000</div>
+              <a href="#" class="link-u">View design <i class="fa-solid fa-arrow-right"></i></a>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="col-12 col-md-6 col-lg-4">
+        <div class="design-card">
+          <div class="img" style="background-image:url('images/design-ashford.jpg')"></div>
+          <div class="design-body">
+            <h3>The Ashford</h3>
+            <div class="specs">
+              <span><i class="fa-solid fa-bed"></i>4 bed</span>
+              <span><i class="fa-solid fa-bath"></i>2.5 bath</span>
+              <span><i class="fa-solid fa-car-side"></i>2 car</span>
+              <span><i class="fa-solid fa-ruler-combined"></i>35 sq</span>
+            </div>
+            <div class="price-row">
+              <div class="price">From $545,000</div>
+              <a href="#" class="link-u">View design <i class="fa-solid fa-arrow-right"></i></a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ TAKE A LOOK INSIDE ============ -->
+<section class="tour">
+  <div class="container-xxl">
+    <div class="row align-items-center g-4 g-xl-5">
+      <div class="col-lg-8">
+        <div class="tour-main">
+          <div class="img" style="background-image:url('images/tour-main.jpg')"></div>
+          <a href="#" class="play" aria-label="Play the tour">
+            <span class="btn-play"><i class="fa-solid fa-play"></i></span>
+            <span>PLAY THE TOUR</span>
+          </a>
+        </div>
+        <div class="thumbs">
+          <div class="img" style="background-image:url('images/tour-thumb-1.jpg')"></div>
+          <div class="img" style="background-image:url('images/tour-thumb-2.jpg')"></div>
+          <div class="img" style="background-image:url('images/tour-thumb-3.jpg')"></div>
+        </div>
+      </div>
+      <div class="col-lg-4">
+        <div class="eyebrow">Take a look inside</div>
+        <h2>25 Pedley Way, Truganina</h2>
+        <p class="desc">Walk through a completed luxury double-storey build, from the entry all the way out to the alfresco.</p>
+        <div class="loc"><i class="fa-solid fa-location-dot"></i><span>Truganina, VIC 3029</span></div>
+        <a href="#" class="btn btn-gold mb-3">Watch the Tour <i class="fa-solid fa-arrow-right"></i></a>
+        <a href="#" class="btn btn-outline-navy">See more completed homes</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ BUILT FOR THE WEST ============ -->
+<section class="west">
+  <div class="container-xxl">
+    <div class="row align-items-center g-5">
+      <div class="col-lg-6">
+        <div class="eyebrow">Built for the west</div>
+        <h2>We know the estates, councils and blocks of Melbourne’s west.</h2>
+        <p class="desc">We build across Truganina, Tarneit, Wyndham Vale, Rockbank and Melton.</p>
+        <div class="pills">
+          <span class="pill">Truganina</span>
+          <span class="pill">Tarneit</span>
+          <span class="pill">Wyndham Vale</span>
+          <span class="pill">Rockbank</span>
+          <span class="pill">Melton</span>
+        </div>
+      </div>
+      <div class="col-lg-5 offset-lg-1">
+        <div class="img" style="background-image:url('images/west-aerial.jpg')"></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ OUR PROCESS ============ -->
+<section class="process">
+  <div class="container-xxl">
+    <div class="eyebrow">Our process</div>
+    <h2 class="section-title">From first meeting to keys</h2>
+
+    <div class="row g-4 steps">
+      <div class="col-6 col-md-4 col-lg-2 step">
+        <div class="circle"><i class="fa-regular fa-comments"></i></div>
+        <div class="num">01</div>
+        <h3>Consultation</h3>
+        <p>Your block, budget and brief</p>
+      </div>
+      <div class="col-6 col-md-4 col-lg-2 step">
+        <div class="circle"><i class="fa-solid fa-pencil"></i></div>
+        <div class="num">02</div>
+        <h3>Design</h3>
+        <p>Floorplan and selections</p>
+      </div>
+      <div class="col-6 col-md-4 col-lg-2 step">
+        <div class="circle"><i class="fa-solid fa-file-circle-check"></i></div>
+        <div class="num">03</div>
+        <h3>Approvals</h3>
+        <p>Permits and council handled</p>
+      </div>
+      <div class="col-6 col-md-4 col-lg-2 step">
+        <div class="circle"><i class="fa-solid fa-helmet-safety"></i></div>
+        <div class="num">04</div>
+        <h3>Construction</h3>
+        <p>Regular updates on site</p>
+      </div>
+      <div class="col-6 col-md-4 col-lg-2 step">
+        <div class="circle"><i class="fa-solid fa-key"></i></div>
+        <div class="num">05</div>
+        <h3>Handover</h3>
+        <p>Final inspection and keys</p>
+      </div>
+      <div class="col-6 col-md-4 col-lg-2 step">
+        <div class="circle">
+          <!-- house with heart -->
+          <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M5 23 24 6l19 17"/>
+            <path d="M10 20v22h28V20"/>
+            <path d="M24 35.5s-6.5-4-6.5-8.3a3.7 3.7 0 0 1 6.5-2.4 3.7 3.7 0 0 1 6.5 2.4c0 4.3-6.5 8.3-6.5 8.3z"/>
+          </svg>
+        </div>
+        <div class="num">06</div>
+        <h3>After-care</h3>
+        <p>Support after you move in</p>
+      </div>
+    </div>
+
+    <div class="more">
+      <a href="#" class="link-u">See the full building process <i class="fa-solid fa-arrow-right"></i></a>
+    </div>
+  </div>
+</section>
+
+<!-- ============ VISIT US ============ -->
+<section class="visit">
+  <div class="container-xxl">
+    <div class="row align-items-center g-4 g-xl-5">
+      <div class="col-lg-8">
+        <div class="img" style="background-image:url('images/visit-bedroom.jpg')"></div>
+      </div>
+      <div class="col-lg-4">
+        <div class="eyebrow">Visit us</div>
+        <h2>Visit us in Truganina</h2>
+        <p class="desc">Meet our team and talk through your block, budget and plans.</p>
+        <div class="info"><i class="fa-solid fa-location-dot"></i><span>41B Bonview Circuit, Truganina VIC 3029</span></div>
+        <div class="info"><i class="fa-regular fa-clock"></i><span>Mon–Fri 9am–6pm · Sat 10am–5pm</span></div>
+        <div class="btn-wrap">
+          <a href="#" class="btn btn-gold">Plan a Visit <i class="fa-solid fa-arrow-right"></i></a>
+          <a href="#" class="btn btn-white">Get Directions</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CTA ============ -->
+<section class="cta">
+  <div class="container-xxl">
+    <h2>Start with a design consultation</h2>
+    <p>Bring your block details, budget and ideas. We’ll show you what fits and what’s included.</p>
+    <div class="actions">
+      <a href="#" class="btn btn-gold">Book a Design Consultation <i class="fa-solid fa-arrow-right"></i></a>
+      <a href="tel:1300256162" class="phone"><i class="fa-solid fa-phone"></i>1300 256 162</a>
+    </div>
+  </div>
+</section>
 
 <!-- ================= FOOTER ================= -->
 <footer class="site-footer">
@@ -147,6 +636,7 @@
     </div>
   </div>
 </footer>
+
 
 <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
 </body>
