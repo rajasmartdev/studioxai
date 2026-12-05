@@ -1,0 +1,478 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Custom Homes – The Valley Homes Group</title>
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="assets/styles.css">
+
+  <style>
+    :root { --navy: #0e1d45; --navy-dark: #0b1730; --gold: #b8925a; --cream: #fdf6ec; --text: #4d556b; --line: #e6d3b3; }
+    body { font-family: 'Nunito', system-ui, sans-serif; color: var(--text); margin: 0; }
+    h1, h2, h3, h4 { color: var(--navy); font-weight: 800; letter-spacing: -.02em; }
+    .img { background-color: #cfc9be; background-size: cover; background-position: center; width: 100%; }
+    .eyebrow { color: var(--gold); font-weight: 700; font-size: .9rem; letter-spacing: .28em; text-transform: uppercase; margin-bottom: .5rem; }
+    .section-title { font-size: clamp(2rem, 4.4vw, 3.3rem); line-height: 1.1; }
+
+    .btn-gold { background: var(--gold); color: #fff; border: 0; border-radius: 3px; font-weight: 600; padding: .95rem 1.6rem; }
+    .btn-gold:hover { background: #a67f49; color: #fff; }
+    .btn-outline-gold { background: transparent; color: var(--navy); border: 1px solid var(--gold); border-radius: 3px; font-weight: 600; padding: .95rem 1.6rem; }
+    .btn-outline-gold:hover { background: var(--gold); color: #fff; }
+    .btn i, .link-u i { margin-left: .5rem; font-size: .9em; }
+    .link-u { color: var(--navy); font-weight: 600; text-decoration: none; border-bottom: 1.5px solid var(--navy); padding-bottom: 3px; display: inline-block; }
+    .link-u:hover { color: var(--gold); border-color: var(--gold); }
+
+    /* ---------- BOOKING CARD ---------- */
+    .book-card { background: #fff; border: 1px solid #ddd; border-radius: 3px; padding: 1.6rem 1.9rem 1.5rem; box-shadow: 0 8px 30px rgba(0,0,0,.18); color: var(--navy); }
+    .book-card .step { font-size: .9rem; color: #444; margin-bottom: .25rem; }
+    .book-card h3 { font-size: 1.7rem; line-height: 1.15; margin-bottom: 1.2rem; }
+    .book-card .lbl { font-weight: 700; font-size: .95rem; color: var(--navy); margin-bottom: .6rem; display: block; }
+    .opts { display: flex; flex-wrap: wrap; gap: .6rem; margin-bottom: 1.4rem; }
+    .opt { border: 1px solid #333c52; background: #fff; color: var(--navy); border-radius: 3px; padding: .6rem 1rem; font-size: .9rem; font-family: inherit; cursor: pointer; }
+    .opt.active { background: var(--gold); border-color: var(--gold); color: #fff; }
+    .book-card select { border: 1px solid #333c52; border-radius: 3px; padding: .85rem 1rem; font-size: .95rem; color: var(--navy); margin-bottom: 1.5rem; }
+    .book-card select:focus { box-shadow: 0 0 0 .2rem rgba(184,146,90,.3); border-color: var(--gold); }
+    .book-card .btn-gold { width: 100%; padding: 1.05rem 1rem; }
+    .book-card .note { text-align: center; font-size: .85rem; color: #666; margin: .9rem 0 0; }
+
+    /* ---------- HERO ---------- */
+    .hero { position: relative; background: #12203d url('images/custom-hero.jpg') center / cover no-repeat; padding: 4.5rem 0; color: #fff; min-height: 640px; display: flex; align-items: center; }
+    .hero::before { content: ""; position: absolute; inset: 0; background: linear-gradient(90deg, rgba(11,23,48,.92) 0%, rgba(11,23,48,.65) 38%, rgba(11,23,48,0) 62%); }
+    .hero .container-xxl { position: relative; z-index: 1; }
+    .hero .eyebrow { color: #d7b06c; letter-spacing: .25em; margin-bottom: .8rem; }
+    .hero h1 { color: #fff; font-size: clamp(2.5rem, 5.2vw, 4.2rem); line-height: 1.08; margin-bottom: 1.5rem; }
+    .hero h1 span { color: #d7a95a; display: block; }
+    .hero .lead { font-size: 1.3rem; max-width: 32rem; line-height: 1.45; margin-bottom: 1.6rem; font-weight: 400; }
+    .tick-list { list-style: none; padding: 0; margin: 0; }
+    .tick-list li { display: flex; align-items: center; gap: .9rem; margin-bottom: .9rem; font-size: 1.05rem; }
+    .tick { width: 30px; height: 30px; border-radius: 50%; background: var(--gold); color: #fff; display: inline-flex; align-items: center; justify-content: center; font-size: .8rem; flex-shrink: 0; }
+    @media (max-width: 991.98px) {
+      .hero { padding: 3rem 0; }
+      .hero::before { background: linear-gradient(180deg, rgba(11,23,48,.9), rgba(11,23,48,.7)); }
+    }
+
+    /* ---------- IS THIS YOU ---------- */
+    .isyou { background: #fff; padding: 5rem 0 4.5rem; text-align: center; }
+    .isyou .eyebrow { letter-spacing: .4em; }
+    .isyou .section-title { margin-bottom: 3.5rem; }
+    .you-col { padding: 0 2rem; }
+    @media (min-width: 768px) { .you-col + .you-col { border-left: 1px solid var(--line); } }
+    .you-circle { width: 160px; height: 160px; border: 2px solid var(--gold); border-radius: 50%; margin: 0 auto 1.8rem; display: flex; align-items: center; justify-content: center; color: var(--gold); font-size: 3.4rem; }
+    .you-circle svg { width: 3.8rem; height: 3.8rem; }
+    .you-col h3 { font-size: 2rem; margin-bottom: .6rem; }
+    .you-col p { font-size: 1.35rem; line-height: 1.4; max-width: 20rem; margin: 0 auto; }
+    @media (max-width: 767.98px) { .you-col { margin-bottom: 2.5rem; } }
+
+    /* ---------- HOW IT WORKS ---------- */
+    .how { background: var(--cream); padding: 4.5rem 0 4rem; text-align: center; }
+    .how .eyebrow { letter-spacing: .4em; }
+    .how .section-title { margin-bottom: 2rem; }
+    .how-grid { max-width: 1180px; margin: 0 auto; }
+    .how-item { padding: 1.2rem 1rem 1.4rem; }
+    .how-item .n { color: var(--gold); font-size: clamp(3.4rem, 6vw, 4.8rem); font-weight: 300; line-height: 1; margin-bottom: .6rem; }
+    .how-item h3 { font-size: 1.5rem; margin-bottom: .2rem; }
+    .how-item p { font-size: 1.15rem; margin: 0; }
+    @media (min-width: 768px) {
+      .how-item:nth-child(3n+2), .how-item:nth-child(3n+3) { border-left: 1px solid var(--line); }
+      .how-item:nth-child(n+4) { border-top: 1px solid var(--line); }
+      .how-item:nth-child(n+4)::before { content: none; }
+    }
+    @media (max-width: 767.98px) { .how-item + .how-item { border-top: 1px solid var(--line); } }
+
+    /* ---------- COMPLETED HOMES ---------- */
+    .done { background: #fff; padding: 4.5rem 0 4rem; }
+    .done .section-title { margin-bottom: 0; }
+    .gal { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; margin-bottom: 1.4rem; }
+    .gal .big { grid-column: 1 / -1; aspect-ratio: 16 / 7.4; }
+    .gal .sm { aspect-ratio: 16 / 10; }
+    .done h3 { font-size: 1.9rem; margin-bottom: .4rem; }
+    .done .cap { font-size: 1.2rem; margin: 0; }
+
+    /* ---------- INCLUSIONS STRIP ---------- */
+    .incl { background: var(--cream); padding: 4rem 0; text-align: center; }
+    .incl .section-title { font-size: clamp(2rem, 4vw, 3rem); margin-bottom: 2rem; }
+    .incl-item { display: flex; align-items: center; gap: .9rem; text-align: left; font-size: 1.05rem; color: var(--navy); font-weight: 500; line-height: 1.35; padding: .5rem 1rem; height: 100%; }
+    @media (min-width: 992px) { .incl-col + .incl-col .incl-item { border-left: 1px solid var(--line); } }
+    .incl .more { margin-top: 2rem; }
+
+    /* ---------- FAQ ---------- */
+    .faq { background: #fff; padding: 5rem 0; }
+    .faq .section-title { font-size: clamp(2.2rem, 4.6vw, 3.4rem); }
+    .acc { border-top: 1px solid var(--line); }
+    .acc-item { border-bottom: 1px solid var(--line); }
+    .acc-btn { width: 100%; background: none; border: 0; text-align: left; padding: 1.5rem 0; font-family: inherit; font-weight: 800; font-size: 1.3rem; color: var(--navy); letter-spacing: -.02em; display: flex; justify-content: space-between; align-items: center; gap: 1rem; }
+    .acc-btn i { color: var(--gold); transition: transform .2s; }
+    .acc-btn[aria-expanded="true"] i { transform: rotate(180deg); }
+    .acc-body { padding: 0 0 1.6rem; font-size: 1.2rem; line-height: 1.5; max-width: 40rem; }
+    .acc-body p { margin: 0; }
+
+    /* ---------- FINAL CTA ---------- */
+    .final { position: relative; background: var(--navy-dark) url('images/custom-cta.jpg') center / cover no-repeat; padding: 5.5rem 0; color: #fff; }
+    .final::before { content: ""; position: absolute; inset: 0; background: rgba(11,23,48,.9); }
+    .final .container-xxl { position: relative; z-index: 1; }
+    .final h2 { color: #fff; font-size: clamp(2.4rem, 5.2vw, 4.2rem); line-height: 1.05; margin-bottom: 1.4rem; }
+    .final p { font-size: 1.6rem; line-height: 1.3; margin-bottom: 1.8rem; font-weight: 400; }
+    .final .tel { color: #fff; font-size: 2.2rem; font-weight: 500; text-decoration: underline; text-underline-offset: 6px; display: inline-flex; align-items: center; gap: 1rem; }
+    .final .tel i { color: var(--gold); font-size: 2rem; }
+    @media (max-width: 991.98px) { .final { padding: 3.5rem 0; } .final p { font-size: 1.25rem; } .final .tel { font-size: 1.7rem; } }
+  </style>
+</head>
+<body>
+
+    <!-- ================= HEADER ================= -->
+<header>
+  <!-- Top bar -->
+  <div class="topbar">
+    <div class="container-xxl">
+      <div class="d-flex flex-column flex-md-row justify-content-md-between align-items-center gap-1 gap-md-3 text-center text-md-start">
+        <div class="d-flex flex-wrap justify-content-center align-items-center">
+          <a href="tel:1300256162"><i class="bi bi-telephone-fill"></i>1300 256 162</a>
+          <span class="sep d-none d-sm-inline">|</span>
+          <a href="mailto:info@tvhgroup.com.au" class="ms-sm-0 ms-3"><i class="bi bi-envelope-fill"></i>info@tvhgroup.com.au</a>
+        </div>
+        <div class="d-none d-md-block">
+          <i class="bi bi-clock"></i>Mon–Fri 9am–6pm <span class="mx-1">|</span> Sat 10am–5pm
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Main navigation -->
+  <nav class="navbar navbar-expand-xl main-nav">
+    <div class="container-xxl">
+      <a class="navbar-brand me-xl-5" href="#" aria-label="The Valley Homes Group">
+        <span class="tvh-logo">
+          <span class="dot-tr"></span><span class="dot-bl"></span>
+          <span class="frame">
+            <span class="the">THE</span>
+            <span class="name">VALLEY HOMES</span>
+            <span class="group">GROUP</span>
+          </span>
+        </span>
+      </a>
+
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainMenu"
+              aria-controls="mainMenu" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="mainMenu">
+        <ul class="navbar-nav mx-xl-auto align-items-xl-center">
+          <li class="nav-item"><a class="nav-link active" href="/">Home Designs</a></li>
+          <li class="nav-item"><a class="nav-link" href="custom-homes.html">Custom Homes</a></li>
+          <li class="nav-item"><a class="nav-link" href="#">House &amp; Land</a></li>
+          <li class="nav-item"><a class="nav-link" href="#">Knockdown Rebuild</a></li>
+          <li class="nav-item"><a class="nav-link" href="#">Inclusions</a></li>
+          <li class="nav-item"><a class="nav-link" href="#">Projects</a></li>
+          <li class="nav-item"><a class="nav-link" href="#">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="#">Contact</a></li>
+        </ul>
+        <a href="#" class="btn btn-consult">Book a Consultation</a>
+      </div>
+    </div>
+  </nav>
+</header>
+
+<!-- ============ HERO ============ -->
+<section class="hero">
+  <div class="container-xxl">
+    <div class="row align-items-center g-4">
+      <div class="col-lg-7">
+        <div class="eyebrow">Custom home builder</div>
+        <h1>Your block.<br>Your design.<span>More included as standard.</span></h1>
+        <p class="lead">Custom single and double storey homes designed around your land, budget and family, across Melbourne’s west.</p>
+        <ul class="tick-list">
+          <li><span class="tick"><i class="fa-solid fa-check"></i></span>Designed for your block and budget</li>
+          <li><span class="tick"><i class="fa-solid fa-check"></i></span>Inclusions listed before you sign</li>
+          <li><span class="tick"><i class="fa-solid fa-check"></i></span>One team from first meeting to handover</li>
+        </ul>
+      </div>
+      <div class="col-lg-5 col-xl-4 offset-xl-1">
+        <div class="book-card js-book">
+          <div class="step">Step 1 of 3</div>
+          <h3>Book a free design consultation</h3>
+          <span class="lbl">What are you building?</span>
+          <div class="opts">
+            <button type="button" class="opt active">Custom home</button>
+            <button type="button" class="opt">Single storey</button>
+            <button type="button" class="opt">Double storey</button>
+            <button type="button" class="opt">House &amp; land</button>
+            <button type="button" class="opt">Knockdown rebuild</button>
+          </div>
+          <label class="lbl" for="land1">Your land</label>
+          <select id="land1" class="form-select">
+            <option>I own titled land</option>
+            <option>Land settling soon</option>
+            <option>I need land</option>
+            <option>Knockdown rebuild site</option>
+          </select>
+          <button type="button" class="btn btn-gold">Book a Free Design Consultation <i class="fa-solid fa-arrow-right"></i></button>
+          <p class="note">Takes 60 seconds. No obligation.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ IS THIS YOU ============ -->
+<section class="isyou">
+  <div class="container-xxl">
+    <div class="eyebrow">Is this you?</div>
+    <h2 class="section-title">Built on your land, around your life.</h2>
+    <div class="row">
+      <div class="col-12 col-md-4 you-col">
+        <div class="you-circle"><i class="fa-solid fa-map-location-dot"></i></div>
+        <h3>You own land</h3>
+        <p>Titled or settling soon, anywhere across the west.</p>
+      </div>
+      <div class="col-12 col-md-4 you-col">
+        <div class="you-circle">
+          <svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M6 30 28 10l8 7V9h6v13"/>
+            <path d="M12 27v25h32"/>
+            <rect x="22" y="32" width="9" height="9"/>
+            <path d="M58 30 38 50l-5 11 11-5 20-20z" transform="scale(.8) translate(14 6)"/>
+          </svg>
+        </div>
+        <h3>You want it tailored</h3>
+        <p>Layout, façade and finishes chosen around your family.</p>
+      </div>
+      <div class="col-12 col-md-4 you-col">
+        <div class="you-circle"><i class="fa-solid fa-file-circle-check"></i></div>
+        <h3>You want certainty</h3>
+        <p>Inclusions, price and process clear before you commit.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ HOW IT WORKS ============ -->
+<section class="how">
+  <div class="container-xxl">
+    <div class="eyebrow">How it works</div>
+    <h2 class="section-title">From first meeting to keys</h2>
+    <div class="row how-grid g-0">
+      <div class="col-12 col-md-4 how-item"><div class="n">01</div><h3>Initial consultation</h3><p>Your needs, budget and block</p></div>
+      <div class="col-12 col-md-4 how-item"><div class="n">02</div><h3>Design development</h3><p>A custom floorplan for your land</p></div>
+      <div class="col-12 col-md-4 how-item"><div class="n">03</div><h3>Material selection</h3><p>Finishes, fixtures and fittings</p></div>
+      <div class="col-12 col-md-4 how-item"><div class="n">04</div><h3>Approvals</h3><p>Permits, engineering and council</p></div>
+      <div class="col-12 col-md-4 how-item"><div class="n">05</div><h3>Construction</h3><p>Built with regular updates</p></div>
+      <div class="col-12 col-md-4 how-item"><div class="n">06</div><h3>Handover</h3><p>Final inspection and keys</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ RECENTLY COMPLETED ============ -->
+<section class="done">
+  <div class="container-xxl">
+    <div class="d-flex flex-wrap justify-content-between align-items-end gap-3 mb-4">
+      <div>
+        <div class="eyebrow">Recently completed</div>
+        <h2 class="section-title">Homes we’ve handed over</h2>
+      </div>
+      <a href="#" class="btn btn-outline-gold">See all completed homes <i class="fa-solid fa-arrow-right"></i></a>
+    </div>
+    <div class="row g-4 g-xl-5">
+      <div class="col-12 col-lg-6">
+        <div class="gal">
+          <div class="img big" style="background-image:url('images/done-1-alfresco.jpg')"></div>
+          <div class="img sm" style="background-image:url('images/done-1-kitchen.jpg')"></div>
+          <div class="img sm" style="background-image:url('images/done-1-stairs.jpg')"></div>
+        </div>
+        <h3>Double storey, Truganina</h3>
+        <p class="cap">Brick and render façade, open-plan kitchen and alfresco.</p>
+      </div>
+      <div class="col-12 col-lg-6">
+        <div class="gal">
+          <div class="img big" style="background-image:url('images/done-2-bedroom.jpg')"></div>
+          <div class="img sm" style="background-image:url('images/done-2-bedroom-2.jpg')"></div>
+          <div class="img sm" style="background-image:url('images/done-2-bathroom.jpg')"></div>
+        </div>
+        <h3>Double storey, Tarneit</h3>
+        <p class="cap">Bright living spaces and a light-filled main bedroom.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ MORE INCLUDED AS STANDARD ============ -->
+<section class="incl">
+  <div class="container-xxl">
+    <h2 class="section-title">More included as standard</h2>
+    <div class="row g-2 justify-content-center">
+      <div class="col-6 col-md-4 col-lg incl-col"><div class="incl-item"><span class="tick"><i class="fa-solid fa-check"></i></span><span>Architect-designed floorplans</span></div></div>
+      <div class="col-6 col-md-4 col-lg incl-col"><div class="incl-item"><span class="tick"><i class="fa-solid fa-check"></i></span><span>Site-specific engineering</span></div></div>
+      <div class="col-6 col-md-4 col-lg incl-col"><div class="incl-item"><span class="tick"><i class="fa-solid fa-check"></i></span><span>Stone benchtops</span></div></div>
+      <div class="col-6 col-md-4 col-lg incl-col"><div class="incl-item"><span class="tick"><i class="fa-solid fa-check"></i></span><span>900mm stainless steel appliances</span></div></div>
+      <div class="col-6 col-md-4 col-lg incl-col"><div class="incl-item"><span class="tick"><i class="fa-solid fa-check"></i></span><span>Downlights throughout</span></div></div>
+      <div class="col-6 col-md-4 col-lg incl-col"><div class="incl-item"><span class="tick"><i class="fa-solid fa-check"></i></span><span>Builder’s warranty</span></div></div>
+    </div>
+    <div class="more"><a href="#" class="link-u">See the full inclusions list <i class="fa-solid fa-arrow-right"></i></a></div>
+  </div>
+</section>
+
+<!-- ============ FAQ ============ -->
+<section class="faq">
+  <div class="container-xxl">
+    <div class="row g-4 g-lg-5">
+      <div class="col-lg-5 d-flex align-items-center">
+        <div>
+          <div class="eyebrow">Questions</div>
+          <h2 class="section-title">Before you start</h2>
+        </div>
+      </div>
+      <div class="col-lg-7">
+        <div class="acc" id="faqAcc">
+          <div class="acc-item">
+            <button class="acc-btn" type="button" data-bs-toggle="collapse" data-bs-target="#f1" aria-expanded="true">How long does a custom build take?<i class="fa-solid fa-chevron-down"></i></button>
+            <div id="f1" class="collapse show" data-bs-parent="#faqAcc"><div class="acc-body"><p>Typically 6–9 months from first consultation to handover, depending on design and council approvals.</p></div></div>
+          </div>
+          <div class="acc-item">
+            <button class="acc-btn collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#f2" aria-expanded="false">What’s included in the price?<i class="fa-solid fa-chevron-down"></i></button>
+            <div id="f2" class="collapse" data-bs-parent="#faqAcc"><div class="acc-body"><p>Every standard inclusion is listed before you sign. See the full inclusions list for details.</p></div></div>
+          </div>
+          <div class="acc-item">
+            <button class="acc-btn collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#f3" aria-expanded="false">Can I make changes during construction?<i class="fa-solid fa-chevron-down"></i></button>
+            <div id="f3" class="collapse" data-bs-parent="#faqAcc"><div class="acc-body"><p>Add your answer here.</p></div></div>
+          </div>
+          <div class="acc-item">
+            <button class="acc-btn collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#f4" aria-expanded="false">Do you build in my suburb?<i class="fa-solid fa-chevron-down"></i></button>
+            <div id="f4" class="collapse" data-bs-parent="#faqAcc"><div class="acc-body"><p>We build across Truganina, Tarneit, Wyndham Vale, Rockbank and Melton.</p></div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ READY TO DESIGN ============ -->
+<section class="final">
+  <div class="container-xxl">
+    <div class="row align-items-center g-5">
+      <div class="col-lg-7">
+        <h2>Ready to design your custom home?</h2>
+        <p>Tell us about your block and plans.<br>We’ll respond within 24 hours.</p>
+        <a href="tel:1300256162" class="tel"><i class="fa-solid fa-phone"></i>1300 256 162</a>
+      </div>
+      <div class="col-lg-5 col-xl-4 offset-xl-1">
+        <div class="book-card js-book">
+          <div class="step">Step 1 of 3</div>
+          <h3>Book a free design consultation</h3>
+          <span class="lbl">What are you building?</span>
+          <div class="opts">
+            <button type="button" class="opt active">Custom home</button>
+            <button type="button" class="opt">Single storey</button>
+            <button type="button" class="opt">Double storey</button>
+            <button type="button" class="opt">House &amp; land</button>
+            <button type="button" class="opt">Knockdown rebuild</button>
+          </div>
+          <label class="lbl" for="land2">Your land</label>
+          <select id="land2" class="form-select">
+            <option>I own titled land</option>
+            <option>Land settling soon</option>
+            <option>I need land</option>
+            <option>Knockdown rebuild site</option>
+          </select>
+          <button type="button" class="btn btn-gold">Book a Free Design Consultation <i class="fa-solid fa-arrow-right"></i></button>
+          <p class="note">Takes 60 seconds. No obligation.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= FOOTER ================= -->
+<footer class="site-footer">
+  <div class="container-xxl">
+    <div class="row">
+
+      <!-- Brand -->
+      <div class="col-12 col-lg-3 footer-col">
+        <a href="#" aria-label="The Valley Homes Group">
+          <span class="tvh-logo">
+            <span class="dot-tr"></span><span class="dot-bl"></span>
+            <span class="frame">
+              <span class="the">THE</span>
+              <span class="name">VALLEY HOMES</span>
+              <span class="group">GROUP</span>
+            </span>
+          </span>
+        </a>
+        <p class="footer-tagline">We don’t think about houses.<br>We think about homes.</p>
+        <p class="footer-abn">ABN 54 641 336 138</p>
+      </div>
+
+      <!-- Explore -->
+      <div class="col-12 col-sm-6 col-lg-3 footer-col divided">
+        <h6>Explore</h6>
+        <ul>
+          <li><a href="#">Home Designs</a></li>
+          <li><a href="#">Inclusions</a></li>
+          <li><a href="#">Projects</a></li>
+          <li><a href="#">Contact</a></li>
+          <li><a href="#">Building Process</a></li>
+          <li><a href="#">About</a></li>
+        </ul>
+      </div>
+
+      <!-- Services -->
+      <div class="col-12 col-sm-6 col-lg-3 footer-col divided">
+        <h6>Services</h6>
+        <ul>
+          <li><a href="#">Custom Homes</a></li>
+          <li><a href="#">House &amp; Land</a></li>
+          <li><a href="#">Knockdown Rebuild</a></li>
+        </ul>
+      </div>
+
+      <!-- Visit & Contact -->
+      <div class="col-12 col-lg-3 footer-col divided">
+        <h6>Visit &amp; Contact</h6>
+
+        <div class="contact-item top">
+          <i class="bi bi-geo-alt-fill"></i>
+          <span>41B Bonview Circuit,<br>Truganina VIC 3029</span>
+        </div>
+        <div class="contact-item">
+          <i class="bi bi-telephone-fill"></i>
+          <a href="tel:1300256162">1300 256 162</a>
+        </div>
+        <div class="contact-item">
+          <i class="bi bi-envelope-fill"></i>
+          <a href="mailto:info@tvhgroup.com.au">info@tvhgroup.com.au</a>
+        </div>
+
+        <div class="social">
+          <a href="#" aria-label="Facebook"><i class="bi bi-facebook"></i></a>
+          <a href="#" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+          <a href="#" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a>
+        </div>
+      </div>
+
+    </div>
+
+    <div class="footer-bottom">
+      © 2026 The Valley Homes Group Australia Pty Ltd
+    </div>
+  </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script>
+  // single-select option buttons inside each booking card
+  document.querySelectorAll('.js-book').forEach(function (card) {
+    card.querySelectorAll('.opt').forEach(function (btn) {
+      btn.addEventListener('click', function () {
+        card.querySelectorAll('.opt').forEach(function (b) { b.classList.remove('active'); });
+        btn.classList.add('active');
+      });
+    });
+  });
+</script>
+</body>
+</html>
