@@ -41,12 +41,12 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--v2-primary);outline
 
 /* ---------- Desktop nav ---------- */
 .sbe-nav{display:none;align-items:center;gap:3rem;margin-left:auto;margin-right:1rem}
-.sbe-nav .sbe-link{font-size:1.3rem;font-weight:400;padding:.5rem 0;border-bottom:2px solid transparent;display:inline-block}
+.sbe-nav .sbe-link{font-size:1rem;font-weight:600;padding:.5rem 0;border-bottom:2px solid transparent;display:inline-block}
 .sbe-nav .sbe-link:hover{color:var(--v2-primary)}
-.sbe-accent{color:var(--v2-accent)!important;font-weight:400!important}
+.sbe-accent{color:var(--v2-accent)!important;font-weight:600!important}
 .sbe-dd{display:flex;align-items:center;gap:.25rem}
 .sbe-dd .sbe-link{padding-right:0}
-.sbe-dd.open .sbe-link{border-bottom-color:var(--v2-text-dark);font-weight:700}
+.sbe-dd.open .sbe-link{border-bottom-color:var(--v2-text-dark);font-weight:600}
 .sbe-caret{background:none;border:0;padding:.35rem;display:inline-flex;transition:transform .2s;color:var(--v2-text-dark)}
 .sbe-dd.open .sbe-caret{transform:rotate(180deg)}
 
@@ -64,7 +64,7 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--v2-primary);outline
 .sbe-col-label{font-size:.68rem;color:var(--sbe-faint);margin:.35rem 0 .9rem}
 .sbe-item{display:grid;grid-template-columns:14px 1fr;column-gap:.4rem;padding:.2rem 0;margin-bottom:.9rem}
 .sbe-item svg{margin-top:.2rem;color:var(--v2-text-dark)}
-.sbe-item strong{font-size:.8rem;font-weight:600;display:block}
+.sbe-item strong{font-size:.9rem;font-weight:600;display:block}
 .sbe-item span{font-size:.66rem;color:var(--sbe-faint);display:block;margin-top:.15rem}
 .sbe-item:hover strong{color:var(--v2-primary)}
 .sbe-mega-foot{grid-column:1 / -1;border-top:1px solid var(--sbe-line);padding-top:.9rem;margin-top:-.2rem}
@@ -96,7 +96,7 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--v2-primary);outline
   .sbe-logo{margin-right:0}
   .sbe-call .short{display:none}
   .sbe-call .long{display:inline}
-  .sbe-call{font-size:1rem}
+  .sbe-call{font-size:0.9rem}
   .sbe-bar{min-height:72px}
 }
 @media (max-width:991.98px){
@@ -113,20 +113,20 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--v2-primary);outline
 <header class="sbe-header" id="sbeHeader">
   <div class="container position-relative">
     <div class="sbe-bar">
-      <a class="sbe-logo" href="/">Small Biz Enter</a>
+      <a class="sbe-logo" href="/"><img src="assets/logo.webp" alt="Small Biz Enter" height="50"></a>
 
       <!-- Desktop navigation -->
       <nav class="sbe-nav" aria-label="Main">
-        <a class="sbe-link" href="/">Home</a>
-        <a class="sbe-link sbe-accent" href="/google-ads">Google Ads</a>
+        <a class="sbe-link sbe-accent" href="index.html">Home</a>
+        <a class="sbe-link" href="google-ads.html">Google Ads</a>
         <div class="sbe-dd" id="svcDd">
-          <a class="sbe-link" href="/services">Services</a>
+          <a class="sbe-link" href="services.html">Services</a>
           <button class="sbe-caret" id="svcCaret" type="button" aria-expanded="false" aria-controls="megaMenu" aria-label="Open services menu">
             <svg width="12" height="12" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M2 4.2l4 4 4-4"/></svg>
           </button>
         </div>
-        <a class="sbe-link" href="/about">About</a>
-        <a class="sbe-link" href="/contact">Contact</a>
+        <a class="sbe-link" href="about.html">About</a>
+        <a class="sbe-link" href="contact.html">Contact</a>
       </nav>
 
       <a class="sbe-call" href="tel:+61410393639"><span class="short">Call</span><span class="long">Call +61 410 393 639</span></a>
@@ -144,25 +144,25 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--v2-primary);outline
         <div class="sbe-promo">
           <h6>Not sure which service you need?</h6>
           <p>Tell us about your business and we'll recommend where to start.</p>
-          <a class="btn-dark-pill" href="/book-a-call">Book a free strategy call</a>
+          <a class="btn-dark-pill" href="tel:+61410393639">Book a free strategy call</a>
           <small>or call +61 410 393 639</small>
         </div>
 
         <div>
           <div class="sbe-col-label">Get found and get leads</div>
-          <a class="sbe-item" href="/google-ads">
+          <a class="sbe-item" href="google-ads.html">
             <svg width="11" height="11" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9l6-6M4 3h5v5"/></svg>
             <div><strong>Google Ads</strong><span>Paid search campaigns that reach people looking now.</span></div>
           </a>
-          <a class="sbe-item" href="/facebook-meta-ads">
+          <a class="sbe-item" href="facebook-meta-ads.html">
             <svg width="11" height="11" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9l6-6M4 3h5v5"/></svg>
             <div><strong>Facebook &amp; Meta Ads</strong><span>Paid campaigns on Facebook and Instagram.</span></div>
           </a>
-          <a class="sbe-item" href="/seo">
+          <a class="sbe-item" href="seo.html">
             <svg width="11" height="11" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9l6-6M4 3h5v5"/></svg>
             <div><strong>SEO Services</strong><span>Be easier to find in organic search.</span></div>
           </a>
-          <a class="sbe-item" href="/social-media">
+          <a class="sbe-item" href="social-media-ads.html">
             <svg width="11" height="11" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9l6-6M4 3h5v5"/></svg>
             <div><strong>Social Media Management</strong><span>Planning, posting and community management.</span></div>
           </a>
@@ -170,26 +170,26 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--v2-primary);outline
 
         <div>
           <div class="sbe-col-label">Build your brand and platforms</div>
-          <a class="sbe-item" href="/brand-identity">
+          <a class="sbe-item" href="brand-identity.html">
             <svg width="11" height="11" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9l6-6M4 3h5v5"/></svg>
             <div><strong>Brand Identity &amp; Graphic Design</strong><span>Logos, guidelines and marketing materials.</span></div>
           </a>
-          <a class="sbe-item" href="/video">
+          <a class="sbe-item" href="video-production-ads.html">
             <svg width="11" height="11" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9l6-6M4 3h5v5"/></svg>
             <div><strong>Video Production &amp; Video Ads</strong><span>Brand videos, reels and video ads.</span></div>
           </a>
-          <a class="sbe-item" href="/website-design">
+          <a class="sbe-item" href="website-development.html">
             <svg width="11" height="11" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9l6-6M4 3h5v5"/></svg>
             <div><strong>Website Design &amp; Development</strong><span>Fast, mobile-friendly sites and online stores.</span></div>
           </a>
-          <a class="sbe-item" href="/mobile-apps">
+          <a class="sbe-item" href="mobile-app-development.html">
             <svg width="11" height="11" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9l6-6M4 3h5v5"/></svg>
             <div><strong>Mobile App Development</strong><span>iOS and Android apps, from idea to launch.</span></div>
           </a>
         </div>
 
         <div class="sbe-mega-foot">
-          <a class="sbe-viewall" href="/services">View all services
+          <a class="sbe-viewall" href="services.html">View all services
             <svg width="16" height="12" viewBox="0 0 16 12" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M1 6h13M10 2l4 4-4 4"/></svg>
           </a>
         </div>
@@ -200,37 +200,37 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--v2-primary);outline
   <!-- Mobile panel (no descriptions on phones) -->
   <div class="sbe-mobile" id="mobilePanel">
     <div class="sbe-mobile-scroll">
-      <a class="sbe-row" href="/">Home</a>
-      <a class="sbe-row sbe-accent" href="/google-ads">Google Ads</a>
+      <a class="sbe-row" href="index.html">Home</a>
+      <a class="sbe-row sbe-accent" href="google-ads.html">Google Ads</a>
       <button class="sbe-row is-services" id="mSvcBtn" type="button" aria-expanded="false" aria-controls="mSvcList">
         <span>Services</span>
         <svg class="chev" width="12" height="12" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M2 4.2l4 4 4-4"/></svg>
       </button>
       <div class="sbe-sub" id="mSvcList">
         <div class="lbl">Get found and get leads</div>
-        <a href="/google-ads">Google Ads</a>
-        <a href="/facebook-meta-ads">Facebook &amp; Meta Ads</a>
-        <a href="/seo">SEO Services</a>
-        <a href="/social-media">Social Media Management</a>
+        <a href="google-ads.html">Google Ads</a>
+        <a href="facebook-meta-ads.html">Facebook &amp; Meta Ads</a>
+        <a href="seo.html">SEO Services</a>
+        <a href="social-media-ads.html">Social Media Management</a>
         <div class="lbl">Build your brand and platforms</div>
-        <a href="/brand-identity">Brand Identity &amp; Graphic Design</a>
-        <a href="/video">Video Production &amp; Video Ads</a>
-        <a href="/website-design">Website Design &amp; Development</a>
-        <a href="/mobile-apps">Mobile App Development</a>
-        <a class="viewall" href="/services">View all services</a>
+        <a href="brand-identity.html">Brand Identity &amp; Graphic Design</a>
+        <a href="video-production.html">Video Production &amp; Video Ads</a>
+        <a href="website-development.html">Website Design &amp; Development</a>
+        <a href="mobile-app-development.html">Mobile App Development</a>
+        <a class="viewall" href="services.html">View all services</a>
       </div>
-      <a class="sbe-row" href="/about">About</a>
-      <a class="sbe-row" href="/contact">Contact</a>
+      <a class="sbe-row" href="about.html">About</a>
+      <a class="sbe-row" href="contact.html">Contact</a>
     </div>
-    <div class="sbe-mobile-cta"><a href="/book-a-call">Book a free strategy call</a></div>
+    <div class="sbe-mobile-cta"><a href="tel:+61410393639">Book a free strategy call</a></div>
   </div>
 </header>
 
-<!-- Demo content only – not part of the navbar -->
-<main class="container demo">
-  <div class="ph">Page content (example only). Not part of the menu.</div>
-  <div style="height:120vh"></div>
-</main>
+
+
+
+
+
 
 <script>
 (function(){

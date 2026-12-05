@@ -1,0 +1,195 @@
+:root {
+      --navy: #0b1730;
+      --navy-line: #3a4a66;
+      --gold: #c9a05a;
+      --gold-btn: #b8925a;
+      --ink: #14213d;
+      --white: #ffffff;
+    }
+
+    body {
+      font-family: 'Outfit', system-ui, sans-serif;
+      margin: 0;
+      color: var(--ink);
+    }
+
+    /* ---------- LOGO (CSS version – swap for <img> if you have the file) ---------- */
+    .tvh-logo {
+      position: relative;
+      display: inline-block;
+      background: #fff;
+      padding: 14px 18px;
+      line-height: 1;
+    }
+    .tvh-logo .frame {
+      position: relative;
+      border: 2px solid #f2d23c;
+      padding: 18px 12px 16px;
+      text-align: center;
+    }
+    .tvh-logo .frame::before,
+    .tvh-logo .frame::after {
+      content: "";
+      position: absolute;
+      width: 5px; height: 5px;
+      border-radius: 50%;
+      background: #f2d23c;
+    }
+    .tvh-logo .frame::before { top: -9px; left: -9px; box-shadow: 0 0 0 0 transparent; }
+    .tvh-logo .frame::after  { bottom: -9px; right: -9px; }
+    .tvh-logo .dot-tr, .tvh-logo .dot-bl {
+      position: absolute; width: 5px; height: 5px; border-radius: 50%; background: #f2d23c;
+    }
+    .tvh-logo .dot-tr { top: 5px; right: 5px; }
+    .tvh-logo .dot-bl { bottom: 5px; left: 5px; }
+    .tvh-logo .the,
+    .tvh-logo .group {
+      position: absolute;
+      left: 50%;
+      transform: translateX(-50%);
+      background: #fff;
+      padding: 0 6px;
+      font-size: .62rem;
+      font-weight: 500;
+      color: #111;
+      letter-spacing: .02em;
+    }
+    .tvh-logo .the   { top: -7px; }
+    .tvh-logo .group { bottom: -7px; }
+    .tvh-logo .name {
+      font-size: 1.05rem;
+      font-weight: 600;
+      color: #111;
+      white-space: nowrap;
+      letter-spacing: .01em;
+    }
+
+    /* ---------- TOP BAR ---------- */
+    .topbar {
+      background: var(--navy);
+      color: #fff;
+      font-size: .95rem;
+      padding: .7rem 0;
+    }
+    .topbar a { color: #fff; text-decoration: none; }
+    .topbar i { color: var(--gold); margin-right: .5rem; }
+    .topbar .sep { margin: 0 1.1rem; opacity: .9; }
+
+    /* ---------- MAIN NAV ---------- */
+    .main-nav {
+      background: #fff;
+      padding: .75rem 0;
+      box-shadow: 0 1px 0 rgba(0,0,0,.05);
+    }
+    .main-nav .tvh-logo { padding: 8px 12px; }
+    .main-nav .tvh-logo .frame { padding: 14px 10px 12px; }
+    .main-nav .tvh-logo .name { font-size: .95rem; }
+
+    .main-nav .nav-link {
+      color: var(--ink);
+      font-size: .92rem;
+      font-weight: 400;
+      padding: .55rem 0;
+      margin: 0 .95rem;
+      border-bottom: 3px solid transparent;
+      transition: color .2s, border-color .2s;
+    }
+    .main-nav .nav-link:hover { color: var(--gold-btn); }
+    .main-nav .nav-link.active {
+      color: var(--ink);
+      border-bottom-color: var(--gold-btn);
+    }
+
+    .btn-consult {
+      background: var(--gold-btn);
+      color: #fff;
+      font-weight: 500;
+      font-size: 1.05rem;
+      padding: .85rem 1.9rem;
+      border-radius: 4px;
+      border: 0;
+      white-space: nowrap;
+      box-shadow: 0 2px 6px rgba(0,0,0,.18);
+      transition: background .2s;
+    }
+    .btn-consult:hover { background: #a67f49; color: #fff; }
+
+    .navbar-toggler { border-color: rgba(20,33,61,.35); }
+    .navbar-toggler:focus { box-shadow: 0 0 0 .2rem rgba(184,146,90,.35); }
+
+    @media (max-width: 1199.98px) {
+      .main-nav .nav-link {
+        margin: 0;
+        padding: .75rem 0;
+        border-bottom: 1px solid #eee;
+      }
+      .main-nav .nav-link.active { border-bottom-color: var(--gold-btn); }
+      .btn-consult { margin-top: 1rem; width: 100%; }
+    }
+
+    /* ---------- FOOTER ---------- */
+    .site-footer {
+      background: var(--navy);
+      color: #fff;
+      padding-top: 4rem;
+    }
+    .site-footer .tvh-logo { padding: 18px 22px; }
+    .site-footer .tvh-logo .frame { padding: 22px 14px 20px; }
+    .site-footer .tvh-logo .name { font-size: 1.3rem; }
+
+    .footer-tagline {
+      font-size: 1.5rem;
+      font-weight: 300;
+      line-height: 1.35;
+      margin: 1.6rem 0 1.8rem;
+    }
+    .footer-abn { font-weight: 300; font-size: 1.05rem; opacity: .85; margin: 0; }
+
+    .footer-col h6 {
+      color: var(--gold);
+      font-weight: 600;
+      font-size: 1.05rem;
+      letter-spacing: .28em;
+      text-transform: uppercase;
+      margin-bottom: 1.6rem;
+    }
+    .footer-col ul { list-style: none; padding: 0; margin: 0; }
+    .footer-col li { margin-bottom: 1rem; }
+    .footer-col a {
+      color: #fff;
+      text-decoration: none;
+      font-size: 1.2rem;
+      font-weight: 300;
+      transition: color .2s;
+    }
+    .footer-col a:hover { color: var(--gold); }
+
+    /* vertical dividers between columns (desktop only) */
+    @media (min-width: 992px) {
+      .footer-col.divided { border-left: 1px solid var(--navy-line); padding-left: 3.5rem; }
+    }
+
+    .contact-item { display: flex; align-items: center; gap: 1.2rem; margin-bottom: 1.4rem; }
+    .contact-item i { color: var(--gold); font-size: 1.8rem; width: 2rem; text-align: center; flex-shrink: 0; }
+    .contact-item span, .contact-item a { font-size: 1.2rem; font-weight: 300; line-height: 1.4; color: #fff; text-decoration: none; word-break: break-word; }
+    .contact-item.top { align-items: flex-start; }
+
+    .social { display: flex; gap: 1.6rem; margin-top: 2rem; }
+    .social a { color: var(--gold); font-size: 2.2rem; line-height: 1; transition: color .2s; }
+    .social a:hover { color: #fff; }
+
+    .footer-bottom {
+      border-top: 1px solid var(--navy-line);
+      margin-top: 3rem;
+      padding: 2rem 0 2.2rem;
+      text-align: center;
+      font-size: 1.05rem;
+      font-weight: 300;
+    }
+
+    @media (max-width: 991.98px) {
+      .site-footer { padding-top: 3rem; }
+      .footer-col { margin-top: 1.5rem; }
+      .footer-col.divided { border-top: 1px solid var(--navy-line); padding-top: 2rem; }
+      .footer-tagline { font-size: 1.3rem; }
+    }
