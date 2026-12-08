@@ -90,16 +90,17 @@
     .main-nav .nav-link {
       color: var(--ink);
       font-size: .92rem;
-      font-weight: 400;
+      font-weight: 500;
       padding: .55rem 0;
       margin: 0 .55rem;
-      border-bottom: 3px solid transparent;
+      border-bottom: 2px solid transparent;
       transition: color .2s, border-color .2s;
     }
     .main-nav .nav-link:hover { color: var(--gold-btn); }
     .main-nav .nav-link.active {
       color: var(--ink);
       border-bottom-color: var(--gold-btn);
+      padding-left: 3px; padding-right: 3px;
     }
 
     .btn-consult {
