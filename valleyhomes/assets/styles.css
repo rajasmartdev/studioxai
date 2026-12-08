@@ -100,7 +100,7 @@
     .main-nav .nav-link.active {
       color: var(--ink);
       border-bottom-color: var(--gold-btn);
-      padding-left: 3px; padding-right: 3px;
+      padding-left: 0; padding-right: 0;
     }
 
     .btn-consult {
