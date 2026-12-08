@@ -173,7 +173,7 @@
     }
 
     .contact-item { display: flex; align-items: center; gap: 1.2rem; margin-bottom: 1.4rem; }
-    .contact-item i { color: var(--gold); font-size: 1.8rem; width: 2rem; text-align: center; flex-shrink: 0; }
+    .contact-item i { color: var(--gold); font-size: 1.5rem; width: 2rem; text-align: center; flex-shrink: 0; }
     .contact-item span, .contact-item a { font-size: 1.2rem; font-weight: 300; line-height: 1.4; color: #fff; text-decoration: none; word-break: break-word; }
     .contact-item.top { align-items: flex-start; }
 
