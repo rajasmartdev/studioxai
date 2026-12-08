@@ -90,7 +90,7 @@
       font-size: .92rem;
       font-weight: 400;
       padding: .55rem 0;
-      margin: 0 .95rem;
+      margin: 0 .55rem;
       border-bottom: 3px solid transparent;
       transition: color .2s, border-color .2s;
     }
@@ -105,7 +105,7 @@
       color: #fff;
       font-weight: 500;
       font-size: 1.05rem;
-      padding: .85rem 1.9rem;
+      padding: .85rem 1rem;
       border-radius: 4px;
       border: 0;
       white-space: nowrap;
