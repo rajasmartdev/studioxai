@@ -1,0 +1,381 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Inclusions – The Valley Homes Group</title>
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="assets/styles.css">
+
+  <style>
+    :root { --navy: #0e1d45; --navy-dark: #0b1730; --gold: #b8925a; --cream: #fdf8ef; --text: #5a6379; --line: #e6d3b3; }
+    body { font-family: 'Nunito', system-ui, sans-serif; color: var(--text); margin: 0; }
+    h1, h2, h3, h4 { color: var(--navy); font-weight: 800; letter-spacing: -.02em; }
+    .img { background-color: #cfc9be; background-size: cover; background-position: center; width: 100%; }
+    .eyebrow { color: var(--gold); font-weight: 700; font-size: .95rem; letter-spacing: .3em; text-transform: uppercase; margin-bottom: .6rem; }
+    .section-title { font-size: clamp(2.2rem, 4.8vw, 3.6rem); line-height: 1.08; font-weight: 900; letter-spacing: -.035em; }
+
+    .btn-gold { background: var(--gold); color: #fff; border: 0; border-radius: 3px; font-weight: 600; padding: 1rem 1.7rem; font-size: 1.05rem; }
+    .btn-gold:hover { background: #a67f49; color: #fff; }
+    .btn-outline-navy { background: #fff; color: var(--navy); border: 1px solid var(--navy); border-radius: 3px; font-weight: 600; padding: 1rem 1.7rem; font-size: 1.05rem; }
+    .btn-outline-navy:hover { background: var(--navy); color: #fff; }
+    .btn i { margin-left: .5rem; font-size: .9em; }
+    .tick { width: 34px; height: 34px; border-radius: 50%; background: var(--gold); color: #fff; display: inline-flex; align-items: center; justify-content: center; font-size: .8rem; flex-shrink: 0; }
+
+    /* ---------- HERO ---------- */
+    .hero { background: #fff; overflow: hidden; }
+    .hero .row { min-height: 600px; }
+    .hero-text { padding: 4rem 0 4rem; display: flex; flex-direction: column; justify-content: center; }
+    .hero h1 { font-size: clamp(2.8rem, 5.6vw, 4.8rem); line-height: 1; font-weight: 900; letter-spacing: -.04em; margin-bottom: .5rem; }
+    .hero h2.sub { color: var(--gold); font-size: clamp(1.7rem, 3.2vw, 2.6rem); font-weight: 800; letter-spacing: -.03em; margin-bottom: 1.2rem; }
+    .hero p { font-size: 1.4rem; line-height: 1.4; color: #5b6479; margin-bottom: 2rem; max-width: 34rem; }
+    .hero .pic { height: 100%; min-height: 600px; }
+    @media (max-width: 991.98px) { .hero .row { min-height: 0; } .hero .pic { min-height: 320px; } .hero-text { padding: 3rem 0 2.5rem; } .hero p { font-size: 1.2rem; } }
+    @media (min-width: 992px) { .hero .pic-col { padding: 0; } }
+
+    /* ---------- INCLUDED IN EVERY HOME ---------- */
+    .included { background: var(--cream); padding: 3.5rem 0 4rem; }
+    .included .section-title { margin-bottom: 2rem; }
+    .inc-card { background: #fff; border-radius: 3px; box-shadow: 0 1px 4px rgba(0,0,0,.08); overflow: hidden; height: 100%; }
+    .inc-card .img { aspect-ratio: 16 / 10.8; }
+    .inc-body { padding: 1.5rem 1.6rem 1.7rem; }
+    .inc-body h3 { font-size: 1.9rem; margin-bottom: 1.1rem; font-weight: 800; }
+    .inc-body ul { list-style: none; padding: 0; margin: 0; }
+    .inc-body li { display: flex; align-items: center; gap: 1.1rem; color: var(--navy); font-size: 1.15rem; margin-bottom: .8rem; line-height: 1.3; }
+    .inc-body .tick { width: 36px; height: 36px; }
+
+    /* ---------- UPGRADES / NOT INCLUDED ---------- */
+    .extras { background: #fff; padding: 3.5rem 0 4rem; }
+    .box { border: 1.5px solid var(--gold); border-radius: 4px; padding: 1.4rem 1.6rem 1.5rem; height: 100%; display: flex; gap: 1.2rem; }
+    .box.dark { border-color: var(--navy); }
+    .box .ic { width: 62px; height: 62px; border-radius: 50%; background: var(--gold); color: #fff; display: flex; align-items: center; justify-content: center; font-size: 1.6rem; flex-shrink: 0; }
+    .box.dark .ic { background: var(--navy); }
+    .box h3 { font-size: 2.1rem; margin: 0; line-height: 1.1; font-weight: 900; letter-spacing: -.03em; }
+    .box .note { font-size: 1.02rem; margin: .1rem 0 .7rem; color: #4a5368; }
+    .box ul { list-style: none; padding: 0; margin: 0; }
+    .box li { display: flex; align-items: center; gap: 1rem; color: var(--navy); font-size: 1rem; margin-bottom: .45rem; }
+    .box li .tick { width: 25px; height: 25px; font-size: .65rem; }
+    .box li .minus { width: 25px; height: 25px; border-radius: 50%; border: 1.5px solid var(--gold); color: var(--gold); display: inline-flex; align-items: center; justify-content: center; font-size: .6rem; flex-shrink: 0; }
+    @media (max-width: 575.98px) { .box { flex-direction: column; } }
+
+    /* ---------- HOW TO COMPARE ---------- */
+    .compare { background: var(--navy-dark); color: #fff; padding: 3.5rem 0; }
+    .compare .eyebrow { margin-bottom: .8rem; }
+    .compare h2 { color: #fff; font-size: clamp(2.2rem, 4.4vw, 3.5rem); line-height: 1.02; font-weight: 900; letter-spacing: -.04em; margin: 0; }
+    @media (min-width: 992px) { .compare .steps-col { border-left: 1px solid #3a4a66; padding-left: 4rem; } }
+    .c-item { display: flex; align-items: center; gap: 1.6rem; padding: 1.1rem 0; font-size: 1.3rem; border-bottom: 1px solid #3a4a66; }
+    .c-item:last-child { border-bottom: 0; }
+    .c-item .num { width: 56px; height: 56px; border: 2px solid var(--gold); border-radius: 50%; display: flex; align-items: center; justify-content: center; font-weight: 700; font-size: 1.15rem; flex-shrink: 0; }
+
+    /* ---------- TALK TO OUR TEAM ---------- */
+    .talk { background: var(--cream); padding: 2.8rem 0 3.5rem; text-align: center; }
+    .talk h2 { font-size: clamp(2.4rem, 5vw, 3.7rem); font-weight: 900; letter-spacing: -.04em; margin-bottom: .4rem; }
+    .talk p { font-size: 1.3rem; color: #5b6479; margin-bottom: 1.6rem; }
+    .talk .actions { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 2.2rem; }
+    .talk .phone { color: var(--navy); font-weight: 600; font-size: 1.9rem; text-decoration: underline; text-underline-offset: 5px; display: inline-flex; align-items: center; gap: .9rem; }
+    .talk .phone i { color: var(--gold); font-size: 1.7rem; text-decoration: none; }
+    .talk .btn-gold { padding: 1.3rem 3rem; font-size: 1.15rem; }
+    @media (max-width: 767.98px) { .talk p { font-size: 1.1rem; } .talk .phone { font-size: 1.5rem; } }
+  </style>
+</head>
+<body>
+
+<!-- ================= HEADER ================= -->
+<header>
+  <!-- Top bar -->
+  <div class="topbar">
+    <div class="container-xxl">
+      <div class="d-flex flex-column flex-md-row justify-content-md-between align-items-center gap-1 gap-md-3 text-center text-md-start">
+        <div class="d-flex flex-wrap justify-content-center align-items-center">
+          <a href="tel:1300256162"><i class="bi bi-telephone-fill"></i>1300 256 162</a>
+          <span class="sep d-none d-sm-inline">|</span>
+          <a href="mailto:info@tvhgroup.com.au" class="ms-sm-0 ms-3"><i class="bi bi-envelope-fill"></i>info@tvhgroup.com.au</a>
+        </div>
+        <div class="d-none d-md-block">
+          <i class="bi bi-clock"></i>Mon–Fri 9am–6pm <span class="mx-1">|</span> Sat 10am–5pm
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Main navigation -->
+  <nav class="navbar navbar-expand-xl main-nav">
+    <div class="container-fluid">
+      <a class="navbar-brand" href="#" aria-label="The Valley Homes Group">
+        <img src="assets/images/logo.jpeg" width="130" alt="The Valley Homes Group">
+      </a>
+
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainMenu"
+              aria-controls="mainMenu" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="mainMenu">
+        <ul class="navbar-nav mx-xl-auto align-items-xl-center">
+          <li class="nav-item"><a class="nav-link active" href="index.html">Home Designs</a></li>
+          <li class="nav-item"><a class="nav-link" href="custom-homes.html">Custom Homes</a></li>
+          <li class="nav-item"><a class="nav-link" href="#">House &amp; Land</a></li>
+          <li class="nav-item"><a class="nav-link" href="#">Knockdown Rebuild</a></li>
+          <li class="nav-item"><a class="nav-link" href="#">Inclusions</a></li>
+          <li class="nav-item"><a class="nav-link" href="#">Projects</a></li>
+          <li class="nav-item"><a class="nav-link" href="#">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="#">Contact</a></li>
+        </ul>
+        <a href="#" class="btn btn-consult">Book a Consultation</a>
+      </div>
+    </div>
+  </nav>
+</header>
+
+<!-- ============ HERO ============ -->
+<section class="hero">
+  <div class="container-fluid px-0">
+    <div class="row g-0">
+      <div class="col-lg-6 d-flex">
+        <div class="hero-text ms-auto w-100 px-4 px-lg-5" style="max-width: 760px;">
+          <div class="eyebrow">What’s included</div>
+          <h1>More included as standard.</h1>
+          <h2 class="sub">Here’s exactly what that means.</h2>
+          <p>Every Valley Homes build includes the items below, with upgrades and exclusions stated clearly.</p>
+          <div class="d-flex flex-wrap gap-3">
+            <a href="#" class="btn btn-gold">Book a Design Consultation <i class="fa-solid fa-arrow-right"></i></a>
+            <a href="#" class="btn btn-outline-navy">Download inclusions (PDF)</a>
+          </div>
+        </div>
+      </div>
+      <div class="col-lg-6 pic-col">
+        <div class="img pic" style="background-image:url('images/inc-hero-kitchen.jpg')"></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ INCLUDED IN EVERY HOME ============ -->
+<section class="included">
+  <div class="container-xxl">
+    <div class="eyebrow">Standard inclusions</div>
+    <h2 class="section-title">Included in every home</h2>
+    <div class="row g-4">
+      <div class="col-12 col-md-6 col-lg-4">
+        <div class="inc-card">
+          <div class="img" style="background-image:url('images/inc-design.jpg')"></div>
+          <div class="inc-body">
+            <h3>Design &amp; structure</h3>
+            <ul>
+              <li><span class="tick"><i class="fa-solid fa-check"></i></span>Architect-designed floorplans</li>
+              <li><span class="tick"><i class="fa-solid fa-check"></i></span>Site-specific engineering</li>
+              <li><span class="tick"><i class="fa-solid fa-check"></i></span>Premium façade options</li>
+              <li><span class="tick"><i class="fa-solid fa-check"></i></span>Full colour selections</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+      <div class="col-12 col-md-6 col-lg-4">
+        <div class="inc-card">
+          <div class="img" style="background-image:url('images/inc-kitchen.jpg')"></div>
+          <div class="inc-body">
+            <h3>Kitchen</h3>
+            <ul>
+              <li><span class="tick"><i class="fa-solid fa-check"></i></span>Stone benchtops</li>
+              <li><span class="tick"><i class="fa-solid fa-check"></i></span>900mm stainless steel appliances</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+      <div class="col-12 col-md-6 col-lg-4">
+        <div class="inc-card">
+          <div class="img" style="background-image:url('images/inc-floors.jpg')"></div>
+          <div class="inc-body">
+            <h3>Floors, ceilings &amp; lighting</h3>
+            <ul>
+              <li><span class="tick"><i class="fa-solid fa-check"></i></span>Quality floor tiles</li>
+              <li><span class="tick"><i class="fa-solid fa-check"></i></span>Carpet to bedrooms</li>
+              <li><span class="tick"><i class="fa-solid fa-check"></i></span>Downlights throughout</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+      <div class="col-12 col-md-6 col-lg-4">
+        <div class="inc-card">
+          <div class="img" style="background-image:url('images/inc-outside.jpg')"></div>
+          <div class="inc-body">
+            <h3>Outside</h3>
+            <ul>
+              <li><span class="tick"><i class="fa-solid fa-check"></i></span>Driveway and paths</li>
+              <li><span class="tick"><i class="fa-solid fa-check"></i></span>Landscaping allowance</li>
+              <li><span class="tick"><i class="fa-solid fa-check"></i></span>Fencing allowance</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+      <div class="col-12 col-md-6 col-lg-4">
+        <div class="inc-card">
+          <div class="img" style="background-image:url('images/inc-energy.jpg')"></div>
+          <div class="inc-body">
+            <h3>Energy</h3>
+            <ul>
+              <li><span class="tick"><i class="fa-solid fa-check"></i></span>Energy-efficiency features</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+      <div class="col-12 col-md-6 col-lg-4">
+        <div class="inc-card">
+          <div class="img" style="background-image:url('images/inc-peace.jpg')"></div>
+          <div class="inc-body">
+            <h3>Peace of mind</h3>
+            <ul>
+              <li><span class="tick"><i class="fa-solid fa-check"></i></span>Fixed site costs</li>
+              <li><span class="tick"><i class="fa-solid fa-check"></i></span>12-month maintenance period</li>
+              <li><span class="tick"><i class="fa-solid fa-check"></i></span>Builder’s warranty</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ POPULAR UPGRADES / NOT INCLUDED ============ -->
+<section class="extras">
+  <div class="container-xxl">
+    <div class="row g-4">
+      <div class="col-lg-6">
+        <div class="box">
+          <div class="ic"><i class="fa-solid fa-plus"></i></div>
+          <div>
+            <h3>Popular upgrades</h3>
+            <p class="note">Available at extra cost.</p>
+            <ul>
+              <li><span class="tick"><i class="fa-solid fa-check"></i></span>Butler’s pantry</li>
+              <li><span class="tick"><i class="fa-solid fa-check"></i></span>Upgraded kitchen appliances</li>
+              <li><span class="tick"><i class="fa-solid fa-check"></i></span>Premium floor finishes</li>
+              <li><span class="tick"><i class="fa-solid fa-check"></i></span>Outdoor living area</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+      <div class="col-lg-6">
+        <div class="box dark">
+          <div class="ic"><i class="fa-solid fa-minus"></i></div>
+          <div>
+            <h3>Not included</h3>
+            <p class="note">Stated upfront so there are no surprises.</p>
+            <ul>
+              <li><span class="minus"><i class="fa-solid fa-minus"></i></span>Block of land</li>
+              <li><span class="minus"><i class="fa-solid fa-minus"></i></span>Stamp duty and government fees</li>
+              <li><span class="minus"><i class="fa-solid fa-minus"></i></span>Additional landscaping</li>
+              <li><span class="minus"><i class="fa-solid fa-minus"></i></span>Furnishings and décor</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ HOW TO COMPARE ============ -->
+<section class="compare">
+  <div class="container-xxl">
+    <div class="row align-items-center g-4 g-lg-5">
+      <div class="col-lg-6">
+        <div class="eyebrow">Before you sign</div>
+        <h2>How to compare builder quotes fairly</h2>
+      </div>
+      <div class="col-lg-6 steps-col">
+        <div class="c-item"><span class="num">1</span>Check what’s standard and what’s an allowance.</div>
+        <div class="c-item"><span class="num">2</span>Ask what site costs are included.</div>
+        <div class="c-item"><span class="num">3</span>Compare the same design, size and façade.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ TALK TO OUR TEAM ============ -->
+<section class="talk">
+  <div class="container-xxl">
+    <h2>Talk to our team</h2>
+    <p>Book a design consultation and we’ll walk you through every inclusion.</p>
+    <div class="actions">
+      <a href="#" class="btn btn-gold">Book a Design Consultation <i class="fa-solid fa-arrow-right"></i></a>
+      <a href="tel:1300256162" class="phone"><i class="fa-solid fa-phone"></i>1300 256 162</a>
+    </div>
+  </div>
+</section>
+
+<!-- ================= FOOTER ================= -->
+<footer class="site-footer">
+  <div class="container-xxl">
+    <div class="row">
+
+      <!-- Brand -->
+      <div class="col-12 col-lg-3 footer-col">
+        <a href="#" aria-label="The Valley Homes Group">
+          <img src="assets/images/logo.jpeg" width="230" alt="The Valley Homes Group">
+        </a>
+        <p class="footer-tagline">We don’t think about houses.<br>We think about homes.</p>
+        <p class="footer-abn">ABN 54 641 336 138</p>
+      </div>
+
+      <!-- Explore -->
+      <div class="col-12 col-sm-6 col-lg-3 footer-col divided">
+        <h6>Explore</h6>
+        <ul>
+          <li><a href="#">Home Designs</a></li>
+          <li><a href="#">Inclusions</a></li>
+          <li><a href="#">Projects</a></li>
+          <li><a href="#">Contact</a></li>
+          <li><a href="#">Building Process</a></li>
+          <li><a href="#">About</a></li>
+        </ul>
+      </div>
+
+      <!-- Services -->
+      <div class="col-12 col-sm-6 col-lg-3 footer-col divided">
+        <h6>Services</h6>
+        <ul>
+          <li><a href="#">Custom Homes</a></li>
+          <li><a href="#">House &amp; Land</a></li>
+          <li><a href="#">Knockdown Rebuild</a></li>
+        </ul>
+      </div>
+
+      <!-- Visit & Contact -->
+      <div class="col-12 col-lg-3 footer-col divided">
+        <h6>Visit &amp; Contact</h6>
+
+        <div class="contact-item top">
+          <i class="bi bi-geo-alt-fill"></i>
+          <span>41B Bonview Circuit,<br>Truganina VIC 3029</span>
+        </div>
+        <div class="contact-item">
+          <i class="bi bi-telephone-fill"></i>
+          <a href="tel:1300256162">1300 256 162</a>
+        </div>
+        <div class="contact-item">
+          <i class="bi bi-envelope-fill"></i>
+          <a href="mailto:info@tvhgroup.com.au">info@tvhgroup.com.au</a>
+        </div>
+
+        <div class="social">
+          <a href="#" aria-label="Facebook"><i class="bi bi-facebook"></i></a>
+          <a href="#" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+          <a href="#" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a>
+        </div>
+      </div>
+
+    </div>
+
+    <div class="footer-bottom">
+      © 2026 The Valley Homes Group Australia Pty Ltd
+    </div>
+  </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

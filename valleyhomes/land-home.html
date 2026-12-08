@@ -1,0 +1,522 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>House &amp; Land – The Valley Homes Group</title>
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;500;600;700;800;900&family=Raleway:wght@400;500;600&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="assets/styles.css">
+  <style>
+    :root { --navy: #0e1d45; --navy-dark: #0b1730; --gold: #b8925a; --cream: #f4f1ec; --text: #4d556b; --line: #e6d3b3; }
+    body { font-family: 'Raleway', system-ui, sans-serif; color: var(--text); margin: 0; }
+    h1, h2, h3, h4, .btn, .eyebrow, .opt, .lbl { font-family: 'Nunito', system-ui, sans-serif; }
+    h1, h2, h3, h4 { color: var(--navy); font-weight: 800; letter-spacing: -.02em; }
+    .img { background-color: #cfc9be; background-size: cover; background-position: center; width: 100%; }
+    .eyebrow { color: var(--gold); font-weight: 600; font-size: .9rem; letter-spacing: .28em; text-transform: uppercase; margin-bottom: .5rem; }
+    .section-title { font-size: clamp(2.1rem, 4.6vw, 3.5rem); line-height: 1.08; font-weight: 900; letter-spacing: -.03em; }
+
+    .btn-gold { background: var(--gold); color: #fff; border: 0; border-radius: 3px; font-weight: 600; padding: .95rem 1.6rem; }
+    .btn-gold:hover { background: #a67f49; color: #fff; }
+    .btn i, .link-u i { margin-left: .5rem; font-size: .9em; }
+
+    /* ---------- BOOKING CARD ---------- */
+    .book-card { background: #fff; border-radius: 3px; padding: 1.5rem 1.8rem 1.4rem; box-shadow: 0 8px 30px rgba(0,0,0,.2); color: var(--navy); }
+    .book-card .step { font-size: .85rem; color: #555; font-weight: 600; margin-bottom: .3rem; }
+    .book-card h3 { font-size: 1.65rem; line-height: 1.12; margin-bottom: 1.2rem; font-weight: 800; }
+    .book-card .lbl { font-weight: 700; font-size: .9rem; color: var(--navy); margin-bottom: .6rem; display: block; }
+    .opts { display: flex; flex-wrap: wrap; gap: .6rem; margin-bottom: 1.3rem; }
+    .opt { border: 1px solid #333c52; background: #fff; color: var(--navy); border-radius: 3px; padding: .6rem 1rem; font-size: .85rem; font-weight: 500; cursor: pointer; }
+    .opt.active { background: var(--gold); border-color: var(--gold); color: #fff; }
+    .book-card select { border: 1px solid #333c52; border-radius: 3px; padding: .8rem 1rem; font-size: .9rem; color: var(--navy); margin-bottom: 1.4rem; }
+    .book-card select:focus { box-shadow: 0 0 0 .2rem rgba(184,146,90,.3); border-color: var(--gold); }
+    .book-card .btn-gold { width: 100%; padding: 1rem; }
+    .book-card .note { text-align: center; font-size: .82rem; color: #666; margin: .8rem 0 0; }
+
+    /* ---------- HERO ---------- */
+    .hero { position: relative; background: #12203d url('images/hl-hero.jpg') center / cover no-repeat; color: #fff; min-height: 640px; display: flex; align-items: center; padding: 4rem 0; }
+    .hero::before { content: ""; position: absolute; inset: 0; background: linear-gradient(90deg, rgba(11,23,48,.92) 0%, rgba(11,23,48,.6) 35%, rgba(11,23,48,0) 60%); }
+    .hero .container-xxl { position: relative; z-index: 1; }
+    .hero .eyebrow { color: #d7b06c; letter-spacing: .25em; margin-bottom: 1rem; }
+    .hero h1 { color: #fff; font-size: clamp(2.8rem, 6vw, 5rem); line-height: 1.02; font-weight: 900; letter-spacing: -.035em; margin-bottom: 1.6rem; }
+    .hero h1 span { color: #cfa062; display: block; }
+    .hero .lead { font-size: 1.35rem; max-width: 30rem; line-height: 1.45; margin-bottom: 1.6rem; font-weight: 500; }
+    .tick-list { list-style: none; padding: 0; margin: 0; }
+    .tick-list li { display: flex; align-items: center; gap: .9rem; margin-bottom: .9rem; font-size: 1.1rem; }
+    .tick { width: 34px; height: 34px; border-radius: 50%; background: var(--gold); color: #fff; display: inline-flex; align-items: center; justify-content: center; font-size: .85rem; flex-shrink: 0; }
+    @media (max-width: 991.98px) { .hero { padding: 3rem 0; } .hero::before { background: linear-gradient(180deg, rgba(11,23,48,.9), rgba(11,23,48,.7)); } }
+
+    /* ---------- WHY ---------- */
+    .why { background: #fff; padding: 4.5rem 0 4rem; }
+    .why .section-title { margin-bottom: 3rem; }
+    .why-col { text-align: center; padding: 0 1.5rem; }
+    @media (min-width: 992px) { .why-col + .why-col { border-left: 1px solid var(--line); } }
+    .why-ic { height: 120px; display: flex; align-items: flex-end; justify-content: center; color: var(--gold); font-size: 5rem; margin-bottom: 1.4rem; }
+    .why-ic svg { width: 7.5rem; height: 7.5rem; }
+    .why-col h3 { font-size: 2rem; line-height: 1.15; margin-bottom: .7rem; font-weight: 800; }
+    .why-col p { font-size: 1.4rem; line-height: 1.3; margin: 0 auto; max-width: 19rem; }
+    @media (max-width: 991.98px) { .why-col { margin-bottom: 2.5rem; } }
+
+    /* ---------- HOW A PACKAGE WORKS ---------- */
+    .works { background: var(--cream); padding: 3.5rem 0; }
+    .works .section-title { font-size: clamp(2.1rem, 4.4vw, 3.3rem); margin-bottom: 1.4rem; }
+    .w-item { padding: 0 1.2rem 1rem; }
+    @media (min-width: 992px) { .w-item + .w-item { border-left: 1px solid #d9cfbe; } .w-item:first-child { padding-left: .5rem; } }
+    .w-item .n { color: var(--gold); font-family: 'Nunito', sans-serif; font-size: 4.2rem; font-weight: 400; line-height: 1; margin-bottom: .4rem; }
+    .w-item p { font-size: 1.2rem; line-height: 1.3; margin: 0; color: var(--text); }
+
+    /* ---------- INCLUDES STRIP ---------- */
+    .strip { background: #fff; padding: 2.4rem 0; }
+    .strip h3 { font-size: 2rem; line-height: 1.12; font-weight: 800; margin: 0; }
+    .s-item { display: flex; align-items: center; gap: .8rem; font-size: .95rem; color: var(--navy); line-height: 1.3; padding: .4rem 1rem; }
+    .s-item .tick { width: 30px; height: 30px; font-size: .75rem; }
+    @media (min-width: 992px) { .s-col + .s-col .s-item { border-left: 1px solid var(--line); } }
+    .strip .link-g { color: var(--gold); font-weight: 600; font-size: 1.05rem; text-decoration: underline; text-underline-offset: 4px; line-height: 1.35; display: inline-block; }
+    .strip .link-g:hover { color: var(--navy); }
+
+    /* ---------- WHERE WE BUILD ---------- */
+    .where { background: var(--cream); padding: 3.5rem 0 4rem; }
+    .where .section-title { font-size: clamp(2.1rem, 4.6vw, 3.5rem); margin-bottom: 1.6rem; }
+    .sub-card { background: var(--navy); border-radius: 4px; overflow: hidden; height: 100%; box-shadow: 0 2px 6px rgba(0,0,0,.15); }
+    .sub-card .img { aspect-ratio: 16 / 10; }
+    .sub-card .body { padding: 1.3rem 1.4rem 1.4rem; }
+    .sub-card h3 { color: #fff; font-size: 1.7rem; margin-bottom: .6rem; font-weight: 700; }
+    .sub-card a { color: #d9c29a; text-decoration: none; font-size: 1.15rem; font-weight: 500; }
+    .sub-card a:hover { color: #fff; }
+
+    /* ---------- AVAILABLE PACKAGES ---------- */
+    .pkgs { background: #f8f6f2; padding: 3rem 0 3.5rem; }
+    .pkgs .section-title { font-size: clamp(2.1rem, 4.4vw, 3.3rem); margin-bottom: 1.4rem; }
+    .pkg { background: #fff; border: 1px solid #ddd; border-radius: 4px; box-shadow: 0 2px 6px rgba(0,0,0,.08); overflow: hidden; height: 100%; padding-bottom: 1.2rem; }
+    .pkg .pic { position: relative; }
+    .pkg .pic .img { aspect-ratio: 16 / 7.5; }
+    .pkg .tag { position: absolute; top: 12px; left: 12px; background: var(--gold); color: #fff; font-family: 'Nunito', sans-serif; font-weight: 600; font-size: .9rem; padding: .3rem .7rem; border-radius: 2px; }
+    .pkg .rows { padding: .6rem 1.1rem .8rem; }
+    .pkg .row-i { display: flex; justify-content: space-between; padding: .3rem 0; font-size: .92rem; border-bottom: 1px solid #f0eeea; }
+    .pkg .row-i:last-child { border-bottom: 0; }
+    .pkg .row-i span:first-child { color: #666; }
+    .pkg .row-i span:last-child { color: var(--navy); font-weight: 500; }
+    .pkg .btn-outline { display: block; margin: 0 1.1rem; text-align: center; border: 1px solid var(--navy); color: var(--navy); border-radius: 3px; font-weight: 700; padding: .7rem; font-size: .95rem; }
+    .pkg .btn-outline:hover { background: var(--navy); color: #fff; }
+    .pkgs .all { text-align: center; margin-top: 1.4rem; }
+    .pkgs .all a { color: var(--gold); font-weight: 700; text-decoration: none; font-family: 'Nunito', sans-serif; }
+    .pkgs .all a:hover { color: var(--navy); }
+
+    /* ---------- FAQ ---------- */
+    .faq { background: #fff; padding: 4rem 0; }
+    .faq .section-title { font-size: clamp(2.4rem, 5vw, 3.8rem); line-height: 1; }
+    .acc-item { border: 1px solid #d5d8de; border-radius: 3px; margin-bottom: .9rem; background: #fff; }
+    .acc-item.open { background: var(--cream); border-color: var(--gold); }
+    .acc-btn { width: 100%; background: none; border: 0; text-align: left; padding: 1.2rem 1.6rem; font-family: 'Nunito', sans-serif; font-weight: 700; font-size: 1.2rem; color: var(--navy); display: flex; justify-content: space-between; align-items: center; gap: 1rem; }
+    .acc-btn i { transition: transform .2s; }
+    .acc-btn[aria-expanded="true"] i { transform: rotate(180deg); }
+    .acc-body { padding: 0 1.6rem 1.4rem; font-size: 1.1rem; line-height: 1.5; color: #6b7285; }
+    .acc-body p { margin: 0; }
+
+    /* ---------- FINAL CTA ---------- */
+    .final { position: relative; background: var(--navy-dark) url('images/hl-cta.jpg') center / cover no-repeat; color: #fff; padding: 7rem 0 4rem; }
+    .final::before { content: ""; position: absolute; inset: 0; background: linear-gradient(90deg, rgba(11,23,48,.92) 0%, rgba(11,23,48,.55) 40%, rgba(11,23,48,.05) 70%); }
+    .final .container-xxl { position: relative; z-index: 1; }
+    .final h2 { color: #fff; font-size: clamp(2.8rem, 6vw, 4.6rem); line-height: 1; font-weight: 900; letter-spacing: -.035em; margin-bottom: 1.4rem; }
+    .final p { font-size: 1.45rem; line-height: 1.3; margin-bottom: 1.6rem; font-weight: 500; }
+    .final .tel { color: #fff; font-family: 'Nunito', sans-serif; font-size: 2rem; text-decoration: underline; text-underline-offset: 6px; display: inline-flex; align-items: center; gap: 1rem; }
+    .final .tel i { color: var(--gold); font-size: 1.8rem; }
+    @media (max-width: 991.98px) { .final { padding: 3.5rem 0; } .final::before { background: rgba(11,23,48,.85); } .final p { font-size: 1.2rem; } }
+  </style>
+</head>
+<body>
+
+<!-- ================= HEADER ================= -->
+<header>
+  <!-- Top bar -->
+  <div class="topbar">
+    <div class="container-xxl">
+      <div class="d-flex flex-column flex-md-row justify-content-md-between align-items-center gap-1 gap-md-3 text-center text-md-start">
+        <div class="d-flex flex-wrap justify-content-center align-items-center">
+          <a href="tel:1300256162"><i class="bi bi-telephone-fill"></i>1300 256 162</a>
+          <span class="sep d-none d-sm-inline">|</span>
+          <a href="mailto:info@tvhgroup.com.au" class="ms-sm-0 ms-3"><i class="bi bi-envelope-fill"></i>info@tvhgroup.com.au</a>
+        </div>
+        <div class="d-none d-md-block">
+          <i class="bi bi-clock"></i>Mon–Fri 9am–6pm <span class="mx-1">|</span> Sat 10am–5pm
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Main navigation -->
+  <nav class="navbar navbar-expand-xl main-nav">
+    <div class="container-fluid">
+      <a class="navbar-brand" href="#" aria-label="The Valley Homes Group">
+        <img src="assets/images/logo.jpeg" width="130" alt="The Valley Homes Group">
+      </a>
+
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainMenu"
+              aria-controls="mainMenu" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="mainMenu">
+        <ul class="navbar-nav mx-xl-auto align-items-xl-center">
+          <li class="nav-item"><a class="nav-link active" href="index.html">Home Designs</a></li>
+          <li class="nav-item"><a class="nav-link" href="custom-homes.html">Custom Homes</a></li>
+          <li class="nav-item"><a class="nav-link" href="#">House &amp; Land</a></li>
+          <li class="nav-item"><a class="nav-link" href="#">Knockdown Rebuild</a></li>
+          <li class="nav-item"><a class="nav-link" href="#">Inclusions</a></li>
+          <li class="nav-item"><a class="nav-link" href="#">Projects</a></li>
+          <li class="nav-item"><a class="nav-link" href="#">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="#">Contact</a></li>
+        </ul>
+        <a href="#" class="btn btn-consult">Book a Consultation</a>
+      </div>
+    </div>
+  </nav>
+</header>
+
+<!-- ============ HERO ============ -->
+<section class="hero">
+  <div class="container-xxl">
+    <div class="row align-items-center g-4">
+      <div class="col-lg-7">
+        <div class="eyebrow">House &amp; Land</div>
+        <h1>Land + home.<span>Simplified.</span></h1>
+        <p class="lead">Land and a home designed for it, in Melbourne’s west growth areas.</p>
+        <ul class="tick-list">
+          <li><span class="tick"><i class="fa-solid fa-check"></i></span>One contract, one builder</li>
+          <li><span class="tick"><i class="fa-solid fa-check"></i></span>Truganina, Tarneit, Wyndham Vale and Rockbank</li>
+          <li><span class="tick"><i class="fa-solid fa-check"></i></span>More included as standard</li>
+        </ul>
+      </div>
+      <div class="col-lg-5 col-xl-4 offset-xl-1">
+        <div class="book-card js-book">
+          <div class="step">Step 1 of 3</div>
+          <h3>Tell us what you're looking for</h3>
+          <span class="lbl">What are you building?</span>
+          <div class="opts">
+            <button type="button" class="opt">Custom home</button>
+            <button type="button" class="opt">Single storey</button>
+            <button type="button" class="opt">Double storey</button>
+            <button type="button" class="opt active">House &amp; land</button>
+            <button type="button" class="opt">Knockdown rebuild</button>
+          </div>
+          <label class="lbl" for="land1">Your land</label>
+          <select id="land1" class="form-select">
+            <option>I need land</option>
+            <option>I own titled land</option>
+            <option>Land settling soon</option>
+          </select>
+          <button type="button" class="btn btn-gold">See Available Packages <i class="fa-solid fa-arrow-right"></i></button>
+          <p class="note">Takes 60 seconds. No obligation.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ WHY HOUSE & LAND ============ -->
+<section class="why">
+  <div class="container-xxl">
+    <div class="eyebrow">Why house &amp; land</div>
+    <h2 class="section-title">Everything in one package</h2>
+    <div class="row">
+      <div class="col-12 col-sm-6 col-lg-3 why-col">
+        <div class="why-ic">
+          <svg viewBox="0 0 120 100" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M8 94h104"/><path d="M38 94V50L72 14l34 36v44"/><path d="M38 50 72 14"/>
+            <rect x="50" y="56" width="14" height="14"/><path d="M76 94V66h14v28"/>
+            <circle cx="16" cy="42" r="9"/><path d="M16 51v43M16 66l-6-5M16 62l6-5"/>
+          </svg>
+        </div>
+        <h3>Land and home matched</h3>
+        <p>A design that suits your block and its rules</p>
+      </div>
+      <div class="col-12 col-sm-6 col-lg-3 why-col">
+        <div class="why-ic"><i class="fa-regular fa-file-lines" style="display:none"></i>
+          <svg viewBox="0 0 120 100" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M28 8h46l12 12v72H28z"/><path d="M38 34h34M38 50h34M38 66h20"/>
+            <path d="M104 14 112 22 76 68 64 72 68 60z"/>
+          </svg>
+        </div>
+        <h3>One contract, one builder</h3>
+        <p>One team from contract to keys</p>
+      </div>
+      <div class="col-12 col-sm-6 col-lg-3 why-col">
+        <div class="why-ic">
+          <svg viewBox="0 0 120 100" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M60 6c10 8 22 10 34 10v36c0 22-16 36-34 44C42 88 26 74 26 52V16c12 0 24-2 34-10z"/>
+            <path d="m44 50 12 12 22-24"/>
+          </svg>
+        </div>
+        <h3>More included as standard</h3>
+        <p>Quality inclusions without the upgrade list</p>
+      </div>
+      <div class="col-12 col-sm-6 col-lg-3 why-col">
+        <div class="why-ic">
+          <svg viewBox="0 0 120 100" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M60 4C46 4 38 14 38 26c0 16 22 40 22 40s22-24 22-40C82 14 74 4 60 4z"/><circle cx="60" cy="26" r="8"/>
+            <path d="M44 56 14 92h92L78 56"/>
+          </svg>
+        </div>
+        <h3>Growing suburbs</h3>
+        <p>Close to new schools, shops and transport</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ HOW A PACKAGE WORKS ============ -->
+<section class="works">
+  <div class="container-xxl">
+    <div class="eyebrow">How it works</div>
+    <h2 class="section-title">How a package works</h2>
+    <div class="row g-0">
+      <div class="col-6 col-md-4 col-lg w-item"><div class="n">01</div><p>Tell us your budget and area</p></div>
+      <div class="col-6 col-md-4 col-lg w-item"><div class="n">02</div><p>We match land and a design</p></div>
+      <div class="col-6 col-md-4 col-lg w-item"><div class="n">03</div><p>Review the package and inclusions</p></div>
+      <div class="col-6 col-md-4 col-lg w-item"><div class="n">04</div><p>Secure your land</p></div>
+      <div class="col-6 col-md-4 col-lg w-item"><div class="n">05</div><p>We build your home</p></div>
+      <div class="col-6 col-md-4 col-lg w-item"><div class="n">06</div><p>Move in</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ EVERY PACKAGE INCLUDES ============ -->
+<section class="strip">
+  <div class="container-xxl">
+    <div class="row align-items-center g-3">
+      <div class="col-12 col-lg-2"><h3>Every package includes more as standard</h3></div>
+      <div class="col-12 col-lg-10">
+        <div class="row g-2 align-items-center">
+          <div class="col-6 col-md-4 col-lg s-col"><div class="s-item"><span class="tick"><i class="fa-solid fa-check"></i></span><span>Stone benchtops</span></div></div>
+          <div class="col-6 col-md-4 col-lg s-col"><div class="s-item"><span class="tick"><i class="fa-solid fa-check"></i></span><span>900mm stainless steel appliances</span></div></div>
+          <div class="col-6 col-md-4 col-lg s-col"><div class="s-item"><span class="tick"><i class="fa-solid fa-check"></i></span><span>Driveway and paths</span></div></div>
+          <div class="col-6 col-md-4 col-lg s-col"><div class="s-item"><span class="tick"><i class="fa-solid fa-check"></i></span><span>Landscaping allowance</span></div></div>
+          <div class="col-6 col-md-4 col-lg s-col"><div class="s-item"><span class="tick"><i class="fa-solid fa-check"></i></span><span>Fencing allowance</span></div></div>
+          <div class="col-6 col-md-4 col-lg s-col"><div class="s-item"><a href="#" class="link-g">See the full inclusions list <i class="fa-solid fa-arrow-right"></i></a></div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ WHERE WE BUILD ============ -->
+<section class="where">
+  <div class="container-xxl">
+    <div class="eyebrow">Where we build</div>
+    <h2 class="section-title">Melbourne's west growth areas</h2>
+    <div class="row g-3">
+      <div class="col-12 col-sm-6 col-lg-3"><div class="sub-card"><div class="img" style="background-image:url('images/area-truganina.jpg')"></div><div class="body"><h3>Truganina</h3><a href="#">View packages <i class="fa-solid fa-arrow-right ms-1"></i></a></div></div></div>
+      <div class="col-12 col-sm-6 col-lg-3"><div class="sub-card"><div class="img" style="background-image:url('images/area-tarneit.jpg')"></div><div class="body"><h3>Tarneit</h3><a href="#">View packages <i class="fa-solid fa-arrow-right ms-1"></i></a></div></div></div>
+      <div class="col-12 col-sm-6 col-lg-3"><div class="sub-card"><div class="img" style="background-image:url('images/area-wyndham-vale.jpg')"></div><div class="body"><h3>Wyndham Vale</h3><a href="#">View packages <i class="fa-solid fa-arrow-right ms-1"></i></a></div></div></div>
+      <div class="col-12 col-sm-6 col-lg-3"><div class="sub-card"><div class="img" style="background-image:url('images/area-rockbank.jpg')"></div><div class="body"><h3>Rockbank</h3><a href="#">View packages <i class="fa-solid fa-arrow-right ms-1"></i></a></div></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ AVAILABLE PACKAGES ============ -->
+<section class="pkgs">
+  <div class="container-xxl">
+    <div class="eyebrow">Available packages</div>
+    <h2 class="section-title">Current house &amp; land packages</h2>
+    <div class="row g-4">
+      <div class="col-12 col-md-6 col-lg-4">
+        <div class="pkg">
+          <div class="pic"><div class="img" style="background-image:url('images/pkg-truganina.jpg')"></div><span class="tag">Truganina</span></div>
+          <div class="rows">
+            <div class="row-i"><span>Land size</span><span>To be confirmed</span></div>
+            <div class="row-i"><span>Home design</span><span>To be confirmed</span></div>
+            <div class="row-i"><span>Price</span><span>To be confirmed</span></div>
+          </div>
+          <a href="#" class="btn-outline">Enquire About This Package</a>
+        </div>
+      </div>
+      <div class="col-12 col-md-6 col-lg-4">
+        <div class="pkg">
+          <div class="pic"><div class="img" style="background-image:url('images/pkg-tarneit.jpg')"></div><span class="tag">Tarneit</span></div>
+          <div class="rows">
+            <div class="row-i"><span>Land size</span><span>To be confirmed</span></div>
+            <div class="row-i"><span>Home design</span><span>To be confirmed</span></div>
+            <div class="row-i"><span>Price</span><span>To be confirmed</span></div>
+          </div>
+          <a href="#" class="btn-outline">Enquire About This Package</a>
+        </div>
+      </div>
+      <div class="col-12 col-md-6 col-lg-4">
+        <div class="pkg">
+          <div class="pic"><div class="img" style="background-image:url('images/pkg-wyndham-vale.jpg')"></div><span class="tag">Wyndham Vale</span></div>
+          <div class="rows">
+            <div class="row-i"><span>Land size</span><span>To be confirmed</span></div>
+            <div class="row-i"><span>Home design</span><span>To be confirmed</span></div>
+            <div class="row-i"><span>Price</span><span>To be confirmed</span></div>
+          </div>
+          <a href="#" class="btn-outline">Enquire About This Package</a>
+        </div>
+      </div>
+    </div>
+    <div class="all"><a href="#">View all packages <i class="fa-solid fa-arrow-right ms-1"></i></a></div>
+  </div>
+</section>
+
+<!-- ============ FAQ ============ -->
+<section class="faq">
+  <div class="container-xxl">
+    <div class="row g-4 g-lg-5">
+      <div class="col-lg-4 d-flex align-items-center">
+        <div>
+          <div class="eyebrow">Questions</div>
+          <h2 class="section-title">Before you start</h2>
+        </div>
+      </div>
+      <div class="col-lg-8" id="faqAcc">
+        <div class="acc-item open">
+          <button class="acc-btn" type="button" data-bs-toggle="collapse" data-bs-target="#f1" aria-expanded="true">What does a package include?<i class="fa-solid fa-chevron-down"></i></button>
+          <div id="f1" class="collapse show" data-bs-parent="#faqAcc"><div class="acc-body"><p>Your block of land and a home design matched to it, with one builder managing the build from start to finish.</p></div></div>
+        </div>
+        <div class="acc-item">
+          <button class="acc-btn collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#f2" aria-expanded="false">How much deposit do I need?<i class="fa-solid fa-chevron-down"></i></button>
+          <div id="f2" class="collapse" data-bs-parent="#faqAcc"><div class="acc-body"><p>Add your answer here.</p></div></div>
+        </div>
+        <div class="acc-item">
+          <button class="acc-btn collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#f3" aria-expanded="false">Can I use the First Home Owner Grant?<i class="fa-solid fa-chevron-down"></i></button>
+          <div id="f3" class="collapse" data-bs-parent="#faqAcc"><div class="acc-body"><p>Add your answer here.</p></div></div>
+        </div>
+        <div class="acc-item">
+          <button class="acc-btn collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#f4" aria-expanded="false">Can I change the home design?<i class="fa-solid fa-chevron-down"></i></button>
+          <div id="f4" class="collapse" data-bs-parent="#faqAcc"><div class="acc-body"><p>Add your answer here.</p></div></div>
+        </div>
+        <div class="acc-item">
+          <button class="acc-btn collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#f5" aria-expanded="false">How long does it take to move in?<i class="fa-solid fa-chevron-down"></i></button>
+          <div id="f5" class="collapse" data-bs-parent="#faqAcc"><div class="acc-body"><p>Add your answer here.</p></div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FIND YOUR PACKAGE ============ -->
+<section class="final">
+  <div class="container-xxl">
+    <div class="row align-items-end g-5">
+      <div class="col-lg-7 align-self-center">
+        <h2>Find your package</h2>
+        <p>Tell us your budget and preferred suburb. We'll respond within 24 hours.</p>
+        <a href="tel:1300256162" class="tel"><i class="fa-solid fa-phone"></i>1300 256 162</a>
+      </div>
+      <div class="col-lg-5 col-xl-4 offset-xl-1">
+        <div class="book-card js-book">
+          <div class="step">Step 1 of 3</div>
+          <h3>Tell us what you’re looking for</h3>
+          <span class="lbl">What are you building?</span>
+          <div class="opts">
+            <button type="button" class="opt">Custom home</button>
+            <button type="button" class="opt">Single storey</button>
+            <button type="button" class="opt">Double storey</button>
+            <button type="button" class="opt active">House &amp; land</button>
+            <button type="button" class="opt">Knockdown rebuild</button>
+          </div>
+          <label class="lbl" for="land2">Your land</label>
+          <select id="land2" class="form-select">
+            <option>I need land</option>
+            <option>I own titled land</option>
+            <option>Land settling soon</option>
+          </select>
+          <button type="button" class="btn btn-gold">See Available Packages <i class="fa-solid fa-arrow-right"></i></button>
+          <p class="note">Takes 60 seconds. No obligation.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= FOOTER ================= -->
+<footer class="site-footer">
+  <div class="container-xxl">
+    <div class="row">
+
+      <!-- Brand -->
+      <div class="col-12 col-lg-3 footer-col">
+        <a href="#" aria-label="The Valley Homes Group">
+          <img src="assets/images/logo.jpeg" width="230" alt="The Valley Homes Group">
+        </a>
+        <p class="footer-tagline">We don’t think about houses.<br>We think about homes.</p>
+        <p class="footer-abn">ABN 54 641 336 138</p>
+      </div>
+
+      <!-- Explore -->
+      <div class="col-12 col-sm-6 col-lg-3 footer-col divided">
+        <h6>Explore</h6>
+        <ul>
+          <li><a href="#">Home Designs</a></li>
+          <li><a href="#">Inclusions</a></li>
+          <li><a href="#">Projects</a></li>
+          <li><a href="#">Contact</a></li>
+          <li><a href="#">Building Process</a></li>
+          <li><a href="#">About</a></li>
+        </ul>
+      </div>
+
+      <!-- Services -->
+      <div class="col-12 col-sm-6 col-lg-3 footer-col divided">
+        <h6>Services</h6>
+        <ul>
+          <li><a href="#">Custom Homes</a></li>
+          <li><a href="#">House &amp; Land</a></li>
+          <li><a href="#">Knockdown Rebuild</a></li>
+        </ul>
+      </div>
+
+      <!-- Visit & Contact -->
+      <div class="col-12 col-lg-3 footer-col divided">
+        <h6>Visit &amp; Contact</h6>
+
+        <div class="contact-item top">
+          <i class="bi bi-geo-alt-fill"></i>
+          <span>41B Bonview Circuit,<br>Truganina VIC 3029</span>
+        </div>
+        <div class="contact-item">
+          <i class="bi bi-telephone-fill"></i>
+          <a href="tel:1300256162">1300 256 162</a>
+        </div>
+        <div class="contact-item">
+          <i class="bi bi-envelope-fill"></i>
+          <a href="mailto:info@tvhgroup.com.au">info@tvhgroup.com.au</a>
+        </div>
+
+        <div class="social">
+          <a href="#" aria-label="Facebook"><i class="bi bi-facebook"></i></a>
+          <a href="#" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+          <a href="#" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a>
+        </div>
+      </div>
+
+    </div>
+
+    <div class="footer-bottom">
+      © 2026 The Valley Homes Group Australia Pty Ltd
+    </div>
+  </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script>
+  // single-select option buttons in each booking card
+  document.querySelectorAll('.js-book').forEach(function (card) {
+    card.querySelectorAll('.opt').forEach(function (btn) {
+      btn.addEventListener('click', function () {
+        card.querySelectorAll('.opt').forEach(function (b) { b.classList.remove('active'); });
+        btn.classList.add('active');
+      });
+    });
+  });
+  // FAQ: highlight the open item (cream background + gold border)
+  document.querySelectorAll('#faqAcc .collapse').forEach(function (panel) {
+    var item = panel.closest('.acc-item');
+    panel.addEventListener('show.bs.collapse', function () { item.classList.add('open'); });
+    panel.addEventListener('hide.bs.collapse', function () { item.classList.remove('open'); });
+  });
+</script>
+</body>
+</html>
