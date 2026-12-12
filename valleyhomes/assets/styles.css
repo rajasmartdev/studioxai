@@ -20,6 +20,7 @@
     h1, h2, h3, h4, .btn, .eyebrow { font-family: 'Plus Jakarta Sans', 'Inter', sans-serif; }
     h1, h2, h3, h4 { color: var(--navy); letter-spacing: -.03em; }
 
+    a{ text-decoration: none !important; }
   
 /* ---------- TOP BAR ---------- */
 .vh-topbar {
@@ -449,7 +450,7 @@
     .ch-acc-body p { margin: 0; }
 
     /* ---------- FINAL CTA ---------- */
-    .ch-final { position: relative; background: var(--navy-dark) url('images/custom-cta.jpg') center / cover no-repeat; padding: 5.5rem 0; color: #fff; }
+    .ch-final { position: relative; background: var(--navy-dark) url('../assets/images/img-2.jpg') center / cover no-repeat; padding: 5.5rem 0; color: #fff; }
     .ch-final::before { content: ""; position: absolute; inset: 0; background: rgba(11,23,48,.9); }
     .ch-final .container-xxl { position: relative; z-index: 1; }
     .ch-final h2 { color: #fff; font-size: clamp(2.4rem, 5.2vw, 4.2rem); line-height: 1.05; margin-bottom: 1.4rem; }
@@ -564,7 +565,7 @@
     .hl-acc-body p { margin: 0; }
 
     /* ---------- FINAL CTA ---------- */
-    .hl-final { position: relative; background: var(--navy-dark) url('images/hl-cta.jpg') center / cover no-repeat; color: #fff; padding: 7rem 0 4rem; }
+    .hl-final { position: relative; background: var(--navy-dark) url('../assets/images/img-12.jpg') center / cover no-repeat; color: #fff; padding: 7rem 0 4rem; }
     .hl-final::before { content: ""; position: absolute; inset: 0; background: linear-gradient(90deg, rgba(11,23,48,.92) 0%, rgba(11,23,48,.55) 40%, rgba(11,23,48,.05) 70%); }
     .hl-final .container-xxl { position: relative; z-index: 1; }
     .hl-final h2 { color: #fff; font-size: clamp(2.8rem, 6vw, 4.6rem); line-height: 1; font-weight: 900; letter-spacing: -.035em; margin-bottom: 1.4rem; }
@@ -655,7 +656,7 @@
     .kr-acc-body p { margin: 0; }
 
     /* ---------- FINAL CTA ---------- */
-    .kr-final { background: var(--navy-dark); color: #fff; padding: 4.5rem 0; }
+    .kr-final { position: relative; background: var(--navy-dark) url('../assets/images/img-11.jpg') center / cover no-repeat; color: #fff; padding: 7rem 0 4rem; }
     .kr-final h2 { color: #fff; font-size: clamp(2.8rem, 6vw, 5rem); line-height: 1.02; font-weight: 900; letter-spacing: -.035em; margin-bottom: 1.3rem; }
     .kr-final p { font-size: 1.6rem; line-height: 1.3; margin-bottom: 1.6rem; font-weight: 500; }
     .kr-final .kr-tel { color: #fff; font-family: 'Barlow', sans-serif; font-size: 2.1rem; font-weight: 500; text-decoration: underline; text-underline-offset: 6px; display: inline-flex; align-items: center; gap: 1rem; }
