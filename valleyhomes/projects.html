@@ -5,73 +5,20 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Home Designs – The Valley Homes Group</title>
 
-  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+      <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
   <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" rel="stylesheet">
-  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Barlow:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+
   <link rel="stylesheet" href="assets/styles.css">
 
   <style>
-    :root { --navy: #0e1d45; --navy-dark: #0b1730; --gold: #b8925a; --cream: #f4f0ea; --cream-2: #fdf9f2; --text: #5a6379; --line: #e6e2da; }
-    body { font-family: 'Barlow', sans-serif; color: var(--text); margin: 0; }
-    h1, h2, h3, h4 { color: var(--navy); font-weight: 800; letter-spacing: -.02em; }
-    .img { background-color: #cfc9be; background-size: cover; background-position: center; width: 100%; }
-    .eyebrow { color: var(--gold); font-weight: 700; font-size: .95rem; letter-spacing: .3em; text-transform: uppercase; margin-bottom: .5rem; }
-
-    .btn-gold { background: var(--gold); color: #fff; border: 0; border-radius: 3px; font-weight: 600; padding: 1.2rem 1.7rem; font-size: 1.25rem; }
-    .btn-gold:hover { background: #a67f49; color: #fff; }
-    .btn i { margin-left: .5rem; font-size: .9em; }
-    .link-u { color: var(--navy); font-weight: 600; text-decoration: none; border-bottom: 2px solid var(--navy); padding-bottom: 2px; display: inline-block; }
-    .link-u:hover { color: var(--gold); border-color: var(--gold); }
-    .link-u i { margin-left: .4rem; font-size: .85em; }
-
-    /* ---------- PAGE HEADER ---------- */
-    .page-head { background: var(--cream); padding: 3.2rem 0 2.4rem; }
-    .page-head h1 { font-size: clamp(2.3rem, 5vw, 4.1rem); line-height: 1.05; font-weight: 900; letter-spacing: -.04em; margin-bottom: 1rem; }
-    .page-head p { font-size: 1.5rem; line-height: 1.4; color: #5b6479; max-width: 40rem; margin: 0; font-weight: 400; }
-    @media (max-width: 767.98px) { .page-head p { font-size: 1.15rem; } }
-
-    /* ---------- FILTER BAR ---------- */
-    .filters { background: #fff; padding: 1.2rem 0; border-bottom: 1px solid var(--line); }
-    .filters .form-select { border: 1px solid #3b4660; border-radius: 3px; padding: .95rem 1rem; font-size: .95rem; color: var(--navy); font-weight: 500; }
-    .filters .form-select:focus { box-shadow: 0 0 0 .2rem rgba(184,146,90,.3); border-color: var(--gold); }
-    .showing { padding-left: 1.4rem; border-left: 1px solid #d5d5d5; color: var(--navy); font-weight: 500; line-height: 1.5; }
-    .showing a { color: #5b6479; font-size: .9rem; text-decoration: underline; text-underline-offset: 3px; }
-    .showing a:hover { color: var(--gold); }
-    @media (max-width: 991.98px) { .showing { border-left: 0; padding-left: 0; } }
-
-    /* ---------- DESIGN CARDS ---------- */
-    .designs { background: #fff; padding: 2.4rem 0 2rem; }
-    .design-card { border: 1px solid var(--line); background: #fff; height: 100%; border-radius: 2px; }
-    .design-card .img { aspect-ratio: 4 / 2.45; }
-    .design-body { padding: 1.5rem 1.4rem 1.3rem; }
-    .design-body h3 { font-size: 1.7rem; font-weight: 800; margin-bottom: .7rem; }
-    .specs { display: flex; flex-wrap: wrap; align-items: center; color: #4a5368; font-size: 1rem; margin-bottom: 1.1rem; row-gap: .4rem; }
-    .specs span { display: inline-flex; align-items: center; gap: .5rem; padding: 0 .8rem; border-left: 1px solid #cfd2d9; white-space: nowrap; }
-    .specs span:first-child { border-left: 0; padding-left: 0; }
-    .specs i { color: var(--gold); }
-    .price-row { display: flex; justify-content: space-between; align-items: center; gap: 1rem; }
-    .price { color: var(--gold); font-weight: 700; font-size: 1.75rem; letter-spacing: -.02em; }
-    .price-row .link-u { font-size: .95rem; border-bottom-width: 1.5px; }
-
-    /* ---------- NOT SURE CTA ---------- */
-    .notsure { background: var(--navy-dark); color: #fff; padding: 3.5rem 0; }
-    .notsure h2 { color: #fff; font-size: clamp(2.5rem, 5vw, 4.2rem); line-height: 1.02; font-weight: 900; letter-spacing: -.04em; margin-bottom: 1rem; }
-    .notsure p { font-size: 1.6rem; line-height: 1.3; margin: 0; font-weight: 400; }
-    @media (min-width: 992px) { .notsure .act-col { border-left: 1px solid #8a7048; padding-left: 4rem; } }
-    .notsure .btn-gold { display: block; width: 100%; text-align: center; margin-bottom: 1.6rem; }
-    .notsure .tel { color: #fff; font-size: 2.2rem; font-weight: 500; text-decoration: underline; text-underline-offset: 6px; display: inline-flex; align-items: center; gap: 1.2rem; }
-    .notsure .tel i { color: var(--gold); font-size: 2.1rem; }
-    @media (max-width: 767.98px) { .notsure p { font-size: 1.25rem; } .notsure .tel { font-size: 1.7rem; } .notsure .btn-gold { font-size: 1.05rem; } }
-
-    /* ---------- BOTTOM STRIP ---------- */
-    .strip { background: var(--cream-2); padding: 2rem 0 2.2rem; text-align: center; }
-    .strip h3 { font-size: clamp(1.4rem, 3vw, 2rem); font-weight: 800; letter-spacing: -.03em; margin-bottom: .8rem; }
-    .strip .link-u { font-size: 1.15rem; font-weight: 500; }
+    
+    
   </style>
 </head>
 <body>
@@ -81,94 +28,94 @@
 
 
 <!-- ============ PAGE HEADER ============ -->
-<section class="page-head">
+<section class="prj-page-head">
   <div class="container-xxl">
-    <div class="eyebrow">Home designs</div>
+    <div class="prj-eyebrow">Home designs</div>
     <h1>Find a design that fits your block.</h1>
     <p>Single and double storey designs for Melbourne's west, with more included as standard in every one.</p>
   </div>
 </section>
 
 <!-- ============ FILTER BAR ============ -->
-<section class="filters">
+<section class="prj-filters">
   <div class="container-xxl">
     <div class="row g-3 align-items-center">
       <div class="col-6 col-md-4 col-lg">
-        <select class="form-select js-filter" aria-label="Storeys"><option value="">Storeys</option><option>Single storey</option><option>Double storey</option></select>
+        <select class="form-select prj-js-filter" aria-label="Storeys"><option value="">Storeys</option><option>Single storey</option><option>Double storey</option></select>
       </div>
       <div class="col-6 col-md-4 col-lg">
-        <select class="form-select js-filter" aria-label="Bedrooms"><option value="">Bedrooms</option><option>3</option><option>4</option><option>5+</option></select>
+        <select class="form-select prj-js-filter" aria-label="Bedrooms"><option value="">Bedrooms</option><option>3</option><option>4</option><option>5+</option></select>
       </div>
       <div class="col-6 col-md-4 col-lg">
-        <select class="form-select js-filter" aria-label="Bathrooms"><option value="">Bathrooms</option><option>2</option><option>2.5</option><option>3+</option></select>
+        <select class="form-select prj-js-filter" aria-label="Bathrooms"><option value="">Bathrooms</option><option>2</option><option>2.5</option><option>3+</option></select>
       </div>
       <div class="col-6 col-md-4 col-lg">
-        <select class="form-select js-filter" aria-label="Block frontage"><option value="">Block frontage</option><option>10m – 12.5m</option><option>12.5m – 14m</option><option>14m+</option></select>
+        <select class="form-select prj-js-filter" aria-label="Block frontage"><option value="">Block frontage</option><option>10m – 12.5m</option><option>12.5m – 14m</option><option>14m+</option></select>
       </div>
       <div class="col-6 col-md-4 col-lg">
-        <select class="form-select js-filter" aria-label="Price"><option value="">Price</option><option>Under $500,000</option><option>$500,000 – $600,000</option><option>$600,000+</option></select>
+        <select class="form-select prj-js-filter" aria-label="Price"><option value="">Price</option><option>Under $500,000</option><option>$500,000 – $600,000</option><option>$600,000+</option></select>
       </div>
       <div class="col-6 col-md-4 col-lg-auto">
-        <div class="showing">Showing 3 designs<br><a href="#" id="clearFilters">Clear filters</a></div>
+        <div class="prj-showing">Showing 3 designs<br><a href="#" id="clearFilters">Clear filters</a></div>
       </div>
     </div>
   </div>
 </section>
 
 <!-- ============ DESIGN CARDS ============ -->
-<section class="designs">
+<section class="prj-designs">
   <div class="container-xxl">
     <div class="row g-4">
       <div class="col-12 col-md-6 col-lg-4">
-        <div class="design-card">
-          <div class="img" style="background-image:url('assets/images/projects_1.png')"></div>
-          <div class="design-body">
+        <div class="prj-design-card">
+          <div class="prj-img" style="background-image:url('assets/images/projects_1.png')"></div>
+          <div class="prj-design-body">
             <h3>The Hampton</h3>
-            <div class="specs">
+            <div class="prj-specs">
               <span><i class="fa-solid fa-bed"></i>4 bed</span>
               <span><i class="fa-solid fa-bath"></i>2 bath</span>
               <span><i class="fa-solid fa-car-side"></i>2 car</span>
               <span><i class="fa-solid fa-ruler-combined"></i>32 sq</span>
             </div>
-            <div class="price-row">
-              <div class="price">From $485,000</div>
-              <a href="hampton.html" class="link-u">View design <i class="fa-solid fa-arrow-right"></i></a>
+            <div class="prj-price-row">
+              <div class="prj-price">From $485,000</div>
+              <a href="hampton.html" class="prj-link-u">View design <i class="fa-solid fa-arrow-right"></i></a>
             </div>
           </div>
         </div>
       </div>
       <div class="col-12 col-md-6 col-lg-4">
-        <div class="design-card">
-          <div class="img" style="background-image:url('assets/images/projects_2.png')"></div>
-          <div class="design-body">
+        <div class="prj-design-card">
+          <div class="prj-img" style="background-image:url('assets/images/projects_2.png')"></div>
+          <div class="prj-design-body">
             <h3>The Meridian</h3>
-            <div class="specs">
+            <div class="prj-specs">
               <span><i class="fa-solid fa-bed"></i>5 bed</span>
               <span><i class="fa-solid fa-bath"></i>3 bath</span>
               <span><i class="fa-solid fa-car-side"></i>2 car</span>
               <span><i class="fa-solid fa-ruler-combined"></i>38 sq</span>
             </div>
-            <div class="price-row">
-              <div class="price">From $625,000</div>
-              <a href="meridian.html" class="link-u">View design <i class="fa-solid fa-arrow-right"></i></a>
+            <div class="prj-price-row">
+              <div class="prj-price">From $625,000</div>
+              <a href="meridian.html" class="prj-link-u">View design <i class="fa-solid fa-arrow-right"></i></a>
             </div>
           </div>
         </div>
       </div>
       <div class="col-12 col-md-6 col-lg-4">
-        <div class="design-card">
-          <div class="img" style="background-image:url('assets/images/projects_3.png')"></div>
-          <div class="design-body">
+        <div class="prj-design-card">
+          <div class="prj-img" style="background-image:url('assets/images/projects_3.png')"></div>
+          <div class="prj-design-body">
             <h3>The Ashford</h3>
-            <div class="specs">
+            <div class="prj-specs">
               <span><i class="fa-solid fa-bed"></i>4 bed</span>
               <span><i class="fa-solid fa-bath"></i>2.5 bath</span>
               <span><i class="fa-solid fa-car-side"></i>2 car</span>
               <span><i class="fa-solid fa-ruler-combined"></i>35 sq</span>
             </div>
-            <div class="price-row">
-              <div class="price">From $545,000</div>
-              <a href="ashford.html" class="link-u">View design <i class="fa-solid fa-arrow-right"></i></a>
+            <div class="prj-price-row">
+              <div class="prj-price">From $545,000</div>
+              <a href="ashford.html" class="prj-link-u">View design <i class="fa-solid fa-arrow-right"></i></a>
             </div>
           </div>
         </div>
@@ -178,26 +125,26 @@
 </section>
 
 <!-- ============ NOT SURE WHAT FITS ============ -->
-<section class="notsure">
+<section class="prj-notsure">
   <div class="container-xxl">
     <div class="row align-items-center g-4 g-lg-5">
       <div class="col-lg-6">
         <h2>Not sure what fits your block?</h2>
         <p>Send us your frontage and suburb.<br>We'll shortlist designs that work.</p>
       </div>
-      <div class="col-lg-6 act-col">
-        <a href="#" class="btn btn-gold">Check What Fits My Block <i class="fa-solid fa-arrow-right"></i></a>
-        <a href="tel:1300256162" class="tel"><i class="fa-solid fa-phone"></i>1300 256 162</a>
+      <div class="col-lg-6 prj-act-col">
+        <a href="#" class="btn prj-btn-gold">Check What Fits My Block <i class="fa-solid fa-arrow-right"></i></a>
+        <a href="tel:1300256162" class="prj-tel"><i class="fa-solid fa-phone"></i>1300 256 162</a>
       </div>
     </div>
   </div>
 </section>
 
 <!-- ============ BOTTOM STRIP ============ -->
-<section class="strip">
+<section class="prj-strip">
   <div class="container-xxl">
     <h3>Every design comes with more included as standard.</h3>
-    <a href="#" class="link-u">See what's included <i class="fa-solid fa-arrow-right"></i></a>
+    <a href="#" class="prj-link-u">See what's included <i class="fa-solid fa-arrow-right"></i></a>
   </div>
 </section>
 
@@ -209,7 +156,7 @@
   // "Clear filters" resets all five dropdowns
   document.getElementById('clearFilters').addEventListener('click', function (e) {
     e.preventDefault();
-    document.querySelectorAll('.js-filter').forEach(function (s) { s.selectedIndex = 0; });
+    document.querySelectorAll('.prj-js-filter').forEach(function (s) { s.selectedIndex = 0; });
   });
 </script>
 <script src="assets/scripts.js"></script>

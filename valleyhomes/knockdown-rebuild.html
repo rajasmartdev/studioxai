@@ -5,105 +5,18 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Knockdown Rebuild – The Valley Homes Group</title>
 
-  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+ <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+      <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
   <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" rel="stylesheet">
-  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;500;600;700;800;900&family=Raleway:wght@400;500;600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
 
   <link rel="stylesheet" href="assets/styles.css">
 
-  <style>
-    :root { --navy: #0e1d45; --navy-dark: #0b1730; --gold: #b8925a; --cream: #fdf7ee; --text: #4d556b; --line: #e6d3b3; }
-    body { font-family: 'Barlow', sans-serif; color: var(--text); margin: 0; }
-    h1, h2, h3, h4, .btn, .eyebrow, .opt, .lbl { font-family: 'Nunito', system-ui, sans-serif; }
-    h1, h2, h3, h4 { color: var(--navy); font-weight: 800; letter-spacing: -.02em; }
-    .img { background-color: #cfc9be; background-size: cover; background-position: center; width: 100%; }
-    .eyebrow { color: var(--gold); font-weight: 600; font-size: .95rem; letter-spacing: .28em; text-transform: uppercase; margin-bottom: .5rem; }
-    .section-title { font-size: clamp(2.2rem, 4.8vw, 3.6rem); line-height: 1.08; font-weight: 900; letter-spacing: -.035em; }
-
-    .btn-gold { background: var(--gold); color: #fff; border: 0; border-radius: 3px; font-weight: 600; padding: .95rem 1.6rem; }
-    .btn-gold:hover { background: #a67f49; color: #fff; }
-    .btn i { margin-left: .5rem; font-size: .9em; }
-    .tick { width: 34px; height: 34px; border-radius: 50%; background: var(--gold); color: #fff; display: inline-flex; align-items: center; justify-content: center; font-size: .85rem; flex-shrink: 0; }
-
-    /* ---------- BOOKING CARD ---------- */
-    .book-card { background: #fff; border-radius: 3px; padding: 1.5rem 1.8rem 1.4rem; box-shadow: 0 8px 30px rgba(0,0,0,.2); color: var(--navy); }
-    .book-card .step { font-size: .85rem; color: #555; font-weight: 600; margin-bottom: .3rem; }
-    .book-card h3 { font-size: 1.7rem; line-height: 1.12; margin-bottom: 1.1rem; font-weight: 800; }
-    .book-card .lbl { font-weight: 700; font-size: .9rem; color: var(--navy); margin-bottom: .6rem; display: block; }
-    .opts { display: flex; flex-wrap: wrap; gap: .6rem; margin-bottom: 1.3rem; }
-    .opt { border: 1px solid #333c52; background: #fff; color: var(--navy); border-radius: 3px; padding: .6rem 1rem; font-size: .85rem; font-weight: 500; cursor: pointer; }
-    .opt.active { background: var(--gold); border-color: var(--gold); color: #fff; }
-    .book-card select { border: 1px solid #333c52; border-radius: 3px; padding: .8rem 1rem; font-size: .9rem; color: var(--navy); margin-bottom: 1.4rem; }
-    .book-card select:focus { box-shadow: 0 0 0 .2rem rgba(184,146,90,.3); border-color: var(--gold); }
-    .book-card .btn-gold { width: 100%; padding: 1rem; }
-    .book-card .note { text-align: center; font-size: .82rem; color: #666; margin: .8rem 0 0; }
-
-    /* ---------- HERO ---------- */
-    .hero { position: relative; background: #12203d url('assets/images/KnockdownRebuild_Banner.png') center / cover no-repeat; color: #fff; min-height: 600px; display: flex; align-items: center; padding: 4rem 0; }
-    .hero::before { content: ""; position: absolute; inset: 0; background: linear-gradient(90deg, rgba(11,23,48,.93) 0%, rgba(11,23,48,.6) 35%, rgba(11,23,48,0) 58%); }
-    .hero .container-xxl { position: relative; z-index: 1; }
-    .hero .eyebrow { color: #d7b06c; letter-spacing: .25em; margin-bottom: 1rem; }
-    .hero h1 { color: #fff; font-size: clamp(2.8rem, 6vw, 4.6rem); line-height: 1.02; font-weight: 900; letter-spacing: -.035em; margin-bottom: 1.4rem; }
-    .hero h1 span { color: #cfa062; display: block; }
-    .hero .lead { font-size: 1.25rem; max-width: 28rem; line-height: 1.45; margin-bottom: 1.4rem; font-weight: 500; }
-    .tick-list { list-style: none; padding: 0; margin: 0; }
-    .tick-list li { display: flex; align-items: center; gap: .9rem; margin-bottom: .75rem; font-size: 1.02rem; }
-    .tick-list .tick { width: 28px; height: 28px; font-size: .75rem; }
-    @media (max-width: 991.98px) { .hero { padding: 3rem 0; } .hero::before { background: linear-gradient(180deg, rgba(11,23,48,.9), rgba(11,23,48,.7)); } }
-
-    /* ---------- IDEAL IF YOU ---------- */
-    .ideal { background: #fff; padding: 4.5rem 0 5rem; }
-    .ideal .section-title { margin-bottom: 2.4rem; }
-    .ideal ul { list-style: none; padding: 0; margin: 0; }
-    .ideal li { display: flex; align-items: center; gap: 1.4rem; font-size: clamp(1.15rem, 2.1vw, 1.65rem); color: var(--navy); font-weight: 400; margin-bottom: 1.5rem; line-height: 1.3; }
-    .ideal .tick { width: 46px; height: 46px; font-size: 1.1rem; }
-
-    /* ---------- JOURNEY ---------- */
-    .journey { background: var(--cream); padding: 4rem 0 3.5rem; }
-    .journey .section-title { font-size: clamp(2.2rem, 4.8vw, 3.6rem); margin-bottom: 2.2rem; }
-    .j-item { display: flex; align-items: center; gap: 1.3rem; padding: 1.6rem 1.4rem; }
-    .j-item .n { color: var(--gold); font-family: 'Nunito', sans-serif; font-size: clamp(3.6rem, 6vw, 5.4rem); font-weight: 300; line-height: 1; letter-spacing: -.02em; }
-    .j-item h3 { font-size: 1.55rem; margin-bottom: .15rem; font-weight: 800; }
-    .j-item p { font-size: 1.15rem; line-height: 1.3; margin: 0; }
-    @media (min-width: 992px) {
-      .j-item:first-child { padding-left: 0; }
-      .j-col:nth-child(3n+2) .j-item, .j-col:nth-child(3n+3) .j-item { border-left: 1px solid var(--line); }
-      .j-col:nth-child(n+4) .j-item { border-top: 0; }
-      .j-row2 { border-top: 1px solid var(--line); }
-    }
-    @media (max-width: 991.98px) { .j-col + .j-col .j-item { border-top: 1px solid var(--line); } }
-
-    /* ---------- THE DETAIL ---------- */
-    .detail { background: #fff; padding: 3.5rem 0 4rem; }
-    .detail .pic { aspect-ratio: 16 / 10.8; border-radius: 3px; box-shadow: 0 2px 8px rgba(0,0,0,.15); }
-    .detail .section-title { font-size: clamp(2rem, 3.8vw, 3.1rem); margin-bottom: 1rem; }
-    .detail .intro { font-size: 1.2rem; line-height: 1.4; margin-bottom: 1.4rem; }
-    .detail ul { list-style: none; padding: 0; margin: 0 0 1.6rem; display: grid; grid-template-columns: 1fr 1fr; gap: .9rem 1.2rem; }
-    .detail li { display: flex; align-items: center; gap: 1rem; font-size: 1.05rem; color: var(--navy); line-height: 1.3; }
-    .detail .tick { width: 32px; height: 32px; font-size: .8rem; }
-    .callout { background: var(--cream); border-left: 4px solid var(--gold); padding: 1.1rem 1.5rem; color: var(--navy); font-family: 'Nunito', sans-serif; font-weight: 700; font-size: 1.05rem; }
-    @media (max-width: 575.98px) { .detail ul { grid-template-columns: 1fr; } }
-
-    /* ---------- FAQ ---------- */
-    .faq { background: #fff; padding: 3.5rem 0 4.5rem; }
-    .faq .section-title { font-size: clamp(2.6rem, 5.4vw, 4.2rem); line-height: 1.02; }
-    .acc-item { border: 1px solid #d0d4dc; border-radius: 3px; margin-bottom: .9rem; background: #fff; }
-    .acc-item.open { background: var(--cream); border-color: var(--gold); }
-    .acc-btn { width: 100%; background: none; border: 0; text-align: left; padding: 1.2rem 1.6rem; font-family: 'Nunito', sans-serif; font-weight: 800; font-size: 1.2rem; color: var(--navy); display: flex; justify-content: space-between; align-items: center; gap: 1rem; }
-    .acc-btn i { transition: transform .2s; font-size: .95rem; }
-    .acc-btn[aria-expanded="true"] i { transform: rotate(180deg); }
-    .acc-body { padding: 0 1.6rem 1.4rem; font-size: 1.1rem; line-height: 1.5; color: #6b7285; }
-    .acc-body p { margin: 0; }
-
-    /* ---------- FINAL CTA ---------- */
-    .final { background: var(--navy-dark); color: #fff; padding: 4.5rem 0; }
-    .final h2 { color: #fff; font-size: clamp(2.8rem, 6vw, 5rem); line-height: 1.02; font-weight: 900; letter-spacing: -.035em; margin-bottom: 1.3rem; }
-    .final p { font-size: 1.6rem; line-height: 1.3; margin-bottom: 1.6rem; font-weight: 500; }
-    .final .tel { color: #fff; font-family: 'Nunito', sans-serif; font-size: 2.1rem; font-weight: 500; text-decoration: underline; text-underline-offset: 6px; display: inline-flex; align-items: center; gap: 1rem; }
-    .final .tel i { color: var(--gold); font-size: 1.9rem; }
-    @media (max-width: 991.98px) { .final { padding: 3.5rem 0; } .final p { font-size: 1.25rem; } .final .tel { font-size: 1.7rem; } }
-  </style>
+  
 </head>
 <body>
 
@@ -112,39 +25,39 @@
 
 
 <!-- ============ HERO ============ -->
-<section class="hero">
+<section class="kr-hero">
   <div class="container-xxl">
     <div class="row align-items-center g-4">
       <div class="col-lg-7">
-        <div class="eyebrow">Knockdown rebuild</div>
+        <div class="kr-eyebrow">Knockdown rebuild</div>
         <h1>Love your location.<span>Upgrade your home.</span></h1>
         <p class="lead">Replace your old house with a brand-new home, without leaving the street you love.</p>
-        <ul class="tick-list">
-          <li><span class="tick"><i class="fa-solid fa-check"></i></span>Demolition to handover, one team</li>
-          <li><span class="tick"><i class="fa-solid fa-check"></i></span>Approvals and permits managed</li>
-          <li><span class="tick"><i class="fa-solid fa-check"></i></span>More included as standard</li>
+        <ul class="kr-tick-list">
+          <li><span class="kr-tick"><i class="fa-solid fa-check"></i></span>Demolition to handover, one team</li>
+          <li><span class="kr-tick"><i class="fa-solid fa-check"></i></span>Approvals and permits managed</li>
+          <li><span class="kr-tick"><i class="fa-solid fa-check"></i></span>More included as standard</li>
         </ul>
       </div>
       <div class="col-lg-5 col-xl-4 offset-xl-1">
-        <div class="book-card js-book">
-          <div class="step">Step 1 of 3</div>
+        <div class="kr-book-card kr-js-book">
+          <div class="kr-step">Step 1 of 3</div>
           <h3>Tell us about your site</h3>
-          <span class="lbl">What are you building?</span>
-          <div class="opts">
-            <button type="button" class="opt">Custom home</button>
-            <button type="button" class="opt">Single storey</button>
-            <button type="button" class="opt">Double storey</button>
-            <button type="button" class="opt">House &amp; land</button>
-            <button type="button" class="opt active">Knockdown rebuild</button>
+          <span class="kr-lbl">What are you building?</span>
+          <div class="kr-opts">
+            <button type="button" class="kr-opt">Custom home</button>
+            <button type="button" class="kr-opt">Single storey</button>
+            <button type="button" class="kr-opt">Double storey</button>
+            <button type="button" class="kr-opt">House &amp; land</button>
+            <button type="button" class="kr-opt active">Knockdown rebuild</button>
           </div>
-          <label class="lbl" for="land1">Your land</label>
+          <label class="kr-lbl" for="land1">Your land</label>
           <select id="land1" class="form-select">
             <option>I own a home to knock down</option>
             <option>I own titled land</option>
             <option>I need land</option>
           </select>
-          <button type="button" class="btn btn-gold">Discuss My Knockdown Rebuild Site <i class="fa-solid fa-arrow-right"></i></button>
-          <p class="note">Takes 60 seconds. No obligation.</p>
+          <button type="button" class="btn kr-btn-gold">Discuss My Knockdown Rebuild Site <i class="fa-solid fa-arrow-right"></i></button>
+          <p class="kr-note">Takes 60 seconds. No obligation.</p>
         </div>
       </div>
     </div>
@@ -152,23 +65,23 @@
 </section>
 
 <!-- ============ IDEAL IF YOU ============ -->
-<section class="ideal">
+<section class="kr-ideal">
   <div class="container-xxl">
-    <div class="eyebrow">Is it right for you?</div>
-    <h2 class="section-title">Knockdown rebuild is ideal if you...</h2>
+    <div class="kr-eyebrow">Is it right for you?</div>
+    <h2 class="kr-section-title">Knockdown rebuild is ideal if you...</h2>
     <div class="row">
       <div class="col-lg-6">
         <ul>
-          <li><span class="tick"><i class="fa-solid fa-check"></i></span>Love your location but not your house</li>
-          <li><span class="tick"><i class="fa-solid fa-check"></i></span>Want a modern, energy-efficient home</li>
-          <li><span class="tick"><i class="fa-solid fa-check"></i></span>Have an older home that needs major work</li>
+          <li><span class="kr-tick"><i class="fa-solid fa-check"></i></span>Love your location but not your house</li>
+          <li><span class="kr-tick"><i class="fa-solid fa-check"></i></span>Want a modern, energy-efficient home</li>
+          <li><span class="kr-tick"><i class="fa-solid fa-check"></i></span>Have an older home that needs major work</li>
         </ul>
       </div>
       <div class="col-lg-6">
         <ul>
-          <li><span class="tick"><i class="fa-solid fa-check"></i></span>Want to make the most of your land</li>
-          <li><span class="tick"><i class="fa-solid fa-check"></i></span>Prefer new over renovating</li>
-          <li><span class="tick"><i class="fa-solid fa-check"></i></span>Need more space for a growing family</li>
+          <li><span class="kr-tick"><i class="fa-solid fa-check"></i></span>Want to make the most of your land</li>
+          <li><span class="kr-tick"><i class="fa-solid fa-check"></i></span>Prefer new over renovating</li>
+          <li><span class="kr-tick"><i class="fa-solid fa-check"></i></span>Need more space for a growing family</li>
         </ul>
       </div>
     </div>
@@ -176,80 +89,80 @@
 </section>
 
 <!-- ============ JOURNEY ============ -->
-<section class="journey">
+<section class="kr-journey">
   <div class="container-xxl">
-    <div class="eyebrow">How it works</div>
-    <h2 class="section-title">Your knockdown rebuild journey</h2>
+    <div class="kr-eyebrow">How it works</div>
+    <h2 class="kr-section-title">Your knockdown rebuild journey</h2>
     <div class="row g-0">
-      <div class="col-12 col-lg-4 j-col"><div class="j-item"><div class="n">01</div><div><h3>Site assessment</h3><p>Feasibility and costs for your block</p></div></div></div>
-      <div class="col-12 col-lg-4 j-col"><div class="j-item"><div class="n">02</div><div><h3>Design</h3><p>A home that suits your block</p></div></div></div>
-      <div class="col-12 col-lg-4 j-col"><div class="j-item"><div class="n">03</div><div><h3>Approvals &amp; permits</h3><p>Council, demolition and building</p></div></div></div>
+      <div class="col-12 col-lg-4 kr-j-col"><div class="kr-j-item"><div class="kr-n">01</div><div><h3>Site assessment</h3><p>Feasibility and costs for your block</p></div></div></div>
+      <div class="col-12 col-lg-4 kr-j-col"><div class="kr-j-item"><div class="kr-n">02</div><div><h3>Design</h3><p>A home that suits your block</p></div></div></div>
+      <div class="col-12 col-lg-4 kr-j-col"><div class="kr-j-item"><div class="kr-n">03</div><div><h3>Approvals &amp; permits</h3><p>Council, demolition and building</p></div></div></div>
     </div>
-    <div class="row g-0 j-row2">
-      <div class="col-12 col-lg-4 j-col"><div class="j-item"><div class="n">04</div><div><h3>Demolition</h3><p>Old house removed, site prepared</p></div></div></div>
-      <div class="col-12 col-lg-4 j-col"><div class="j-item"><div class="n">05</div><div><h3>Construction</h3><p>Built with regular updates</p></div></div></div>
-      <div class="col-12 col-lg-4 j-col"><div class="j-item"><div class="n">06</div><div><h3>Move in</h3><p>Final inspection and keys</p></div></div></div>
+    <div class="row g-0 kr-j-row2">
+      <div class="col-12 col-lg-4 kr-j-col"><div class="kr-j-item"><div class="kr-n">04</div><div><h3>Demolition</h3><p>Old house removed, site prepared</p></div></div></div>
+      <div class="col-12 col-lg-4 kr-j-col"><div class="kr-j-item"><div class="kr-n">05</div><div><h3>Construction</h3><p>Built with regular updates</p></div></div></div>
+      <div class="col-12 col-lg-4 kr-j-col"><div class="kr-j-item"><div class="kr-n">06</div><div><h3>Move in</h3><p>Final inspection and keys</p></div></div></div>
     </div>
   </div>
 </section>
 
 <!-- ============ THE DETAIL ============ -->
-<section class="detail">
+<section class="kr-detail">
   <div class="container-xxl">
     <div class="row align-items-center g-4 g-xl-5">
       <div class="col-lg-6">
-        <div class="img pic" style="background-image:url('assets/images/KnockdownRebuild_IMG.png')"></div>
+        <div class="kr-img kr-pic" style="background-image:url('assets/images/KnockdownRebuild_IMG.png')"></div>
       </div>
       <div class="col-lg-6">
-        <div class="eyebrow">The detail</div>
-        <h2 class="section-title">We handle the complexity</h2>
-        <p class="intro">Rebuilding in an established suburb comes with checks most buyers don’t expect. We manage them for you.</p>
+        <div class="kr-eyebrow">The detail</div>
+        <h2 class="kr-section-title">We handle the complexity</h2>
+        <p class="kr-intro">Rebuilding in an established suburb comes with checks most buyers don’t expect. We manage them for you.</p>
         <ul>
-          <li><span class="tick"><i class="fa-solid fa-check"></i></span>Zoning and planning overlays</li>
-          <li><span class="tick"><i class="fa-solid fa-check"></i></span>Asbestos removal requirements</li>
-          <li><span class="tick"><i class="fa-solid fa-check"></i></span>Heritage considerations</li>
-          <li><span class="tick"><i class="fa-solid fa-check"></i></span>Neighbourhood character</li>
-          <li><span class="tick"><i class="fa-solid fa-check"></i></span>Site slope and soil conditions</li>
-          <li><span class="tick"><i class="fa-solid fa-check"></i></span>Council building requirements</li>
-          <li><span class="tick"><i class="fa-solid fa-check"></i></span>Service connections</li>
-          <li><span class="tick"><i class="fa-solid fa-check"></i></span>Tree protection orders</li>
+          <li><span class="kr-tick"><i class="fa-solid fa-check"></i></span>Zoning and planning overlays</li>
+          <li><span class="kr-tick"><i class="fa-solid fa-check"></i></span>Asbestos removal requirements</li>
+          <li><span class="kr-tick"><i class="fa-solid fa-check"></i></span>Heritage considerations</li>
+          <li><span class="kr-tick"><i class="fa-solid fa-check"></i></span>Neighbourhood character</li>
+          <li><span class="kr-tick"><i class="fa-solid fa-check"></i></span>Site slope and soil conditions</li>
+          <li><span class="kr-tick"><i class="fa-solid fa-check"></i></span>Council building requirements</li>
+          <li><span class="kr-tick"><i class="fa-solid fa-check"></i></span>Service connections</li>
+          <li><span class="kr-tick"><i class="fa-solid fa-check"></i></span>Tree protection orders</li>
         </ul>
-        <div class="callout">Every site is assessed before you commit, so you know what’s involved.</div>
+        <div class="kr-callout">Every site is assessed before you commit, so you know what’s involved.</div>
       </div>
     </div>
   </div>
 </section>
 
 <!-- ============ FAQ ============ -->
-<section class="faq">
+<section class="kr-faq">
   <div class="container-xxl">
     <div class="row g-4 g-lg-5">
       <div class="col-lg-4 d-flex align-items-center">
         <div>
-          <div class="eyebrow">Questions</div>
-          <h2 class="section-title">Before<br>you start</h2>
+          <div class="kr-eyebrow">Questions</div>
+          <h2 class="kr-section-title">Before<br>you start</h2>
         </div>
       </div>
       <div class="col-lg-8" id="faqAcc">
-        <div class="acc-item open">
-          <button class="acc-btn" type="button" data-bs-toggle="collapse" data-bs-target="#f1" aria-expanded="true">What happens first?<i class="fa-solid fa-chevron-down"></i></button>
-          <div id="f1" class="collapse show" data-bs-parent="#faqAcc"><div class="acc-body"><p>We assess your site, explain what’s involved and give you a clear picture of costs before you commit.</p></div></div>
+        <div class="kr-acc-item open">
+          <button class="kr-acc-btn" type="button" data-bs-toggle="collapse" data-bs-target="#f1" aria-expanded="true">What happens first?<i class="fa-solid fa-chevron-down"></i></button>
+          <div id="f1" class="collapse show" data-bs-parent="#faqAcc"><div class="kr-acc-body"><p>We assess your site, explain what’s involved and give you a clear picture of costs before you commit.</p></div></div>
         </div>
-        <div class="acc-item">
-          <button class="acc-btn collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#f2" aria-expanded="false">How long does a knockdown rebuild take?<i class="fa-solid fa-chevron-down"></i></button>
-          <div id="f2" class="collapse" data-bs-parent="#faqAcc"><div class="acc-body"><p>Add your answer here.</p></div></div>
+        <div class="kr-acc-item">
+          <button class="kr-acc-btn collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#f2" aria-expanded="false">How long does a knockdown rebuild take?<i class="fa-solid fa-chevron-down"></i></button>
+          <div id="f2" class="collapse" data-bs-parent="#faqAcc"><div class="kr-acc-body"><p>Add your answer here.</p></div></div>
         </div>
-        <div class="acc-item">
-          <button class="acc-btn collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#f3" aria-expanded="false">Is demolition included?<i class="fa-solid fa-chevron-down"></i></button>
-          <div id="f3" class="collapse" data-bs-parent="#faqAcc"><div class="acc-body"><p>Add your answer here.</p></div></div>
+        <div class="kr-acc-item">
+          <button class="kr-acc-btn collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#f3" aria-expanded="false">Is demolition included?<i class="fa-solid fa-chevron-down"></i></button>
+          <div id="f3" class="collapse" data-bs-parent="#faqAcc"><div class="kr-acc-body"><p>Add your answer here.</p></div></div>
         </div>
-        <div class="acc-item">
-          <button class="acc-btn collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#f4" aria-expanded="false">What if my house has asbestos?<i class="fa-solid fa-chevron-down"></i></button>
-          <div id="f4" class="collapse" data-bs-parent="#faqAcc"><div class="acc-body"><p>Add your answer here.</p></div></div>
+        <div class="kr-acc-item">
+          <button class="kr-acc-btn collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#f4" aria-expanded="false">What if my house has asbestos?<i class="fa-solid fa-chevron-down"></i></button>
+          <div id="f4" class="collapse" data-bs-parent="#faqAcc"><div class="kr-acc-body"><p>Add your answer here.</p></div></div>
         </div>
-        <div class="acc-item">
-          <button class="acc-btn collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#f5" aria-expanded="false">Where do I live during the build?<i class="fa-solid fa-chevron-down"></i></button>
-          <div id="f5" class="collapse" data-bs-parent="#faqAcc"><div class="acc-body"><p>Add your answer here.</p></div></div>
+        <div class="kr-acc-item">
+          <button class="kr-acc-btn collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#f5" aria-expanded="false">Where do I live during the build?<i class="fa-solid fa-chevron-down"></i></button>
+          <div id="f5" class="collapse" data-bs-parent="#faqAcc"><div class="kr-acc-body"><p>Add your answer here.</p></div></div>
         </div>
       </div>
     </div>
@@ -257,34 +170,34 @@
 </section>
 
 <!-- ============ LET'S LOOK AT YOUR SITE ============ -->
-<section class="final">
+<section class="kr-final">
   <div class="container-xxl">
     <div class="row align-items-center g-5">
       <div class="col-lg-6">
         <h2>Let’s look<br>at your site</h2>
         <p>Tell us about your block and plans.<br>We’ll respond within 24 hours.</p>
-        <a href="tel:1300256162" class="tel"><i class="fa-solid fa-phone"></i>1300 256 162</a>
+        <a href="tel:1300256162" class="kr-tel"><i class="fa-solid fa-phone"></i>1300 256 162</a>
       </div>
       <div class="col-lg-5 offset-lg-1 col-xl-4 offset-xl-2">
-        <div class="book-card js-book">
-          <div class="step">Step 1 of 3</div>
+        <div class="kr-book-card kr-js-book">
+          <div class="kr-step">Step 1 of 3</div>
           <h3>Tell us about your site</h3>
-          <span class="lbl">What are you building?</span>
-          <div class="opts">
-            <button type="button" class="opt">Custom home</button>
-            <button type="button" class="opt">Single storey</button>
-            <button type="button" class="opt">Double storey</button>
-            <button type="button" class="opt">House &amp; land</button>
-            <button type="button" class="opt active">Knockdown rebuild</button>
+          <span class="kr-lbl">What are you building?</span>
+          <div class="kr-opts">
+            <button type="button" class="kr-opt">Custom home</button>
+            <button type="button" class="kr-opt">Single storey</button>
+            <button type="button" class="kr-opt">Double storey</button>
+            <button type="button" class="kr-opt">House &amp; land</button>
+            <button type="button" class="kr-opt active">Knockdown rebuild</button>
           </div>
-          <label class="lbl" for="land2">Your land</label>
+          <label class="kr-lbl" for="land2">Your land</label>
           <select id="land2" class="form-select">
             <option>I own a home to knock down</option>
             <option>I own titled land</option>
             <option>I need land</option>
           </select>
-          <button type="button" class="btn btn-gold">Discuss My Knockdown Rebuild Site <i class="fa-solid fa-arrow-right"></i></button>
-          <p class="note">Takes 60 seconds. No obligation.</p>
+          <button type="button" class="btn kr-btn-gold">Discuss My Knockdown Rebuild Site <i class="fa-solid fa-arrow-right"></i></button>
+          <p class="kr-note">Takes 60 seconds. No obligation.</p>
         </div>
       </div>
     </div>
@@ -297,17 +210,17 @@
 <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
 <script>
   // single-select option buttons in each booking card
-  document.querySelectorAll('.js-book').forEach(function (card) {
-    card.querySelectorAll('.opt').forEach(function (btn) {
+  document.querySelectorAll('.kr-js-book').forEach(function (card) {
+    card.querySelectorAll('.kr-opt').forEach(function (btn) {
       btn.addEventListener('click', function () {
-        card.querySelectorAll('.opt').forEach(function (b) { b.classList.remove('active'); });
+        card.querySelectorAll('.kr-opt').forEach(function (b) { b.classList.remove('active'); });
         btn.classList.add('active');
       });
     });
   });
   // FAQ: highlight the open item (cream background + gold border)
   document.querySelectorAll('#faqAcc .collapse').forEach(function (panel) {
-    var item = panel.closest('.acc-item');
+    var item = panel.closest('.kr-acc-item');
     panel.addEventListener('show.bs.collapse', function () { item.classList.add('open'); });
     panel.addEventListener('hide.bs.collapse', function () { item.classList.remove('open'); });
   });

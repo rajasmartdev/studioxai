@@ -6,121 +6,17 @@
   <title>The Hampton – The Valley Homes Group</title>
 
   <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
-  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+      <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
   <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" rel="stylesheet">
-  <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
 
-    <link rel="stylesheet" href="assets/styles.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
 
-  <style>
-    :root { --navy: #0e1d3f; --navy-dark: #0b1730; --gold: #b8925a; --cream: #f5f2ed; --text: #4d556b; --line: #e3e0da; }
-    body { font-family: 'Figtree', system-ui, sans-serif; color: var(--text); margin: 0; }
-    h1, h2, h3, h4, .btn, .eyebrow { font-family: 'Plus Jakarta Sans', 'Figtree', sans-serif; }
-    h1, h2, h3, h4 { color: var(--navy); font-weight: 800; letter-spacing: -.03em; }
-    .img { background-color: #cfc9be; background-size: cover; background-position: center; width: 100%; }
-    .eyebrow { color: var(--gold); font-weight: 700; font-size: .9rem; letter-spacing: .28em; text-transform: uppercase; margin-bottom: .5rem; }
-    .section-title { font-size: clamp(2rem, 4.2vw, 3.2rem); line-height: 1.1; font-weight: 800; }
+  <link rel="stylesheet" href="assets/styles.css">
 
-    .btn { border-radius: 3px; font-weight: 600; padding: 1rem 1.5rem; font-size: 1rem; }
-    .btn-gold { background: var(--gold); color: #fff; border: 0; }
-    .btn-gold:hover { background: #a67f49; color: #fff; }
-    .btn-outline-navy { background: #fff; color: var(--navy); border: 1px solid var(--navy); }
-    .btn-outline-navy:hover { background: var(--navy); color: #fff; }
-    .btn i { margin-left: .5rem; font-size: .9em; }
-    .tick { width: 34px; height: 34px; border-radius: 50%; background: var(--gold); color: #fff; display: inline-flex; align-items: center; justify-content: center; font-size: .8rem; flex-shrink: 0; }
-
-    /* ---------- HERO ---------- */
-    .hero { background: var(--cream); padding: 1.2rem 0 2.4rem; }
-    .crumbs { font-size: .95rem; color: #4d556b; margin-bottom: 1rem; }
-    .crumbs a { color: #4d556b; text-decoration: none; }
-    .crumbs a:hover { color: var(--gold); }
-    .crumbs span { margin: 0 .5rem; }
-    .hero .pic { aspect-ratio: 16 / 10.8; border-radius: 8px; }
-    .info-card { background: #fff; border-radius: 6px; box-shadow: 0 1px 6px rgba(0,0,0,.08); padding: 2rem 2rem 1.8rem; height: 100%; }
-    .info-card .eyebrow { margin-bottom: .6rem; }
-    .info-card h1 { font-size: clamp(2.4rem, 4.4vw, 3.4rem); font-weight: 800; letter-spacing: -.04em; line-height: 1.05; margin-bottom: 1.3rem; }
-    .spec4 { display: grid; grid-template-columns: repeat(4, 1fr); margin-bottom: 1.5rem; }
-    .spec4 div { text-align: center; color: var(--navy); font-size: 1rem; padding: .2rem 0; }
-    .spec4 div + div { border-left: 1px solid #d6d6d6; }
-    .spec4 i { display: block; color: var(--gold); font-size: 1.6rem; margin-bottom: .55rem; }
-    .info-card .price { color: var(--gold); font-family: 'Plus Jakarta Sans', sans-serif; font-weight: 700; font-size: 2rem; letter-spacing: -.02em; margin-bottom: .4rem; }
-    .info-card .note { font-size: .95rem; margin-bottom: 1.4rem; }
-    .info-card .btn { display: block; width: 100%; text-align: center; padding: 1.05rem; }
-    .info-card .btn + .btn { margin-top: .9rem; }
-
-    /* ---------- GALLERY ---------- */
-    .gallery { background: #fff; padding: 2.2rem 0 2rem; }
-    .gallery .section-title { margin-bottom: 1.2rem; }
-    .g-grid { display: grid; grid-template-columns: 2.1fr 1fr 1fr; grid-template-rows: 1fr 1fr; gap: 10px; height: 520px; }
-    .g-grid .img { height: 100%; border-radius: 6px; }
-    .g-grid .big { grid-row: 1 / span 2; }
-    .g-cap { font-size: .95rem; color: #5b6479; margin: .8rem 0 0; }
-    @media (max-width: 991.98px) {
-      .g-grid { grid-template-columns: 1fr 1fr; grid-template-rows: auto; height: auto; }
-      .g-grid .big { grid-column: 1 / -1; grid-row: auto; aspect-ratio: 16 / 10; }
-      .g-grid .sm { aspect-ratio: 4 / 3; height: auto; }
-    }
-
-    /* ---------- FLOOR PLAN ---------- */
-    .plan { background: var(--cream); padding: 1.8rem 0 2.2rem; }
-    .plan-box { background: #fff; border: 1px solid #c9ccd4; border-radius: 6px; min-height: 420px; height: 100%; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; padding: 2rem; }
-    .plan-box svg { width: 72px; height: 72px; color: var(--gold); margin-bottom: 1.4rem; }
-    .plan-box h3 { font-size: 1.7rem; font-weight: 700; letter-spacing: -.02em; margin-bottom: .3rem; }
-    .plan-box p { font-size: 1.15rem; color: #6b7285; margin: 0; }
-    .plan h2 { font-size: clamp(2.2rem, 4.4vw, 3.5rem); line-height: 1.02; font-weight: 800; letter-spacing: -.04em; margin-bottom: 1.2rem; }
-    .plan ul { list-style: none; padding: 0; margin: 0 0 1.5rem; }
-    .plan li { display: flex; align-items: center; gap: 1rem; font-size: 1.2rem; color: var(--navy); margin-bottom: .55rem; }
-
-    /* ---------- INCLUDED STRIP ---------- */
-    .strip { background: #fff; padding: 2.2rem 0; }
-    .strip h3 { font-size: 2.1rem; line-height: 1.1; font-weight: 800; margin: 0; }
-    .s-item { display: flex; align-items: center; gap: .8rem; font-size: .95rem; color: var(--navy); line-height: 1.3; padding: .4rem 1rem; }
-    .s-item .tick { width: 32px; height: 32px; font-size: .75rem; }
-    @media (min-width: 992px) { .s-col + .s-col .s-item { border-left: 1px solid #d6d6d6; } }
-    .strip .link-g { color: var(--gold); font-weight: 600; font-size: 1.02rem; text-decoration: underline; text-underline-offset: 4px; line-height: 1.35; display: inline-block; }
-    .strip .link-g:hover { color: var(--navy); }
-
-    /* ---------- YOU MAY ALSO LIKE ---------- */
-    .more { background: var(--cream); padding: 3rem 0 3.4rem; }
-    .more .section-title { font-size: clamp(2.2rem, 4.6vw, 3.6rem); font-weight: 800; letter-spacing: -.04em; margin: 0; }
-    .m-card { background: #fff; border-radius: 6px; box-shadow: 0 1px 6px rgba(0,0,0,.08); overflow: hidden; display: flex; height: 100%; }
-    .m-card .img { width: 50%; flex-shrink: 0; min-height: 340px; }
-    .m-body { padding: 1.6rem 1.5rem; display: flex; flex-direction: column; justify-content: center; flex: 1; }
-    .m-body h3 { font-size: 2.1rem; font-weight: 800; letter-spacing: -.04em; margin-bottom: 1.1rem; }
-    .m-specs { display: grid; grid-template-columns: repeat(4, 1fr); margin-bottom: 1.3rem; }
-    .m-specs div { text-align: center; font-size: .9rem; color: #4a5368; }
-    .m-specs div + div { border-left: 1px solid #d6d6d6; }
-    .m-specs i { display: block; color: var(--gold); font-size: 1.15rem; margin-bottom: .4rem; }
-    .m-body .price { color: var(--gold); font-family: 'Plus Jakarta Sans', sans-serif; font-weight: 700; font-size: 1.85rem; letter-spacing: -.02em; margin-bottom: 1rem; }
-    .m-body .btn { display: block; width: 100%; text-align: center; padding: .9rem; }
-    @media (max-width: 575.98px) { .m-card { flex-direction: column; } .m-card .img { width: 100%; min-height: 0; aspect-ratio: 16 / 10; } }
-
-    /* ---------- LIKE THE HAMPTON CTA ---------- */
-    .final { background: var(--navy-dark); color: #fff; padding: 4.5rem 0; }
-    .final h2 { color: #fff; font-size: clamp(2.8rem, 6vw, 4.8rem); line-height: 1; font-weight: 800; letter-spacing: -.045em; margin-bottom: 1.4rem; }
-    .final p { font-size: 1.55rem; line-height: 1.35; margin-bottom: 1.6rem; max-width: 30rem; }
-    .final .tel { color: #fff; font-family: 'Plus Jakarta Sans', sans-serif; font-size: 2rem; font-weight: 500; text-decoration: underline; text-underline-offset: 6px; display: inline-flex; align-items: center; gap: 1rem; }
-    .final .tel i { color: var(--gold); font-size: 1.9rem; }
-    @media (max-width: 991.98px) { .final { padding: 3.5rem 0; } .final p { font-size: 1.2rem; } .final .tel { font-size: 1.6rem; } }
-
-    .book-card { background: #fff; border-radius: 6px; padding: 1.6rem 1.8rem 1.4rem; box-shadow: 0 8px 30px rgba(0,0,0,.25); color: var(--navy); }
-    .progress-row { display: flex; align-items: center; gap: 2.4rem; margin-bottom: .8rem; }
-    .progress-row .step { font-size: 1rem; color: #6b7285; white-space: nowrap; }
-    .dots { display: flex; align-items: center; flex: 1; }
-    .dots .d { width: 24px; height: 24px; border-radius: 50%; background: #e3e5ea; flex-shrink: 0; }
-    .dots .d.on { background: var(--gold); }
-    .dots .ln { height: 3px; flex: 1; background: #e3e5ea; }
-    .dots .ln.on { background: var(--gold); }
-    .book-card h3 { font-size: 2.1rem; font-weight: 800; letter-spacing: -.04em; margin-bottom: 1rem; }
-    .book-card .lbl { font-weight: 700; font-size: 1rem; color: var(--navy); margin-bottom: .6rem; display: block; }
-    .opts { display: flex; flex-wrap: wrap; gap: .6rem; margin-bottom: 1.2rem; }
-    .opt { border: 1px solid #d3d7de; background: #fff; color: var(--navy); border-radius: 3px; padding: .75rem 1.2rem; font-size: 1rem; font-family: inherit; cursor: pointer; }
-    .opt.active { background: var(--gold); border-color: var(--gold); color: #fff; }
-    .book-card select { border: 1px solid #d3d7de; border-radius: 3px; padding: .95rem 1rem; font-size: 1rem; color: var(--navy); margin-bottom: 1.2rem; }
-    .book-card select:focus { box-shadow: 0 0 0 .2rem rgba(184,146,90,.3); border-color: var(--gold); }
-    .book-card .btn-gold { width: 100%; padding: 1.15rem; font-size: 1.1rem; font-weight: 500; }
-    .book-card .small-note { text-align: center; font-size: .95rem; color: #6b7285; margin: .9rem 0 0; }
-  </style>
+  
 </head>
 <body>
 
@@ -129,27 +25,27 @@
 
 
 <!-- ============ HERO ============ -->
-<section class="hero">
+<section class="prj-inr-hero">
   <div class="container-xxl">
-    <div class="crumbs"><a href="#">Home Designs</a><span>/</span>The Hampton</div>
+    <div class="prj-inr-crumbs"><a href="#">Home Designs</a><span>/</span>The Hampton</div>
     <div class="row g-4">
       <div class="col-lg-8">
-        <div class="img pic" style="background-image:url('images/hampton-hero.jpg')"></div>
+        <div class="prj-inr-img prj-inr-pic" style="background-image:url('images/hampton-hero.jpg')"></div>
       </div>
       <div class="col-lg-4">
-        <div class="info-card">
-          <div class="eyebrow">Single storey</div>
+        <div class="prj-inr-info-card">
+          <div class="prj-inr-eyebrow">Single storey</div>
           <h1>The Hampton</h1>
-          <div class="spec4">
+          <div class="prj-inr-spec4">
             <div><i class="fa-solid fa-bed"></i>4 bed</div>
             <div><i class="fa-solid fa-bath"></i>2 bath</div>
             <div><i class="fa-solid fa-car-side"></i>2 car</div>
             <div><i class="fa-solid fa-ruler-combined"></i>32 sq</div>
           </div>
-          <div class="price">From $485,000</div>
-          <p class="note">Price includes standard inclusions. Site costs vary by block.</p>
-          <a href="#" class="btn btn-gold">Enquire About The Hampton <i class="fa-solid fa-arrow-right"></i></a>
-          <a href="#" class="btn btn-outline-navy">Book a Consultation</a>
+          <div class="prj-inr-price">From $485,000</div>
+          <p class="prj-inr-note">Price includes standard inclusions. Site costs vary by block.</p>
+          <a href="#" class="prj-inr-btn prj-inr-btn-gold">Enquire About The Hampton <i class="fa-solid fa-arrow-right"></i></a>
+          <a href="#" class="prj-inr-btn prj-inr-btn-outline-navy">Book a Consultation</a>
         </div>
       </div>
     </div>
@@ -157,27 +53,27 @@
 </section>
 
 <!-- ============ GALLERY ============ -->
-<section class="gallery">
+<section class="prj-inr-gallery">
   <div class="container-xxl">
-    <div class="eyebrow">Gallery</div>
-    <h2 class="section-title">Inside a Valley Homes build</h2>
-    <div class="g-grid">
-      <div class="img big" style="background-image:url('images/hampton-living.jpg')"></div>
-      <div class="img sm" style="background-image:url('images/hampton-kitchen.jpg')"></div>
-      <div class="img sm" style="background-image:url('images/hampton-bedroom.jpg')"></div>
-      <div class="img sm" style="background-image:url('images/hampton-bathroom.jpg')"></div>
-      <div class="img sm" style="background-image:url('images/hampton-alfresco.jpg')"></div>
+    <div class="prj-inr-eyebrow">Gallery</div>
+    <h2 class="prj-inr-section-title">Inside a Valley Homes build</h2>
+    <div class="prj-inr-g-grid">
+      <div class="prj-inr-img prj-inr-big" style="background-image:url('images/hampton-living.jpg')"></div>
+      <div class="prj-inr-img prj-inr-sm" style="background-image:url('images/hampton-kitchen.jpg')"></div>
+      <div class="prj-inr-img prj-inr-sm" style="background-image:url('images/hampton-bedroom.jpg')"></div>
+      <div class="prj-inr-img prj-inr-sm" style="background-image:url('images/hampton-bathroom.jpg')"></div>
+      <div class="prj-inr-img prj-inr-sm" style="background-image:url('images/hampton-alfresco.jpg')"></div>
     </div>
-    <p class="g-cap">Photos show a completed Valley Homes build. Finishes may vary.</p>
+    <p class="prj-inr-g-cap">Photos show a completed Valley Homes build. Finishes may vary.</p>
   </div>
 </section>
 
 <!-- ============ FLOOR PLAN ============ -->
-<section class="plan">
+<section class="prj-inr-plan">
   <div class="container-xxl">
     <div class="row align-items-center g-4 g-xl-5">
       <div class="col-lg-6">
-        <div class="plan-box">
+        <div class="prj-inr-plan-box">
           <!-- Replace this box with <img src="hampton-floorplan.png" alt="The Hampton floor plan" class="img-fluid"> when you have the plan -->
           <svg viewBox="0 0 72 72" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true">
             <rect x="8" y="6" width="56" height="60"/><path d="M8 34h26V6M34 34v32M34 46h30"/>
@@ -187,33 +83,33 @@
         </div>
       </div>
       <div class="col-lg-6">
-        <div class="eyebrow">Floor plan</div>
+        <div class="prj-inr-eyebrow">Floor plan</div>
         <h2>Designed for family living</h2>
         <ul>
-          <li><span class="tick"><i class="fa-solid fa-check"></i></span>Open-plan kitchen, living and dining</li>
-          <li><span class="tick"><i class="fa-solid fa-check"></i></span>Master suite with ensuite and walk-in robe</li>
-          <li><span class="tick"><i class="fa-solid fa-check"></i></span>Double garage with internal access</li>
-          <li><span class="tick"><i class="fa-solid fa-check"></i></span>Can be tailored to your block</li>
+          <li><span class="prj-inr-tick"><i class="fa-solid fa-check"></i></span>Open-plan kitchen, living and dining</li>
+          <li><span class="prj-inr-tick"><i class="fa-solid fa-check"></i></span>Master suite with ensuite and walk-in robe</li>
+          <li><span class="prj-inr-tick"><i class="fa-solid fa-check"></i></span>Double garage with internal access</li>
+          <li><span class="prj-inr-tick"><i class="fa-solid fa-check"></i></span>Can be tailored to your block</li>
         </ul>
-        <a href="#" class="btn btn-outline-navy">Request the Floor Plan <i class="fa-solid fa-arrow-right"></i></a>
+        <a href="#" class="prj-inr-btn prj-inr-btn-outline-navy">Request the Floor Plan <i class="fa-solid fa-arrow-right"></i></a>
       </div>
     </div>
   </div>
 </section>
 
 <!-- ============ MORE INCLUDED AS STANDARD ============ -->
-<section class="strip">
+<section class="prj-inr-strip">
   <div class="container-xxl">
     <div class="row align-items-center g-3">
       <div class="col-12 col-lg-3"><h3>More included as standard</h3></div>
       <div class="col-12 col-lg-9">
         <div class="row g-2 align-items-center">
-          <div class="col-6 col-md-4 col-lg s-col"><div class="s-item"><span class="tick"><i class="fa-solid fa-check"></i></span><span>Stone benchtops</span></div></div>
-          <div class="col-6 col-md-4 col-lg s-col"><div class="s-item"><span class="tick"><i class="fa-solid fa-check"></i></span><span>900mm stainless steel appliances</span></div></div>
-          <div class="col-6 col-md-4 col-lg s-col"><div class="s-item"><span class="tick"><i class="fa-solid fa-check"></i></span><span>Downlights throughout</span></div></div>
-          <div class="col-6 col-md-4 col-lg s-col"><div class="s-item"><span class="tick"><i class="fa-solid fa-check"></i></span><span>Driveway and paths</span></div></div>
-          <div class="col-6 col-md-4 col-lg s-col"><div class="s-item"><span class="tick"><i class="fa-solid fa-check"></i></span><span>Builder’s warranty</span></div></div>
-          <div class="col-6 col-md-4 col-lg s-col"><div class="s-item"><a href="#" class="link-g">See the full inclusions list <i class="fa-solid fa-arrow-right"></i></a></div></div>
+          <div class="col-6 col-md-4 col-lg prj-inr-s-col"><div class="prj-inr-s-item"><span class="prj-inr-tick"><i class="fa-solid fa-check"></i></span><span>Stone benchtops</span></div></div>
+          <div class="col-6 col-md-4 col-lg prj-inr-s-col"><div class="prj-inr-s-item"><span class="prj-inr-tick"><i class="fa-solid fa-check"></i></span><span>900mm stainless steel appliances</span></div></div>
+          <div class="col-6 col-md-4 col-lg prj-inr-s-col"><div class="prj-inr-s-item"><span class="prj-inr-tick"><i class="fa-solid fa-check"></i></span><span>Downlights throughout</span></div></div>
+          <div class="col-6 col-md-4 col-lg prj-inr-s-col"><div class="prj-inr-s-item"><span class="prj-inr-tick"><i class="fa-solid fa-check"></i></span><span>Driveway and paths</span></div></div>
+          <div class="col-6 col-md-4 col-lg prj-inr-s-col"><div class="prj-inr-s-item"><span class="prj-inr-tick"><i class="fa-solid fa-check"></i></span><span>Builder’s warranty</span></div></div>
+          <div class="col-6 col-md-4 col-lg prj-inr-s-col"><div class="prj-inr-s-item"><a href="#" class="prj-inr-link-g">See the full inclusions list <i class="fa-solid fa-arrow-right"></i></a></div></div>
         </div>
       </div>
     </div>
@@ -221,45 +117,45 @@
 </section>
 
 <!-- ============ YOU MAY ALSO LIKE ============ -->
-<section class="more">
+<section class="prj-inr-more">
   <div class="container-xxl">
     <div class="d-flex flex-wrap justify-content-between align-items-end gap-3 mb-4">
       <div>
-        <div class="eyebrow">More designs</div>
-        <h2 class="section-title">You may also like</h2>
+        <div class="prj-inr-eyebrow">More designs</div>
+        <h2 class="prj-inr-section-title">You may also like</h2>
       </div>
-      <a href="#" class="btn btn-outline-navy">View All Designs <i class="fa-solid fa-arrow-right"></i></a>
+      <a href="#" class="prj-inr-btn prj-inr-btn-outline-navy">View All Designs <i class="fa-solid fa-arrow-right"></i></a>
     </div>
     <div class="row g-4">
       <div class="col-12 col-xl-6">
-        <div class="m-card">
-          <div class="img" style="background-image:url('images/design-meridian.jpg')"></div>
-          <div class="m-body">
+        <div class="prj-inr-m-card">
+          <div class="prj-inr-img" style="background-image:url('images/design-meridian.jpg')"></div>
+          <div class="prj-inr-m-body">
             <h3>The Meridian</h3>
-            <div class="m-specs">
+            <div class="prj-inr-m-specs">
               <div><i class="fa-solid fa-bed"></i>5 bed</div>
               <div><i class="fa-solid fa-bath"></i>3 bath</div>
               <div><i class="fa-solid fa-car-side"></i>2 car</div>
               <div><i class="fa-solid fa-ruler-combined"></i>38 sq</div>
             </div>
-            <div class="price">From $625,000</div>
-            <a href="meridian.html" class="btn btn-outline-navy">View design <i class="fa-solid fa-arrow-right"></i></a>
+            <div class="prj-inr-price">From $625,000</div>
+            <a href="meridian.html" class="prj-inr-btn prj-inr-btn-outline-navy">View design <i class="fa-solid fa-arrow-right"></i></a>
           </div>
         </div>
       </div>
       <div class="col-12 col-xl-6">
-        <div class="m-card">
-          <div class="img" style="background-image:url('images/design-ashford.jpg')"></div>
-          <div class="m-body">
+        <div class="prj-inr-m-card">
+          <div class="prj-inr-img" style="background-image:url('images/design-ashford.jpg')"></div>
+          <div class="prj-inr-m-body">
             <h3>The Ashford</h3>
-            <div class="m-specs">
+            <div class="prj-inr-m-specs">
               <div><i class="fa-solid fa-bed"></i>4 bed</div>
               <div><i class="fa-solid fa-bath"></i>2.5 bath</div>
               <div><i class="fa-solid fa-car-side"></i>2 car</div>
               <div><i class="fa-solid fa-ruler-combined"></i>35 sq</div>
             </div>
-            <div class="price">From $545,000</div>
-            <a href="ashford.html" class="btn btn-outline-navy">View design <i class="fa-solid fa-arrow-right"></i></a>
+            <div class="prj-inr-price">From $545,000</div>
+            <a href="ashford.html" class="prj-inr-btn prj-inr-btn-outline-navy">View design <i class="fa-solid fa-arrow-right"></i></a>
           </div>
         </div>
       </div>
@@ -268,37 +164,37 @@
 </section>
 
 <!-- ============ LIKE THE HAMPTON? ============ -->
-<section class="final">
+<section class="prj-inr-final">
   <div class="container-xxl">
     <div class="row align-items-center g-5">
       <div class="col-lg-6">
         <h2>Like The Hampton?</h2>
         <p>Tell us about your block and we’ll check the design fits. We’ll respond within 24 hours.</p>
-        <a href="tel:1300256162" class="tel"><i class="fa-solid fa-phone"></i>1300 256 162</a>
+        <a href="tel:1300256162" class="prj-inr-tel"><i class="fa-solid fa-phone"></i>1300 256 162</a>
       </div>
       <div class="col-lg-6 col-xl-5 offset-xl-1">
-        <div class="book-card js-book">
-          <div class="progress-row">
-            <span class="step">Step 1 of 3</span>
-            <div class="dots"><span class="d on"></span><span class="ln on"></span><span class="d"></span><span class="ln"></span><span class="d"></span></div>
+        <div class="prj-inr-book-card prj-inr-js-book">
+          <div class="prj-inr-progress-row">
+            <span class="prj-inr-step">Step 1 of 3</span>
+            <div class="prj-inr-dots"><span class="prj-inr-d on"></span><span class="prj-inr-ln on"></span><span class="prj-inr-d"></span><span class="prj-inr-ln"></span><span class="prj-inr-d"></span></div>
           </div>
           <h3>Tell us about your block</h3>
-          <span class="lbl">What are you building?</span>
-          <div class="opts">
-            <button type="button" class="opt">Custom home</button>
-            <button type="button" class="opt active">Single storey</button>
-            <button type="button" class="opt">Double storey</button>
-            <button type="button" class="opt">House &amp; land</button>
-            <button type="button" class="opt">Knockdown rebuild</button>
+          <span class="prj-inr-lbl">What are you building?</span>
+          <div class="prj-inr-opts">
+            <button type="button" class="prj-inr-opt">Custom home</button>
+            <button type="button" class="prj-inr-opt active">Single storey</button>
+            <button type="button" class="prj-inr-opt">Double storey</button>
+            <button type="button" class="prj-inr-opt">House &amp; land</button>
+            <button type="button" class="prj-inr-opt">Knockdown rebuild</button>
           </div>
-          <label class="lbl" for="land">Your land</label>
+          <label class="prj-inr-lbl" for="land">Your land</label>
           <select id="land" class="form-select">
             <option>I own land</option>
             <option>Land settling soon</option>
             <option>I need land</option>
           </select>
-          <button type="button" class="btn btn-gold">Enquire About The Hampton <i class="fa-solid fa-arrow-right"></i></button>
-          <p class="small-note">Takes 60 seconds. No obligation.</p>
+          <button type="button" class="prj-inr-btn prj-inr-btn-gold">Enquire About The Hampton <i class="fa-solid fa-arrow-right"></i></button>
+          <p class="prj-inr-small-note">Takes 60 seconds. No obligation.</p>
         </div>
       </div>
     </div>
@@ -311,10 +207,10 @@
 <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
 <script>
   // single-select option buttons
-  document.querySelectorAll('.js-book').forEach(function (card) {
-    card.querySelectorAll('.opt').forEach(function (btn) {
+  document.querySelectorAll('.prj-inr-js-book').forEach(function (card) {
+    card.querySelectorAll('.prj-inr-opt').forEach(function (btn) {
       btn.addEventListener('click', function () {
-        card.querySelectorAll('.opt').forEach(function (b) { b.classList.remove('active'); });
+        card.querySelectorAll('.prj-inr-opt').forEach(function (b) { b.classList.remove('active'); });
         btn.classList.add('active');
       });
     });
