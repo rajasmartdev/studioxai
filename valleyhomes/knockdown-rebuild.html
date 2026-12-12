@@ -40,7 +40,7 @@
     .book-card .note { text-align: center; font-size: .82rem; color: #666; margin: .8rem 0 0; }
 
     /* ---------- HERO ---------- */
-    .hero { position: relative; background: #12203d url('images/kd-hero.jpg') center / cover no-repeat; color: #fff; min-height: 600px; display: flex; align-items: center; padding: 4rem 0; }
+    .hero { position: relative; background: #12203d url('assets/images/KnockdownRebuild_Banner.png') center / cover no-repeat; color: #fff; min-height: 600px; display: flex; align-items: center; padding: 4rem 0; }
     .hero::before { content: ""; position: absolute; inset: 0; background: linear-gradient(90deg, rgba(11,23,48,.93) 0%, rgba(11,23,48,.6) 35%, rgba(11,23,48,0) 58%); }
     .hero .container-xxl { position: relative; z-index: 1; }
     .hero .eyebrow { color: #d7b06c; letter-spacing: .25em; margin-bottom: 1rem; }
@@ -107,52 +107,9 @@
 </head>
 <body>
 
-<!-- ================= HEADER ================= -->
-<header>
-  <!-- Top bar -->
-  <div class="topbar">
-    <div class="container-xxl">
-      <div class="d-flex flex-column flex-md-row justify-content-md-between align-items-center gap-1 gap-md-3 text-center text-md-start">
-        <div class="d-flex flex-wrap justify-content-center align-items-center">
-          <a href="tel:1300256162"><i class="bi bi-telephone-fill"></i>1300 256 162</a>
-          <span class="sep d-none d-sm-inline">|</span>
-          <a href="mailto:info@tvhgroup.com.au" class="ms-sm-0 ms-3"><i class="bi bi-envelope-fill"></i>info@tvhgroup.com.au</a>
-        </div>
-        <div class="d-none d-md-block">
-          <i class="bi bi-clock"></i>Mon–Fri 9am–6pm <span class="mx-1">|</span> Sat 10am–5pm
-        </div>
-      </div>
-    </div>
-  </div>
+<!-- Header loads here -->
+  <div id="header-placeholder"></div>
 
-  <!-- Main navigation -->
-  <nav class="navbar navbar-expand-xl main-nav">
-    <div class="container-xxl">
-      <a class="navbar-brand" href="#" aria-label="The Valley Homes Group">
-        <img src="assets/images/logo.jpeg" width="150" alt="The Valley Homes Group">
-      </a>
-
-      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainMenu"
-              aria-controls="mainMenu" aria-expanded="false" aria-label="Toggle navigation">
-        <span class="navbar-toggler-icon"></span>
-      </button>
-
-      <div class="collapse navbar-collapse" id="mainMenu">
-        <ul class="navbar-nav mx-xl-auto align-items-xl-center">
-          <li class="nav-item"><a class="nav-link " href="index.html">Home Designs</a></li>
-          <li class="nav-item"><a class="nav-link" href="custom-homes.html">Custom Homes</a></li>
-          <li class="nav-item"><a class="nav-link" href="land-home.html">House &amp; Land</a></li>
-          <li class="nav-item"><a class="nav-link active" href="knockdown-rebuild.html">Knockdown Rebuild</a></li>
-          <li class="nav-item"><a class="nav-link" href="inclusions.html">Inclusions</a></li>
-          <li class="nav-item"><a class="nav-link" href="projects.html">Projects</a></li>
-          <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
-          <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
-        </ul>
-        <a href="#" class="btn btn-consult">Book a Consultation</a>
-      </div>
-    </div>
-  </nav>
-</header>
 
 <!-- ============ HERO ============ -->
 <section class="hero">
@@ -241,7 +198,7 @@
   <div class="container-xxl">
     <div class="row align-items-center g-4 g-xl-5">
       <div class="col-lg-6">
-        <div class="img pic" style="background-image:url('images/kd-detail.jpg')"></div>
+        <div class="img pic" style="background-image:url('assets/images/KnockdownRebuild_IMG.png')"></div>
       </div>
       <div class="col-lg-6">
         <div class="eyebrow">The detail</div>
@@ -334,74 +291,8 @@
   </div>
 </section>
 
-<!-- ================= FOOTER ================= -->
-<footer class="site-footer">
-  <div class="container-xxl">
-    <div class="row">
-
-      <!-- Brand -->
-      <div class="col-12 col-lg-3 footer-col">
-        <a href="#" aria-label="The Valley Homes Group">
-          <img src="assets/images/logo.jpeg" width="230" alt="The Valley Homes Group">
-        </a>
-        <p class="footer-tagline">We don’t think about houses.<br>We think about homes.</p>
-        <p class="footer-abn">ABN 54 641 336 138</p>
-      </div>
-
-      <!-- Explore -->
-      <div class="col-12 col-sm-6 col-lg-3 footer-col divided">
-        <h6>Explore</h6>
-        <ul>
-          <li><a href="#">Home Designs</a></li>
-          <li><a href="#">Inclusions</a></li>
-          <li><a href="#">Projects</a></li>
-          <li><a href="#">Contact</a></li>
-          <li><a href="#">Building Process</a></li>
-          <li><a href="#">About</a></li>
-        </ul>
-      </div>
-
-      <!-- Services -->
-      <div class="col-12 col-sm-6 col-lg-3 footer-col divided">
-        <h6>Services</h6>
-        <ul>
-          <li><a href="#">Custom Homes</a></li>
-          <li><a href="#">House &amp; Land</a></li>
-          <li><a href="#">Knockdown Rebuild</a></li>
-        </ul>
-      </div>
-
-      <!-- Visit & Contact -->
-      <div class="col-12 col-lg-3 footer-col divided">
-        <h6>Visit &amp; Contact</h6>
-
-        <div class="contact-item top">
-          <i class="bi bi-geo-alt-fill"></i>
-          <span>41B Bonview Circuit,<br>Truganina VIC 3029</span>
-        </div>
-        <div class="contact-item">
-          <i class="bi bi-telephone-fill"></i>
-          <a href="tel:1300256162">1300 256 162</a>
-        </div>
-        <div class="contact-item">
-          <i class="bi bi-envelope-fill"></i>
-          <a href="mailto:info@tvhgroup.com.au">info@tvhgroup.com.au</a>
-        </div>
-
-        <div class="social">
-          <a href="#" aria-label="Facebook"><i class="bi bi-facebook"></i></a>
-          <a href="#" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
-          <a href="#" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a>
-        </div>
-      </div>
-
-    </div>
-
-    <div class="footer-bottom">
-      © 2026 The Valley Homes Group Australia Pty Ltd
-    </div>
-  </div>
-</footer>
+<!-- Footer loads here -->
+  <div id="footer-placeholder"></div>
 
 <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
 <script>
@@ -421,5 +312,7 @@
     panel.addEventListener('hide.bs.collapse', function () { item.classList.remove('open'); });
   });
 </script>
+
+<script src="assets/scripts.js"></script>
 </body>
 </html>
