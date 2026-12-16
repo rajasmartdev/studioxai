@@ -3945,7 +3945,7 @@ nav a.active {
 .hm-design-arrow {
     width: 34px;
     height: 34px;
-    border: 1px solid var(--line);
+    border: 1px solid #a7834e;
     border-radius: 50%;
     display: grid;
     place-items: center;
@@ -3966,7 +3966,7 @@ nav a.active {
     gap: 10px;
     font-size: 17px;
     font-weight: 800;
-    color: #8a693d
+    color: #a7834e
 }
 
 .hm-text-link b {
