@@ -3403,7 +3403,7 @@ nav a.active {
 /* ===== HERO ===== */
 .hm-hero {
     min-height: 650px;
-    background: var(--navy);
+    background: url('../../../assets/images/Home_Banner.png') no-repeat center center;
     color: white;
     position: relative;
     isolation: isolate;
@@ -4798,7 +4798,7 @@ nav a.active {
     position: absolute;
     inset: 0;
     z-index: 1;
-    background: linear-gradient(90deg, rgba(20, 44, 54, .12), transparent 32%), linear-gradient(0deg, rgba(12, 28, 35, .25), transparent 35%)
+   /* background: linear-gradient(90deg, rgba(20, 44, 54, .12), transparent 32%), linear-gradient(0deg, rgba(12, 28, 35, .25), transparent 35%) */
 }
 
 .hm-hero-visual-caption {
