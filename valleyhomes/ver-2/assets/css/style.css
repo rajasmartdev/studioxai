@@ -3522,10 +3522,10 @@ nav a.active {
     height: 17px;
     display: grid;
     place-items: center;
-    border: 1px solid rgba(229, 207, 170, .7);
+    border: 1px solid var(--gold);
     border-radius: 50%;
     font-style: normal;
-    color: var(--gold-light);
+    color: var(--gold);
     font-size: 12px
 }
 
