@@ -28,3 +28,12 @@ This is a practical recommendation based on the supplied v2 brief. These tools a
 3. Keep a single claims register. The remuneration model, partner-check method, service coverage, free-for-families claim, response time, contact details and partner-count claims all require confirmation.
 4. The supplied brief says Meta housing campaigns must use the applicable Special Ad Category and avoid age/gender targeting and personal-attribute language. Check current platform policy at campaign setup.
 5. Do not fire `generate_lead` until a real endpoint has accepted the form submission. Keep all analytics placeholders inactive until approved.
+
+
+## Review decisions applied in this final package
+- The supplied review was directionally correct about the contact page, internal notes, consent, journey-specific content, accessibility and metadata.
+- The three ad landing pages already existed in the uploaded v2 ZIP, so they were retained and checked rather than rebuilt as if absent.
+- The phone-number suggestion was not implemented because the source brief only supplies `03 XXXX XXXX`; inventing a real number would be misleading.
+- Extensionless URL routing was deferred because this is a static ZIP and no hosting rewrite configuration was supplied. Canonical `.html` routes are retained.
+- A "Send my enquiry" button was not used while the form has no endpoint. It says "Preview my enquiry" and explicitly states that no enquiry is sent.
+- Legal pages remain noindex and outside the sitemap until approved.

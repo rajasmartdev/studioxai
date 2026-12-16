@@ -1,22 +1,29 @@
-# QA report — static package review
+# QA report — final prototype package
 
-## Checks performed in this packaging pass
-- Confirmed expected website, landing-page, documentation and asset files exist.
-- Updated shared CSS tokens to the supplied v2 palette and typography.
-- Confirmed the three paid campaign pages include `noindex,follow` and no primary site navigation.
-- Confirmed the paid-page forms explicitly state that they do not submit and that no enquiry has been sent.
-- Confirmed the thank-you template is `noindex,nofollow` and warns that it must only be activated after a real endpoint.
-- Confirmed ad landing pages are excluded from the sitemap.
-- Confirmed the homepage hero uses the bundled generated WebP image.
-- Confirmed the image/design prompt pack and AI tool recommendations are included.
+## Static checks and improvements completed
+- Inspected the uploaded ZIP's HTML, CSS and JavaScript.
+- Replaced internal editorial comments in homepage FAQ, FAQs and partner standards with customer-facing wording.
+- Rebuilt the contact page with a four-step form, working progress indicator, query-string journey preselection, required mobile, optional email, separate contact and partner-sharing consent, hidden attribution fields and a honeypot.
+- Form validation preserves entered values when moving backward. The final action is explicitly a preview; the form does not send data.
+- Added skip links, active-page semantics, journey dropdown navigation, larger mobile menu controls and mobile CTA treatment.
+- Improved small text sizes and key contrast tokens and added visible focus styling.
+- Shortened core page H1s and added unique titles, descriptions, canonical URLs and Open Graph image metadata.
+- Added Organization structured data using the business identity in the supplied brief.
+- Added service-boundary and payment-transparency content to the homepage.
+- Replaced generic duplicate content on six journey pages with topic-specific checklists and FAQs.
+- Added partner-check limitations language.
+- Set Privacy, Terms and Disclosures to noindex and removed them from the sitemap.
+- Kept all three paid campaign pages as separate noindex pages.
 
-## Not verified / pending
-- No live browser screenshots or cross-device browser tests were performed.
-- No live deployment or production URL checks were performed.
-- No real form delivery, CRM/email, consent logging, spam prevention or endpoint integration is configured.
-- No Google Ads, Meta Pixel/CAPI, GA4, GTM or call tracking is connected.
-- Lighthouse, axe, screen-reader, console/network and manual keyboard audits remain pending.
-- Privacy, terms, disclosures, partner-check methodology, remuneration wording and commercial claims require client/professional approval.
-- Generated image needs client approval and must not be represented as an actual AKKRETA project.
+## Not performed / pending
+- No live browser screenshots or real-device tests.
+- No Lighthouse, axe, screen-reader or automated accessibility audit.
+- No production deployment or hosting rewrite configuration.
+- No real form endpoint, CRM/email routing, spam service or consent database.
+- No Google Tag Manager, GA4, Meta Pixel/CAPI or call tracking.
+- No legal review of Privacy, Terms or Disclosures.
+- No confirmation of the remuneration model, exact partner-check method, service coverage, free-service promise or phone number.
+- No actual AKKRETA project photography was supplied. The homepage image is an AI-generated concept; inner pages still use a generic vector illustration.
+- The current ZIP is a prototype and must not be treated as production-ready.
 
 Do not treat pending checks as passed.

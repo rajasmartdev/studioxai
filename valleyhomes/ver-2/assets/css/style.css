@@ -41,7 +41,7 @@ a {
 }
 
 .wrap {
-    width: min(1180px, calc(100% - 48px));
+    width: min(1280px, calc(100% - 48px));
     margin: auto
 }
 
@@ -139,10 +139,10 @@ nav {
 }
 
 nav a {
-    font-size: 12.5px;
+    font-size: 14px;
     font-weight: 600;
     color: #e5e9e9;
-    padding: 29px 0 25px;
+    padding: 20px 0 10px;
     border-bottom: 2px solid transparent;
     white-space: nowrap
 }
