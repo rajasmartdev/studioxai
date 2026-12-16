@@ -3796,10 +3796,10 @@ nav a.active {
 }
 
 .hm-inclusions-footnote {
-    color: #9eafaa;
+    color: #c5d0cd;
       font-size: 14px;
-    line-height: 1.6;
-    max-width: 390px;
+    line-height: 1.8;
+    max-width: 440px;
     margin: 18px 0 0
 }
 
@@ -3930,7 +3930,7 @@ nav a.active {
 .hm-design-kicker {
     margin: 0 0 5px;
     color: #a7834e;
-    font-size: 8px;
+    font-size: 10px;
     font-weight: 800;
     letter-spacing: .1em;
     text-transform: uppercase
