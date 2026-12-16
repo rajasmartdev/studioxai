@@ -3829,11 +3829,11 @@ nav a.active {
 .hm-tile-icon {
     width: 39px;
     height: 39px;
-    border: 1px solid rgba(229, 207, 170, .48);
+    border: 1px solid #D8B15F;
     border-radius: 50%;
     display: grid;
     place-items: center;
-    color: var(--gold-light);
+    color: var(--gold);
     font: 23px var(--serif)
 }
 
@@ -3856,7 +3856,7 @@ nav a.active {
 
 .hm-inclusion-tile>b {
       font-size: 14px;
-    color: var(--gold-light);
+    color: var(--gold);
     font-weight: 400
 }
 
