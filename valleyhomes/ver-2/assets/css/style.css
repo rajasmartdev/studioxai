@@ -61,7 +61,7 @@ a {
 .utility {
     background: #081c29;
     color: #cbd4d8;
-    font-size: 15px
+     font-size: 13px
 }
 
 .utility-in {
@@ -120,7 +120,7 @@ a {
 
 .brand b {
     display: block;
-    font-size: 15px;
+     font-size: 13px;
     letter-spacing: 1.5px
 }
 
@@ -139,7 +139,7 @@ nav {
 }
 
 nav a {
-    font-size: 13.5px;
+    font-size: 12.5px;
     font-weight: 600;
     color: #e5e9e9;
     padding: 29px 0 25px;
@@ -161,7 +161,7 @@ nav a.active {
 }
 
 .phone {
-    font-size: 20px;
+     font-size: 16px;
     font-weight: 700
 }
 
@@ -173,7 +173,7 @@ nav a.active {
     padding: 14px 20px;
     border: 1px solid transparent;
     border-radius: 4px;
-    font-size: 20px;
+     font-size: 16px;
     font-weight: 700;
     transition: .2s;
     cursor: pointer
@@ -191,7 +191,7 @@ nav a.active {
 
 .btn.small {
     padding: 11px 14px;
-    font-size: 15px
+     font-size: 13px
 }
 
 .btn.outline {
@@ -279,7 +279,7 @@ nav a.active {
 }
 
 .ctn-crumb {
-    font-size: 15px;
+     font-size: 13px;
     color: #d1d9dc;
     margin-bottom: 27px
 }
@@ -316,7 +316,7 @@ nav a.active {
 
 .ctn-hero-copy {
     max-width: 590px;
-    font-size: 15px;
+     font-size: 13px;
     line-height: 1.7;
     color: #e1e7e8;
     margin: 0 0 23px
@@ -362,7 +362,7 @@ nav a.active {
 }
 
 .ctn-quick-card small {
-    font-size: 20px;
+     font-size: 16px;
     letter-spacing: 1.8px;
     color: #8b681f;
     font-weight: 700
@@ -374,7 +374,7 @@ nav a.active {
 }
 
 .ctn-quick-card>span:last-child {
-    font-size: 15px;
+     font-size: 13px;
     color: var(--muted);
     margin-top: 3px
 }
@@ -430,7 +430,7 @@ nav a.active {
 }
 
 .ctn-response-points>div>span {
-    font-size: 15px;
+     font-size: 13px;
     color: #9b6c1d;
     font-weight: 700;
     border: 1px solid #d9bc7a;
@@ -452,13 +452,13 @@ nav a.active {
 }
 
 .ctn-response-points b {
-    font-size: 20px;
+     font-size: 16px;
     color: var(--navy);
     margin: 2px 0 4px
 }
 
 .ctn-response-points small {
-    font-size: 15px;
+     font-size: 13px;
     line-height: 1.5;
     color: var(--muted)
 }
@@ -468,11 +468,11 @@ nav a.active {
     padding-top: 18px;
     display: grid;
     gap: 8px;
-    font-size: 20px
+     font-size: 16px
 }
 
 .ctn-direct-contact b {
-    font-size: 20px;
+     font-size: 16px;
     color: var(--navy)
 }
 
@@ -524,7 +524,7 @@ nav a.active {
 .ctn-form-grid label {
     display: grid;
     gap: 7px;
-    font-size: 20px;
+     font-size: 16px;
     font-weight: 700;
     color: #3a4b54
 }
@@ -578,7 +578,7 @@ nav a.active {
 }
 
 .ctn-form-status {
-    font-size: 20px;
+     font-size: 16px;
     color: #32634d;
     line-height: 1.5
 }
@@ -619,7 +619,7 @@ nav a.active {
 }
 
 .ctn-address p {
-    font-size: 20px;
+     font-size: 16px;
     line-height: 1.7;
     color: #52616a;
     margin: 0
@@ -701,7 +701,7 @@ nav a.active {
 }
 
 .ctn-map-label a {
-    font-size: 15px;
+     font-size: 13px;
     font-weight: 700;
     color: #98691e;
     margin-top: 5px
@@ -775,7 +775,7 @@ nav a.active {
 }
 
 .ctn-path-grid small {
-    font-size: 15px;
+     font-size: 13px;
     line-height: 1.5;
     color: var(--muted)
 }
@@ -809,14 +809,14 @@ nav a.active {
 
 .footer-grid p,
 .footer-grid span {
-    font-size: 20px;
+     font-size: 16px;
     color: #aebcc3;
     line-height: 1.7;
     max-width: 260px
 }
 
 .footer-grid h3 {
-    font-size: 15px;
+     font-size: 13px;
     color: var(--gold);
     letter-spacing: 1px;
     text-transform: uppercase;
@@ -825,7 +825,7 @@ nav a.active {
 
 .footer-grid>div:not(:first-child)>a {
     display: block;
-    font-size: 20px;
+     font-size: 16px;
     color: #d3dce0;
     margin: 10px 0
 }
@@ -858,7 +858,7 @@ nav a.active {
     }
 
     nav a {
-        font-size: 20px
+         font-size: 16px
     }
 
     .brand {
@@ -900,7 +900,7 @@ nav a.active {
     .nav-row nav a {
         padding: 13px 0;
         border-bottom: 1px solid #304653;
-        font-size: 20px
+         font-size: 16px
     }
 
     .nav-cta {
@@ -1000,7 +1000,7 @@ nav a.active {
         flex: 1;
         text-align: center;
         padding: 12px 8px;
-        font-size: 20px;
+         font-size: 16px;
         font-weight: 700;
         border-radius: 4px
     }
@@ -1035,7 +1035,7 @@ nav a.active {
     }
 
     .brand b {
-        font-size: 20px
+         font-size: 16px
     }
 
     .roof svg {
@@ -1088,7 +1088,7 @@ nav a.active {
     }
 
     .ctn-quick-card b {
-        font-size: 20px
+         font-size: 16px
     }
 
     .ctn-section,
@@ -1155,7 +1155,7 @@ nav a.active {
     }
 
     .utility-in div {
-        font-size: 15px
+         font-size: 13px
     }
 }
 
@@ -1238,7 +1238,7 @@ nav a.active {
 }
 
 .abt-crumb {
-    font-size: 15px;
+     font-size: 13px;
     color: #d1d9dc;
     margin-bottom: 25px
 }
@@ -1275,14 +1275,14 @@ nav a.active {
 
 .abt-hero-copy {
     max-width: 520px;
-    font-size: 15px;
+     font-size: 13px;
     line-height: 1.65;
     color: #e1e7e8;
     margin: 0 0 22px
 }
 
 .abt-image-note {
-    font-size: 20px;
+     font-size: 16px;
     color: #d5d9d8;
     margin: 16px 0 0;
     opacity: .85
@@ -1378,7 +1378,7 @@ nav a.active {
 }
 
 .abt-value-card p {
-    font-size: 20px;
+     font-size: 16px;
     line-height: 1.6;
     color: #58666d;
     margin: 0
@@ -1439,7 +1439,7 @@ nav a.active {
 }
 
 .abt-steps p {
-    font-size: 15px;
+     font-size: 13px;
     line-height: 1.55;
     color: #d1dce0;
     margin: 0
@@ -1529,7 +1529,7 @@ nav a.active {
 }
 
 .abt-quote small {
-    font-size: 15px;
+     font-size: 13px;
     color: var(--muted)
 }
 
@@ -1552,7 +1552,7 @@ nav a.active {
 
 .abt-section-lede {
     color: #c9d3d8;
-    font-size: 20px;
+     font-size: 16px;
     line-height: 1.7
 }
 
@@ -1565,7 +1565,7 @@ nav a.active {
     cursor: pointer;
     padding: 16px 36px 16px 0;
     font-weight: 700;
-    font-size: 20px;
+     font-size: 16px;
     position: relative
 }
 
@@ -1591,7 +1591,7 @@ nav a.active {
     margin: 0;
     padding: 0 30px 16px 0;
     color: #c7d2d7;
-    font-size: 20px;
+     font-size: 16px;
     line-height: 1.7
 }
 
@@ -1616,7 +1616,7 @@ nav a.active {
 }
 
 .abt-closing p:not(.abt-eyebrow) {
-    font-size: 20px;
+     font-size: 16px;
     color: #d1dce0;
     margin: 0
 }
@@ -1628,7 +1628,7 @@ nav a.active {
     }
 
     nav a {
-        font-size: 20px
+         font-size: 16px
     }
 
     .brand {
@@ -1670,7 +1670,7 @@ nav a.active {
     .nav-row nav a {
         padding: 13px 0;
         border-bottom: 1px solid #304653;
-        font-size: 20px
+         font-size: 16px
     }
 
     .nav-cta {
@@ -1794,7 +1794,7 @@ nav a.active {
         flex: 1;
         text-align: center;
         padding: 12px 8px;
-        font-size: 20px;
+         font-size: 16px;
         font-weight: 700;
         border-radius: 4px
     }
@@ -1829,7 +1829,7 @@ nav a.active {
     }
 
     .brand b {
-        font-size: 20px
+         font-size: 16px
     }
 
     .roof svg {
@@ -1941,7 +1941,7 @@ nav a.active {
     }
 
     .utility-in div {
-        font-size: 15px
+         font-size: 13px
     }
 }
 
@@ -2028,7 +2028,7 @@ nav a.active {
 }
 
 .prj-eyebrow {
-    font-size: 20px;
+     font-size: 16px;
     letter-spacing: 2.5px;
     font-weight: 700;
     color: #9b6c1e;
@@ -2107,7 +2107,7 @@ nav a.active {
 }
 
 .prj-intro-grid>div:last-child>p:first-child {
-    font-size: 15px;
+     font-size: 13px;
     line-height: 1.85;
     color: #52616a;
     margin: 0
@@ -2116,7 +2116,7 @@ nav a.active {
 .prj-intro-note {
     border-left: 2px solid var(--gold2);
     padding: 9px 0 9px 15px;
-    font-size: 15px;
+     font-size: 13px;
     line-height: 1.6;
     color: #7a7770;
     margin: 20px 0 0
@@ -2144,7 +2144,7 @@ nav a.active {
 }
 
 .prj-section-copy {
-    font-size: 20px;
+     font-size: 16px;
     line-height: 1.7;
     color: var(--muted);
     max-width: 650px;
@@ -2152,7 +2152,7 @@ nav a.active {
 }
 
 .prj-gallery-count {
-    font-size: 20px;
+     font-size: 16px;
     letter-spacing: 1.5px;
     color: #8b6a2b;
     white-space: nowrap;
@@ -2282,7 +2282,7 @@ nav a.active {
 }
 
 .prj-card-copy {
-    font-size: 15px;
+     font-size: 13px;
     line-height: 1.7;
     color: #69767b;
     margin: 0 20px 17px;
@@ -2299,7 +2299,7 @@ nav a.active {
 }
 
 .prj-project-location {
-    font-size: 20px;
+     font-size: 16px;
     color: #8b9293
 }
 
@@ -2310,7 +2310,7 @@ nav a.active {
 }
 
 .prj-project-bottom a b {
-    font-size: 15px;
+     font-size: 13px;
     margin-left: 5px
 }
 
@@ -2318,7 +2318,7 @@ nav a.active {
     padding: 40px;
     text-align: center;
     background: var(--cream);
-    font-size: 20px;
+     font-size: 16px;
     color: var(--muted)
 }
 
@@ -2375,7 +2375,7 @@ nav a.active {
 
 .prj-story-copy>p:not(.prj-eyebrow),
 .prj-final-inner>div>p:last-child {
-    font-size: 20px;
+     font-size: 16px;
     line-height: 1.8;
     color: #d2dbdf;
     max-width: 470px;
@@ -2399,7 +2399,7 @@ nav a.active {
 }
 
 .prj-path-head>p:last-child {
-    font-size: 20px;
+     font-size: 16px;
     color: var(--muted);
     line-height: 1.7
 }
@@ -2426,7 +2426,7 @@ nav a.active {
 }
 
 .prj-path-grid span {
-    font-size: 20px;
+     font-size: 16px;
     letter-spacing: 1.5px;
     color: #a77a2d
 }
@@ -2445,7 +2445,7 @@ nav a.active {
 
 .prj-path-grid i {
     font-style: normal;
-    font-size: 20px;
+     font-size: 16px;
     font-weight: 700;
     color: #95691e;
     margin-top: auto;
@@ -2527,7 +2527,7 @@ nav a.active {
     }
 
     .prj-hero-copy {
-        font-size: 20px
+         font-size: 16px
     }
 
     .prj-hero-actions {
@@ -2577,7 +2577,7 @@ nav a.active {
 
     .prj-filter {
         padding: 10px 11px;
-        font-size: 20px
+         font-size: 16px
     }
 
     .prj-project-grid {
@@ -2669,7 +2669,7 @@ nav a.active {
 }
 
 .inc-crumb {
-    font-size: 15px;
+     font-size: 13px;
     color: #d1d9dc;
     margin-bottom: 25px
 }
@@ -2706,7 +2706,7 @@ nav a.active {
 
 .inc-hero-copy {
     max-width: 540px;
-    font-size: 15px;
+     font-size: 13px;
     line-height: 1.65;
     color: #e1e7e8;
     margin: 0 0 22px
@@ -2719,7 +2719,7 @@ nav a.active {
 }
 
 .inc-image-note {
-    font-size: 20px;
+     font-size: 16px;
     color: #d5d9d8;
     margin: 16px 0 0;
     opacity: .85
@@ -2768,11 +2768,11 @@ nav a.active {
 }
 
 .inc-proof-grid b {
-    font-size: 20px
+     font-size: 16px
 }
 
 .inc-proof-grid small {
-    font-size: 15px;
+     font-size: 13px;
     color: var(--muted);
     margin-top: 3px
 }
@@ -2861,7 +2861,7 @@ nav a.active {
 }
 
 .inc-category-card p {
-    font-size: 20px;
+     font-size: 16px;
     line-height: 1.6;
     color: var(--muted);
     margin: 0 20px 13px;
@@ -2869,7 +2869,7 @@ nav a.active {
 }
 
 .inc-category-card>span {
-    font-size: 15px;
+     font-size: 13px;
     color: #98681d;
     font-weight: 700;
     margin: 0 20px
@@ -2949,7 +2949,7 @@ nav a.active {
 }
 
 .inc-status-row p {
-    font-size: 20px;
+     font-size: 16px;
     line-height: 1.55;
     color: var(--muted);
     margin: 0
@@ -2978,7 +2978,7 @@ nav a.active {
 .inc-section-head.inc-split>p {
     max-width: 430px;
     margin: 0 0 5px;
-    font-size: 20px;
+     font-size: 16px;
     line-height: 1.7;
     color: var(--muted)
 }
@@ -3009,7 +3009,7 @@ nav a.active {
 }
 
 .inc-feature-grid p {
-    font-size: 20px;
+     font-size: 16px;
     line-height: 1.6;
     color: var(--muted);
     margin: 0 16px
@@ -3086,7 +3086,7 @@ nav a.active {
     cursor: pointer;
     padding: 17px 36px 17px 0;
     font-weight: 700;
-    font-size: 20px;
+     font-size: 16px;
     position: relative
 }
 
@@ -3112,7 +3112,7 @@ nav a.active {
     margin: 0;
     padding: 0 30px 17px 0;
     color: #c7d2d7;
-    font-size: 20px;
+     font-size: 16px;
     line-height: 1.7
 }
 
@@ -3144,7 +3144,7 @@ nav a.active {
     gap: 12px;
     margin-top: 25px;
     color: var(--navy);
-    font-size: 20px;
+     font-size: 16px;
     font-weight: 700
 }
 
@@ -3187,7 +3187,7 @@ nav a.active {
 .inc-form-grid label {
     display: grid;
     gap: 7px;
-    font-size: 20px;
+     font-size: 16px;
     font-weight: 700;
     color: #3a4b54
 }
@@ -3239,7 +3239,7 @@ nav a.active {
 }
 
 .inc-form-status {
-    font-size: 20px;
+     font-size: 16px;
     color: #32634d
 }
 
@@ -3344,7 +3344,7 @@ nav a.active {
     }
 
     .inc-proof-grid b {
-        font-size: 15px
+         font-size: 13px
     }
 
     .inc-proof-grid small {
@@ -3454,7 +3454,7 @@ nav a.active {
     color: #a7834e;
     text-transform: uppercase;
     letter-spacing: .19em;
-    font-size: 20px;
+     font-size: 16px;
     font-weight: 800
 }
 
@@ -3491,7 +3491,7 @@ nav a.active {
 .hm-hero-lede {
     max-width: 540px;
     color: rgba(255, 255, 255, .82);
-    font-size: 15px;
+     font-size: 13px;
     line-height: 1.75;
     margin: 0
 }
@@ -3536,7 +3536,7 @@ nav a.active {
     display: flex;
     align-items: center;
     gap: 10px;
-    font-size: 20px;
+     font-size: 16px;
     letter-spacing: .1em;
     text-transform: uppercase;
     color: rgba(255, 255, 255, .72)
@@ -3599,7 +3599,7 @@ nav a.active {
 }
 
 .hm-value-item strong {
-    font-size: 20px
+     font-size: 16px
 }
 
 .hm-value-item small {
@@ -3637,7 +3637,7 @@ nav a.active {
 .hm-section-intro {
     max-width: 430px;
     color: var(--muted);
-    font-size: 20px;
+     font-size: 16px;
     line-height: 1.8;
     margin: 0 0 5px
 }
@@ -3707,7 +3707,7 @@ nav a.active {
 .hm-journey-kicker {
     margin: 0 0 5px;
     color: #9a7b4b;
-    font-size: 20px;
+     font-size: 16px;
     text-transform: uppercase;
     letter-spacing: .12em;
     font-weight: 800
@@ -3721,7 +3721,7 @@ nav a.active {
 }
 
 .hm-journey-card>p:not(.hm-journey-kicker) {
-    font-size: 15px;
+     font-size: 13px;
     color: var(--muted);
     line-height: 1.65;
     margin: 0 0 20px
@@ -3740,7 +3740,7 @@ nav a.active {
 }
 
 .hm-card-link b {
-    font-size: 15px;
+     font-size: 13px;
     color: #a7834e;
     font-weight: 500;
     transition: transform .2s
@@ -3790,14 +3790,14 @@ nav a.active {
 .hm-inclusions-copy>p:not(.hm-eyebrow):not(.hm-inclusions-footnote) {
     max-width: 440px;
     color: #c5d0cd;
-    font-size: 20px;
+     font-size: 16px;
     line-height: 1.8;
     margin: 20px 0 25px
 }
 
 .hm-inclusions-footnote {
     color: #9eafaa;
-    font-size: 20px;
+     font-size: 16px;
     line-height: 1.6;
     max-width: 390px;
     margin: 18px 0 0
@@ -3843,19 +3843,19 @@ nav a.active {
 }
 
 .hm-inclusion-tile strong {
-    font-size: 15px;
+     font-size: 13px;
     color: #fff
 }
 
 .hm-inclusion-tile small {
-    font-size: 20px;
+     font-size: 16px;
     color: #b9c5c1;
     margin-top: 4px;
     line-height: 1.45
 }
 
 .hm-inclusion-tile>b {
-    font-size: 20px;
+     font-size: 16px;
     color: var(--gold-light);
     font-weight: 400
 }
@@ -3953,7 +3953,7 @@ nav a.active {
 }
 
 .hm-design-description {
-    font-size: 15px;
+     font-size: 13px;
     line-height: 1.65;
     color: var(--muted);
     min-height: 38px;
@@ -3980,7 +3980,7 @@ nav a.active {
 }
 
 .hm-quiet-note {
-    font-size: 20px;
+     font-size: 16px;
     color: #7b898c;
     margin: 16px 0 0;
     line-height: 1.6
@@ -4040,7 +4040,7 @@ nav a.active {
 .hm-tour-copy>p:not(.hm-eyebrow) {
     max-width: 490px;
     color: #d2dbd8;
-    font-size: 20px;
+     font-size: 16px;
     line-height: 1.8;
     margin: 18px 0 24px
 }
@@ -4049,7 +4049,7 @@ nav a.active {
     display: block;
     margin-top: 15px;
     color: #c2cbc7;
-    font-size: 20px;
+     font-size: 16px;
     letter-spacing: .08em;
     text-transform: uppercase
 }
@@ -4097,7 +4097,7 @@ nav a.active {
     border: 1px solid rgba(255, 255, 255, .8);
     background: rgba(198, 163, 107, .85);
     color: var(--navy);
-    font-size: 20px;
+     font-size: 16px;
     padding-left: 4px;
     transition: transform .2s
 }
@@ -4167,7 +4167,7 @@ nav a.active {
 }
 
 .hm-process-step>span {
-    font-size: 20px;
+     font-size: 16px;
     color: #9a7b4b;
     letter-spacing: .12em;
     font-weight: 800
@@ -4221,7 +4221,7 @@ nav a.active {
     bottom: 28px;
     background: rgba(15, 34, 41, .85);
     padding: 9px 13px;
-    font-size: 20px;
+     font-size: 16px;
     color: #fff;
     text-transform: uppercase;
     letter-spacing: .1em
@@ -4238,7 +4238,7 @@ nav a.active {
 
 .hm-visit-content>p:not(.hm-eyebrow) {
     max-width: 500px;
-    font-size: 20px;
+     font-size: 16px;
     line-height: 1.8;
     color: #c3ceca;
     margin: 17px 0 26px
@@ -4275,7 +4275,7 @@ nav a.active {
 }
 
 .hm-visit-detail small {
-    font-size: 20px;
+     font-size: 16px;
     line-height: 1.65;
     color: #c1cbc7
 }
@@ -4293,7 +4293,7 @@ nav a.active {
 }
 
 .hm-visit-actions .button {
-    font-size: 20px
+     font-size: 16px
 }
 
 /* ===== FAQ ===== */
@@ -4354,7 +4354,7 @@ nav a.active {
 .hm-faq-item p {
     max-width: 680px;
     margin: -4px 36px 20px 0;
-    font-size: 15px;
+     font-size: 13px;
     line-height: 1.8;
     color: var(--muted)
 }
@@ -4396,7 +4396,7 @@ nav a.active {
 }
 
 .hm-final-cta-inner>div:first-child>p:last-child {
-    font-size: 20px;
+     font-size: 16px;
     color: #c3ceca;
     margin: 13px 0 0
 }
@@ -4417,7 +4417,7 @@ nav a.active {
 .hm-cta-phone strong {
     color: #fff;
     margin-left: 7px;
-    font-size: 20px
+     font-size: 16px
 }
 
 /* ===== RESPONSIVE ===== */
@@ -4532,7 +4532,7 @@ nav a.active {
     }
 
     .hm-hero-lede {
-        font-size: 20px;
+         font-size: 16px;
         line-height: 1.75;
         max-width: 450px
     }
@@ -4549,7 +4549,7 @@ nav a.active {
 
     .hm-hero-reassurance {
         gap: 10px 16px;
-        font-size: 20px
+         font-size: 16px
     }
 
     .hm-hero-caption {
@@ -4600,7 +4600,7 @@ nav a.active {
 
     .hm-section-intro {
         margin-top: 18px;
-        font-size: 20px
+         font-size: 16px
     }
 
     .hm-journey-grid {
@@ -4634,7 +4634,7 @@ nav a.active {
     }
 
     .hm-inclusions-copy>p:not(.hm-eyebrow):not(.hm-inclusions-footnote) {
-        font-size: 20px
+         font-size: 16px
     }
 
     .hm-inclusion-categories {
@@ -4684,7 +4684,7 @@ nav a.active {
     }
 
     .hm-suburb-list span {
-        font-size: 20px;
+         font-size: 16px;
         padding: 8px 10px
     }
 
@@ -4730,7 +4730,7 @@ nav a.active {
     }
 
     .hm-faq-item summary {
-        font-size: 20px;
+         font-size: 16px;
         padding: 18px 34px 18px 0
     }
 
@@ -4931,7 +4931,7 @@ nav a.active {
     }
 
     .hm-hero-lede {
-        font-size: 20px
+         font-size: 16px
     }
 
     .hm-hero-visual {
@@ -5081,7 +5081,7 @@ nav a.active {
     border: 1px solid rgba(229, 207, 170, .72);
     border-radius: 50%;
     font-style: normal;
-    font-size: 20px;
+     font-size: 16px;
     color: var(--gold-light)
 }
 
@@ -5143,12 +5143,12 @@ nav a.active {
 }
 
 .design-value-item strong {
-    font-size: 15px;
+     font-size: 13px;
     color: var(--navy)
 }
 
 .design-value-item small {
-    font-size: 20px;
+     font-size: 16px;
     color: var(--muted);
     margin-top: 2px;
     line-height: 1.4
@@ -5202,7 +5202,7 @@ nav a.active {
 }
 
 .catalogue-filter-intro small {
-    font-size: 20px;
+     font-size: 16px;
     color: var(--muted);
     margin-top: 5px;
     line-height: 1.45
@@ -5211,7 +5211,7 @@ nav a.active {
 .catalogue-filter-control label {
     display: block;
     margin: 0 0 6px;
-    font-size: 20px;
+     font-size: 16px;
     font-weight: 800;
     color: #46585d
 }
@@ -5266,7 +5266,7 @@ nav a.active {
 }
 
 .catalogue-results-line span {
-    font-size: 20px;
+     font-size: 16px;
     color: var(--muted)
 }
 
@@ -5454,12 +5454,12 @@ nav a.active {
 .catalogue-card-actions .button {
     min-height: 43px;
     width: 100%;
-    font-size: 20px
+     font-size: 16px
 }
 
 .catalogue-text-link {
     align-self: center;
-    font-size: 20px;
+     font-size: 16px;
     font-weight: 800;
     color: #87663c;
     border-bottom: 1px solid rgba(198, 163, 107, .5);
@@ -5476,7 +5476,7 @@ nav a.active {
     padding: 13px 16px;
     background: #eeece5;
     border-left: 2px solid var(--gold);
-    font-size: 20px;
+     font-size: 16px;
     line-height: 1.65;
     color: #59686d
 }
@@ -5498,7 +5498,7 @@ nav a.active {
 }
 
 .catalogue-empty p {
-    font-size: 15px;
+     font-size: 13px;
     margin: 8px auto 17px;
     max-width: 430px
 }
@@ -5551,7 +5551,7 @@ nav a.active {
 }
 
 .compare-table tbody th {
-    font-size: 15px;
+     font-size: 13px;
     color: var(--navy)
 }
 
@@ -5621,7 +5621,7 @@ nav a.active {
 .block-fit-copy>p:not(.eyebrow) {
     max-width: 550px;
     color: #c5d0cd;
-    font-size: 20px;
+     font-size: 16px;
     line-height: 1.8;
     margin: 0 0 17px
 }
@@ -5888,7 +5888,7 @@ nav a.active {
 
     .designs-breadcrumb {
         margin-bottom: 22px;
-        font-size: 20px
+         font-size: 16px
     }
 
     .designs-hero-copy h1 {
@@ -5898,7 +5898,7 @@ nav a.active {
     }
 
     .designs-hero-lede {
-        font-size: 20px;
+         font-size: 16px;
         line-height: 1.7
     }
 
@@ -5917,7 +5917,7 @@ nav a.active {
     .designs-hero-points {
         display: grid;
         gap: 8px;
-        font-size: 20px
+         font-size: 16px
     }
 
     .designs-image-note {
@@ -5978,7 +5978,7 @@ nav a.active {
 
     .catalogue-filter-control select {
         height: 42px;
-        font-size: 20px;
+         font-size: 16px;
         padding-left: 9px
     }
 
@@ -6018,7 +6018,7 @@ nav a.active {
     }
 
     .catalogue-price strong {
-        font-size: 15px
+         font-size: 13px
     }
 
     .catalogue-description {
@@ -6026,7 +6026,7 @@ nav a.active {
     }
 
     .catalogue-specs b {
-        font-size: 15px
+         font-size: 13px
     }
 
     .catalogue-specs small {
@@ -6110,7 +6110,7 @@ nav a.active {
 .hero-lede {
     max-width: 540px;
     color: rgba(255, 255, 255, .82);
-    font-size: 15px;
+     font-size: 13px;
     line-height: 1.75;
     margin: 0
 }
@@ -6155,7 +6155,7 @@ nav a.active {
     display: flex;
     align-items: center;
     gap: 10px;
-    font-size: 20px;
+     font-size: 16px;
     letter-spacing: .1em;
     text-transform: uppercase;
     color: rgba(255, 255, 255, .72)
@@ -6217,7 +6217,7 @@ nav a.active {
 }
 
 .value-item strong {
-    font-size: 20px
+     font-size: 16px
 }
 
 .value-item small {
@@ -6254,7 +6254,7 @@ nav a.active {
 .section-intro {
     max-width: 430px;
     color: var(--muted);
-    font-size: 20px;
+     font-size: 16px;
     line-height: 1.8;
     margin: 0 0 5px
 }
@@ -6323,7 +6323,7 @@ nav a.active {
 .journey-kicker {
     margin: 0 0 5px;
     color: #9a7b4b;
-    font-size: 20px;
+     font-size: 16px;
     text-transform: uppercase;
     letter-spacing: .12em;
     font-weight: 800
@@ -6337,7 +6337,7 @@ nav a.active {
 }
 
 .journey-card>p:not(.journey-kicker) {
-    font-size: 15px;
+     font-size: 13px;
     color: var(--muted);
     line-height: 1.65;
     margin: 0 0 20px
@@ -6356,7 +6356,7 @@ nav a.active {
 }
 
 .card-link b {
-    font-size: 15px;
+     font-size: 13px;
     color: #a7834e;
     font-weight: 500;
     transition: transform .2s
@@ -6405,14 +6405,14 @@ nav a.active {
 .inclusions-copy>p:not(.eyebrow):not(.inclusions-footnote) {
     max-width: 440px;
     color: #c5d0cd;
-    font-size: 20px;
+     font-size: 16px;
     line-height: 1.8;
     margin: 20px 0 25px
 }
 
 .inclusions-footnote {
     color: #9eafaa;
-    font-size: 20px;
+     font-size: 16px;
     line-height: 1.6;
     max-width: 390px;
     margin: 18px 0 0
@@ -6458,19 +6458,19 @@ nav a.active {
 }
 
 .inclusion-tile strong {
-    font-size: 15px;
+     font-size: 13px;
     color: #fff
 }
 
 .inclusion-tile small {
-    font-size: 20px;
+     font-size: 16px;
     color: #b9c5c1;
     margin-top: 4px;
     line-height: 1.45
 }
 
 .inclusion-tile>b {
-    font-size: 20px;
+     font-size: 16px;
     color: var(--gold-light);
     font-weight: 400
 }
@@ -6562,7 +6562,7 @@ nav a.active {
 }
 
 .design-description {
-    font-size: 15px;
+     font-size: 13px;
     line-height: 1.65;
     color: var(--muted);
     min-height: 38px;
@@ -6589,7 +6589,7 @@ nav a.active {
 }
 
 .quiet-note {
-    font-size: 20px;
+     font-size: 16px;
     color: #7b898c;
     margin: 16px 0 0;
     line-height: 1.6
@@ -6648,7 +6648,7 @@ nav a.active {
 .tour-copy>p:not(.eyebrow) {
     max-width: 490px;
     color: #d2dbd8;
-    font-size: 20px;
+     font-size: 16px;
     line-height: 1.8;
     margin: 18px 0 24px
 }
@@ -6657,7 +6657,7 @@ nav a.active {
     display: block;
     margin-top: 15px;
     color: #c2cbc7;
-    font-size: 20px;
+     font-size: 16px;
     letter-spacing: .08em;
     text-transform: uppercase
 }
@@ -6705,7 +6705,7 @@ nav a.active {
     border: 1px solid rgba(255, 255, 255, .8);
     background: rgba(198, 163, 107, .85);
     color: var(--navy);
-    font-size: 20px;
+     font-size: 16px;
     padding-left: 4px;
     transition: transform .2s
 }
@@ -6773,7 +6773,7 @@ nav a.active {
 }
 
 .process-step>span {
-    font-size: 20px;
+     font-size: 16px;
     color: #9a7b4b;
     letter-spacing: .12em;
     font-weight: 800
@@ -6826,7 +6826,7 @@ nav a.active {
     bottom: 28px;
     background: rgba(15, 34, 41, .85);
     padding: 9px 13px;
-    font-size: 20px;
+     font-size: 16px;
     color: #fff;
     text-transform: uppercase;
     letter-spacing: .1em
@@ -6843,7 +6843,7 @@ nav a.active {
 
 .visit-content>p:not(.eyebrow) {
     max-width: 500px;
-    font-size: 20px;
+     font-size: 16px;
     line-height: 1.8;
     color: #c3ceca;
     margin: 17px 0 26px
@@ -6880,7 +6880,7 @@ nav a.active {
 }
 
 .visit-detail small {
-    font-size: 20px;
+     font-size: 16px;
     line-height: 1.65;
     color: #c1cbc7
 }
@@ -6898,7 +6898,7 @@ nav a.active {
 }
 
 .visit-actions .button {
-    font-size: 20px
+     font-size: 16px
 }
 
 .faq-section {
@@ -6958,7 +6958,7 @@ nav a.active {
 .faq-item p {
     max-width: 680px;
     margin: -4px 36px 20px 0;
-    font-size: 15px;
+     font-size: 13px;
     line-height: 1.8;
     color: var(--muted)
 }
@@ -6999,7 +6999,7 @@ nav a.active {
 }
 
 .final-cta-inner>div:first-child>p:last-child {
-    font-size: 20px;
+     font-size: 16px;
     color: #c3ceca;
     margin: 13px 0 0
 }
@@ -7020,7 +7020,7 @@ nav a.active {
 .cta-phone strong {
     color: #fff;
     margin-left: 7px;
-    font-size: 20px
+     font-size: 16px
 }
 
 .site-footer {
@@ -7045,7 +7045,7 @@ nav a.active {
 }
 
 .footer-brand-column>p {
-    font-size: 15px;
+     font-size: 13px;
     color: #aebbb7;
     max-width: 220px;
     margin: 18px 0 12px
@@ -7129,7 +7129,7 @@ nav a.active {
     }
 
     .brand-wordmark strong {
-        font-size: 20px
+         font-size: 16px
     }
 
     .brand-symbol {
@@ -7195,7 +7195,7 @@ nav a.active {
         height: auto;
         padding: 13px 0;
         border-bottom: 1px solid var(--line);
-        font-size: 20px
+         font-size: 16px
     }
 
     .nav-link:after {
@@ -7209,7 +7209,7 @@ nav a.active {
     }
 
     .nav-dropdown-trigger {
-        font-size: 20px;
+         font-size: 16px;
         padding: 13px 0;
         width: 100%;
         text-align: left
@@ -7324,7 +7324,7 @@ nav a.active {
     }
 
     .utility-links {
-        font-size: 20px
+         font-size: 16px
     }
 
     .header-inner {
@@ -7338,7 +7338,7 @@ nav a.active {
     }
 
     .brand-wordmark strong {
-        font-size: 15px
+         font-size: 13px
     }
 
     .brand-wordmark small {
@@ -7374,7 +7374,7 @@ nav a.active {
     }
 
     .hero-lede {
-        font-size: 20px;
+         font-size: 16px;
         line-height: 1.75;
         max-width: 450px
     }
@@ -7391,7 +7391,7 @@ nav a.active {
 
     .hero-reassurance {
         gap: 10px 16px;
-        font-size: 20px
+         font-size: 16px
     }
 
     .hero-caption {
@@ -7442,7 +7442,7 @@ nav a.active {
 
     .section-intro {
         margin-top: 18px;
-        font-size: 20px
+         font-size: 16px
     }
 
     .journey-grid {
@@ -7476,7 +7476,7 @@ nav a.active {
     }
 
     .inclusions-copy>p:not(.eyebrow):not(.inclusions-footnote) {
-        font-size: 20px
+         font-size: 16px
     }
 
     .inclusion-categories {
@@ -7526,7 +7526,7 @@ nav a.active {
     }
 
     .suburb-list span {
-        font-size: 20px;
+         font-size: 16px;
         padding: 8px 10px
     }
 
@@ -7572,7 +7572,7 @@ nav a.active {
     }
 
     .faq-item summary {
-        font-size: 20px;
+         font-size: 16px;
         padding: 18px 34px 18px 0
     }
 
@@ -7643,7 +7643,7 @@ nav a.active {
     }
 
     .mobile-action-bar a:last-child span {
-        font-size: 20px;
+         font-size: 16px;
         margin-left: 8px
     }
 
@@ -7797,7 +7797,7 @@ nav a.active {
 
     .nav-link,
     .nav-dropdown-trigger {
-        font-size: 20px
+         font-size: 16px
     }
 
     .hero-content {
@@ -7877,7 +7877,7 @@ nav a.active {
     }
 
     .hero-lede {
-        font-size: 20px
+         font-size: 16px
     }
 
     .hero-visual {
