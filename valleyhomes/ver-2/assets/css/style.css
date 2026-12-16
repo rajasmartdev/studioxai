@@ -3689,7 +3689,7 @@ nav a.active {
     height: 44px;
     display: grid;
     place-items: center;
-    border: 1px solid var(--line);
+    border: 1px solid #a7834e;
     border-radius: 50%;
     color: #a7834e
 }
@@ -3697,7 +3697,7 @@ nav a.active {
 .hm-journey-icon svg {
     width: 25px;
     height: 25px;
-    stroke: currentColor;
+    stroke: #a7834e;
     stroke-width: 1.5;
     stroke-linecap: round;
     stroke-linejoin: round;
