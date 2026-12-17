@@ -3413,6 +3413,15 @@ nav a.active {
     align-items: center
 }
 
+.hm-hero::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(90deg, #081d2bf5 0%, #081d2be8 32%, #081d2b90 57%, #081d2b12 100%);
+    z-index: 1;
+    pointer-events: none;
+}
+
 .hm-hero-image,
 .hm-hero-shade {
     position: absolute;
