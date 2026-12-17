@@ -4270,7 +4270,7 @@ nav a.active {
 .hm-visit-detail>span {
     color: var(--gold);
     font: 23px var(--serif);
-    width: 22px;
+    width: 35px;
     flex: none
 }
 
