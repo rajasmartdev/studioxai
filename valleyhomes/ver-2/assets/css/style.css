@@ -3839,7 +3839,7 @@ nav a.active {
 .hm-tile-icon {
     width: 39px;
     height: 39px;
-    border: 1px solid #D8B15F;
+    /* border: 1px solid #D8B15F; */
     border-radius: 50%;
     display: grid;
     place-items: center;
