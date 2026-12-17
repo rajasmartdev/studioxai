@@ -291,7 +291,7 @@ em { font-style: italic; }
 .inclusion-ribbon i { font-style: normal; opacity: .72; }
 
 /* Shared section spacing and editorial heading layout. */
-.section { padding: 144px var(--gutter); }
+.section { padding: 60px var(--gutter); }
 .section-heading {
   display: flex;
   align-items: flex-end;
@@ -566,7 +566,7 @@ em { font-style: italic; }
   z-index: 1;
   margin: 0 0 20px;
   color: transparent;
-  font: 400 96px/.92 var(--display);
+  font: 400 16px/.92 var(--display);
   letter-spacing: -.04em;
   -webkit-text-stroke: 1px var(--ink);
 }
