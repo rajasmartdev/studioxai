@@ -130,7 +130,7 @@ em { font-style: italic; }
   align-items: center;
   gap: 16px;
   padding: 0 32px;
-  background: var(--paper);
+  background: #FEFEFE;
   border-bottom: 1px solid rgba(15, 47, 58, .08);
 }
 .brand-link {
@@ -140,7 +140,7 @@ em { font-style: italic; }
   height: 64px;
   align-items: center;
 }
-.brand-link img { width: 100%; height: auto; object-fit: contain; }
+.brand-link img { width: 80%; height: auto; object-fit: contain; }
 .main-nav {
   display: flex;
   align-items: center;
