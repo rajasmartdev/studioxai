@@ -317,8 +317,8 @@ em { font-style: italic; }
 }
 .section-heading h2 { max-width: 830px; }
 .section-intro {
-  width: min(360px, 31%);
-  margin: 0 0 8px;
+  width: min(450px, 50%);
+  margin: 25px 0 0px;
   padding-left: 28px;
   border-left: 1px solid var(--hairline);
   font-size: 22px;
