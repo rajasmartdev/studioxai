@@ -129,7 +129,7 @@ em { font-style: italic; }
   display: flex;
   align-items: center;
   gap: 16px;
-  padding: 0 32px;
+  padding: 0 88px;
   background: #FEFEFE;
   border-bottom: 1px solid rgba(15, 47, 58, .08);
 }
@@ -144,7 +144,7 @@ em { font-style: italic; }
 .main-nav {
   display: flex;
   align-items: center;
-  gap: 12px;
+  gap: 14px;
   margin-left: auto;
 }
 .main-nav a {
@@ -170,7 +170,7 @@ em { font-style: italic; }
   white-space: nowrap;
 }
 .phone-link .icon { width: 17px; height: 17px; }
-.header-actions .btn { padding-inline: 12px; font-size: 17px; white-space: nowrap; }
+.header-actions .btn { padding-inline: 12px; font-size: 14px; white-space: nowrap; }
 .menu-toggle {
   display: none;
   width: 44px;
@@ -186,7 +186,7 @@ em { font-style: italic; }
 .hero {
   position: relative;
   isolation: isolate;
-  height: 848px;
+  height: 750px;
   min-height: 720px;
   max-height: 900px;
   overflow: hidden;
