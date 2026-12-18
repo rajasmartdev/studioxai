@@ -3461,7 +3461,7 @@ nav a.active {
 
 .hm-eyebrow {
     margin: 0 0 16px;
-    color: #a7834e;
+    color: #7d5f2e;
     text-transform: uppercase;
     letter-spacing: .19em;
     font-size: 14px;
@@ -3609,13 +3609,16 @@ nav a.active {
 }
 
 .hm-value-item strong {
-    font-size: 14px
+    color: var(--navy);          /* was inherited ink; lock to navy for consistency */
 }
-
 .hm-value-item small {
-    font-size: 17px;
-    color: var(--muted);
-    margin-top: 3px
+    color: #4a5a62;              /* was #65747B — now ~6.7:1 on white */
+    font-size: 15px;             /* 17px was oversized for a caption */
+    line-height: 1.45;
+}
+.hm-value-icon {
+    color: #8a6a34;              /* darker gold, ~5.2:1 on white */
+    border-color: #b08d52;
 }
 
 /* ===== SECTIONS ===== */
@@ -3642,6 +3645,12 @@ nav a.active {
     letter-spacing: -.04em;
     color: var(--navy);
     margin: 0
+}
+
+.hm-section-intro,
+.hm-small-copy,
+.hm-quiet-note {
+    color: #4a5a62;              /* was #65747B or #7b898c */
 }
 
 .hm-section-intro {
@@ -3991,7 +4000,7 @@ nav a.active {
 
 .hm-quiet-note {
     font-size: 14px;
-    color: #7b898c;
+    color: #55666e;
     margin: 16px 0 0;
     line-height: 1.6
 }
@@ -4178,14 +4187,14 @@ nav a.active {
 
 .hm-process-step>span {
     font-size: 14px;
-    color: #9a7b4b;
+    color: #7d5f2e;
     letter-spacing: .12em;
     font-weight: 800
 }
 
 .hm-process-symbol {
     font: 27px var(--serif);
-    color: #b18c56;
+    color: #8a6a34;
     margin: 13px 0 8px
 }
 
@@ -4196,7 +4205,8 @@ nav a.active {
 }
 
 .hm-process-step p {
-    font-size: 17px;
+    color: #4a5a62;
+    font-size: 15px;
     line-height: 1.6;
     color: var(--muted);
     margin: 0
