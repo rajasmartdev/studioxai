@@ -242,7 +242,7 @@ em { font-style: italic; }
   font-size: clamp(96px, 8.9vw, 128px);
   line-height: .91;
   letter-spacing: -.055em;
-  font-family: "Barlow", sans-serif;
+  font-family: "Libre Baskerville", serif;
 }
 .hero-headline-line { white-space: nowrap; }
 .hero-copy {
