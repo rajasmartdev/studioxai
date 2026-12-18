@@ -513,11 +513,76 @@ em { font-style: italic; }
 .review-placeholder {
   position: relative;
   min-height: 150px;
-  margin: 14px 0;
   padding: 20px 22px 18px 25px;
   background: var(--paper);
   border: 1px solid var(--hairline);
   border-radius: 4px;
+}
+.proof-copy {
+  
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.review-placeholder {
+  background: #faf8f5;
+  border-radius: 16px;
+  padding: 1.5rem;
+  color: #1f343e;
+}
+
+.quote-mark {
+  color: #b85a35;
+  font-size: 2.5rem;
+  line-height: 1;
+  display: block;
+  margin-bottom: 0.5rem;
+}
+
+.review-text {
+  font-family: Georgia, serif;
+  font-size: 1.125rem;
+  line-height: 1.5;
+  margin: 0 0 1.25rem;
+}
+
+.review-meta {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.skeleton-avatar {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background: #1f343e;
+  color: #fff;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 600;
+  font-size: 0.9rem;
+}
+
+.skeleton-meta {
+  display: flex;
+  flex-direction: column;
+  font-style: normal;
+}
+
+.skeleton-meta strong {
+  font-size: 0.95rem;
+  font-weight: 700;
+}
+
+.skeleton-meta i {
+  font-style: normal;
+  font-size: 0.85rem;
+  color: #6c7a80;
+  background: none;
+  animation: none;
 }
 .quote-mark { display: block; height: 42px; color: var(--ink); font: 400 56px/.9 var(--display); }
 .skeleton-line { display: block; height: 9px; margin: 9px 0; background: #C9C4BC; border-radius: 1px; }
@@ -527,7 +592,7 @@ em { font-style: italic; }
 .review-meta { display: flex; align-items: center; gap: 12px; margin-top: 15px; }
 .skeleton-avatar { width: 36px; height: 36px; flex: 0 0 36px; border-radius: 50%; background: #C9C4BC; }
 .skeleton-meta { display: flex; flex-direction: column; gap: 7px; width: 42%; }
-.skeleton-meta i { height: 8px; background: #C9C4BC; border-radius: 1px; }
+.skeleton-meta i { height: 8px;  border-radius: 1px; }
 .skeleton-meta i:last-child { width: 70%; }
 .trust-row { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); margin-top: 38px; padding-top: 26px; border-top: 1px solid var(--hairline); }
 .trust-item {
