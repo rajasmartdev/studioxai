@@ -1998,7 +1998,7 @@ nav a.active {
 .prj-hero-image {
     position: absolute;
     inset: 0;
-    background-image: url('assets/project-concept-double-storey.webp');
+    background-image: url('../design-hero.jpg');
     background-size: cover;
     background-position: center 55%;
     opacity: .58
@@ -8021,7 +8021,7 @@ nav a.active {
     gap: 19px;
     flex-wrap: wrap;
     color: rgba(255, 255, 255, .82);
-    font-size: 9px
+    font-size: 14px
 }
 
 .hl-proof span {
@@ -8090,7 +8090,7 @@ nav a.active {
 }
 
 .hl-value strong {
-    font-size: 13px
+    font-size: 14px
 }
 
 .hl-value small {
@@ -8409,12 +8409,12 @@ nav a.active {
 }
 
 .hl-cost-list strong {
-    font-size: 13px;
+    font-size: 15px;
     color: var(--navy)
 }
 
 .hl-cost-list small {
-    font-size: 11px;
+    font-size: 12px;
     color: var(--muted);
     line-height: 1.65;
     margin-top: 4px
@@ -8601,7 +8601,10 @@ nav a.active {
     border: 0;
     cursor: pointer;
     margin-top: 17px;
-    width: 100%
+    width: 100%;
+    background: var(--gold);
+    color: var(--navy);
+    font: 500 14px var(--sans);
 }
 
 .hl-form-note {
@@ -8952,11 +8955,11 @@ nav a.active {
 }
 
 .ctm-proof-grid b {
-    font-size: 13px
+    font-size: 14px
 }
 
 .ctm-proof-grid small {
-    font-size: 11px;
+    font-size: 12px;
     color: var(--muted);
     margin-top: 3px
 }
@@ -9096,7 +9099,7 @@ nav a.active {
 .ctm-section-lede {
     max-width: 460px;
     color: #c9d3d8;
-    font-size: 14px;
+    font-size: 15px;
     line-height: 1.7;
     margin: 0 0 4px
 }
@@ -9126,13 +9129,13 @@ nav a.active {
 }
 
 .ctm-focus-grid h3 {
-    font: 23px var(--serif);
+    font: 25px var(--serif);
     margin: 17px 0 10px;
     color: white
 }
 
 .ctm-focus-grid p {
-    font-size: 13px;
+    font-size: 15px;
     color: #c6d0d5;
     line-height: 1.7;
     margin: 0
@@ -9195,7 +9198,7 @@ nav a.active {
 }
 
 .ctm-process-grid p {
-    font-size: 12px;
+    font-size: 14px;
     color: var(--muted);
     line-height: 1.6;
     margin: 0
@@ -9783,11 +9786,11 @@ nav a.active {
 }
 
 .knd-proof-grid b {
-    font-size: 13px
+    font-size: 14px
 }
 
 .knd-proof-grid small {
-    font-size: 11px;
+    font-size: 12px;
     color: var(--muted);
     margin-top: 3px
 }
@@ -9927,7 +9930,7 @@ nav a.active {
 .knd-section-lede {
     max-width: 460px;
     color: #c9d3d8;
-    font-size: 14px;
+    font-size: 16px;
     line-height: 1.7;
     margin: 0 0 4px
 }
@@ -9957,20 +9960,20 @@ nav a.active {
 }
 
 .knd-focus-grid h3 {
-    font: 23px var(--serif);
+    font: 25px var(--serif);
     margin: 17px 0 10px;
     color: white
 }
 
 .knd-focus-grid p {
-    font-size: 13px;
+    font-size: 14px;
     color: #c6d0d5;
     line-height: 1.7;
     margin: 0
 }
 
 .knd-disclaimer {
-    font-size: 10px;
+    font-size: 14px;
     line-height: 1.6;
     color: #b8c6cc;
     margin: 22px 0 0;
@@ -10028,13 +10031,13 @@ nav a.active {
 }
 
 .knd-process-grid h3 {
-    font: 19px var(--serif);
+    font: 22px var(--serif);
     margin: 0 0 8px;
     color: var(--navy)
 }
 
 .knd-process-grid p {
-    font-size: 11px;
+    font-size: 14px;
     color: var(--muted);
     line-height: 1.6;
     margin: 0
