@@ -317,8 +317,8 @@ em { font-style: italic; }
 }
 .section-heading h2 { max-width: 830px; }
 .section-intro {
-  width: min(450px, 50%);
-  margin: 25px 0 0px;
+  width: min(550px, 55%);
+  margin: 50px 0 0px;
   padding-left: 28px;
   border-left: 1px solid var(--hairline);
   font-size: 22px;
@@ -361,7 +361,7 @@ em { font-style: italic; }
   position: absolute;
   top: -272px;
   left: 24px;
-  color: inherit;
+  color: #fff;
   font: 400 24px/1 ;
 }
 .journey-card .eyebrow { margin-bottom: 14px; }
