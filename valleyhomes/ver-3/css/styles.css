@@ -553,6 +553,25 @@ em { font-style: italic; }
   gap: 0.75rem;
 }
 
+/* Hide the 3rd review by default on all screens */
+.review-wide-only {
+  display: none;
+}
+
+/* Show the 3rd review only when viewport width is above 1600px */
+@media screen and (min-width: 1601px) {
+  .review-wide-only {
+    display: block;
+  }
+
+  /* Optional: arrange reviews in a 3-column row on ultrawide screens */
+  .proof-copy {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+  }
+}
+
 .skeleton-avatar {
   width: 40px;
   height: 40px;
