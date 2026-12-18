@@ -144,7 +144,7 @@ em { font-style: italic; }
 .main-nav {
   display: flex;
   align-items: center;
-  gap: 14px;
+  gap: 18px;
   margin-left: auto;
 }
 .main-nav a {
