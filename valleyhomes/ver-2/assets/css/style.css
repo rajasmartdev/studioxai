@@ -5164,7 +5164,7 @@ nav a.active {
 }
 
 .design-value-item strong {
-    font-size: 13px;
+    font-size: 15px;
     color: var(--navy)
 }
 
@@ -5593,7 +5593,7 @@ nav a.active {
 .compare-footnote {
     margin: 10px 0 0;
     color: var(--muted);
-    font-size: 8px;
+    font-size: 14px;
     line-height: 1.5
 }
 
@@ -5685,7 +5685,7 @@ nav a.active {
 .block-fit-panel-kicker {
     margin: 0 0 6px;
     color: var(--gold-light);
-    font-size: 8px;
+    font-size: 10px;
     font-weight: 800;
     letter-spacing: .16em;
     text-transform: uppercase
@@ -5694,7 +5694,7 @@ nav a.active {
 .block-fit-panel h3 {
     margin: 0 0 20px;
     color: #fff;
-    font: 500 25px/1.15 var(--serif)
+    font: 500 28px/1.15 var(--serif)
 }
 
 .block-fit-step {
@@ -5714,7 +5714,7 @@ nav a.active {
     border: 1px solid rgba(229, 207, 170, .5);
     border-radius: 50%;
     color: var(--gold-light);
-    font-size: 8px;
+    font-size: 12px;
     font-weight: 800
 }
 
@@ -5724,14 +5724,14 @@ nav a.active {
 }
 
 .block-fit-step strong {
-    font-size: 17px;
+    font-size: 22px;
     color: #fff
 }
 
 .block-fit-step small {
     margin-top: 3px;
     color: #bdcbc7;
-    font-size: 8px;
+    font-size: 12px;
     line-height: 1.45
 }
 
@@ -5740,7 +5740,7 @@ nav a.active {
     padding-top: 13px;
     border-top: 1px solid rgba(255, 255, 255, .13);
     color: #aebdb8;
-    font-size: 8px;
+    font-size: 12px;
     line-height: 1.55
 }
 
